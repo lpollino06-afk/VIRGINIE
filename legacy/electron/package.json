@@ -1,0 +1,9 @@
+{
+  "name": "controle-facturation-sante",
+  "productName": "Controle facturation sante",
+  "version": "1.6.0",
+  "description": "Contrôle de la facturation journalière des centres de santé (dentaire, médical, ODF, paramédical) : NGAP 16/11/2026, CCAM v84, convention dentaire 2026.",
+  "main": "main.js",
+  "author": "Centre de santé",
+  "license": "UNLICENSED"
+}

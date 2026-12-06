@@ -1,0 +1,93 @@
+CONTRÔLE FACTURATION SANTÉ
+==========================
+
+Contrôle quotidien de la facturation (NGAP, CCAM, historique des patients)
+avant télétransmission. Le logiciel fonctionne entièrement sur ce poste :
+aucune installation, aucun droit administrateur, aucune connexion Internet.
+
+
+DÉMARRER
+--------
+Double-cliquez sur « start.bat ».
+Le logiciel s'ouvre dans votre navigateur (Edge, Chrome, Firefox…) à l'adresse
+http://127.0.0.1:5178
+
+Un second double-clic rouvre simplement le navigateur : il ne lance pas un
+second logiciel.
+
+Raccourci sur le Bureau : double-cliquez sur « creer-raccourci.bat »
+(ou Paramètres > Raccourci, dans le logiciel).
+
+
+PREMIÈRE UTILISATION
+--------------------
+1. Paramètres > Centres suivis : renommez « Mon centre » et ajoutez les autres
+   centres que vous suivez. Chaque centre a son propre historique, ses
+   réglages, ses praticiens et sa configuration des règles.
+2. Pour chaque centre (choisi en haut de l'écran, « Centre affiché ») :
+   dossier des exports, spécialité des praticiens.
+3. Historique patients : importez les exports des 2 à 5 dernières années
+   (bouton « Importer des exports passés ») pour un contrôle complet.
+4. Antécédents : importez le fichier des antécédents des 12 derniers mois
+   (écran Antécédents), puis les mises à jour régulières. Chaque import
+   s'ajoute ; les lignes déjà connues sont ignorées. Le contrôle signale un
+   soin sur une dent notée absente au dossier et les antécédents à vérifier.
+5. Vous utilisiez la version 1.6 ? Paramètres > « Reprendre la version 1.6 »
+   pour les réglages, puis Historique > « Restaurer une sauvegarde » avec le
+   fichier « Historique patients … .json » enregistré par la v1.6.
+
+
+SUIVI DU JOUR (ACCUEIL)
+-----------------------
+L'accueil liste vos centres et les deux extracts du jour : mi-journée et fin
+de journée. Pour chacun : « Fait à 12:04 » avec le nombre de lignes
+bloquantes, ou « À faire » avec un bouton « Importer ».
+Cliquez sur le nom d'un centre pour ouvrir son contrôle.
+Avec Ctrl+O ou « Importer l'export », une fenêtre demande le centre et
+l'extract (mi-journée, fin de journée, ou hors suivi pour un contrôle
+ponctuel). Un extract refait remplace le précédent sur l'accueil.
+
+
+ARRÊTER
+-------
+Double-cliquez sur « stop.bat ».
+Fermer l'onglet du navigateur ne suffit pas : le logiciel reste disponible en
+arrière-plan jusqu'à l'arrêt du poste ou l'utilisation de stop.bat.
+
+
+VOS DONNÉES
+-----------
+Historique des patients, paramètres et réglages des règles sont enregistrés
+hors de ce dossier, dans :
+
+    %LOCALAPPDATA%\ControleFacturation
+
+(collez ce chemin dans la barre d'adresse de l'Explorateur Windows).
+On y trouve aussi les journaux (logs), les rapports et une sauvegarde
+automatique de la base chaque jour (30 jours conservés).
+
+Pour utiliser un autre dossier (dossier partagé, clé USB…), ouvrez start.bat
+et stop.bat avec le Bloc-notes et activez la ligne « set CFS_DATA_DIR=… ».
+
+
+METTRE À JOUR
+-------------
+Décompressez la nouvelle version à la place de l'ancienne (ou à côté).
+Vos données ne sont pas touchées ; une sauvegarde de la base est faite
+automatiquement avant toute mise à jour de sa structure.
+
+
+EN CAS DE PROBLÈME
+------------------
+- « Le moteur du logiciel est introuvable » : le zip n'a pas été décompressé
+  en entier. Clic droit sur le zip, « Extraire tout », puis relancez start.bat.
+- Le navigateur affiche « Ce site est inaccessible » : relancez start.bat.
+- Journaux techniques : %LOCALAPPDATA%\ControleFacturation\logs
+  (ils ne contiennent aucune donnée de patient).
+
+
+SÉCURITÉ ET CONFIDENTIALITÉ
+---------------------------
+Le logiciel n'est accessible que depuis ce poste (adresse 127.0.0.1) et
+n'envoie aucune donnée sur Internet. Les fichiers d'export ne sont pas
+recopiés : seuls les actes utiles aux contrôles sont conservés.

@@ -1,0 +1,50 @@
+{
+  "scenario": {
+    "name": "tar",
+    "today": "fixtures/tar.csv"
+  },
+  "issues": [
+    {
+      "id": "NT1",
+      "line": 2,
+      "patient": "T2",
+      "sev": "alerte",
+      "msg": "G : base 26.50 € au lieu de 30.00 € (30.00 € au 04/12/2026)"
+    },
+    {
+      "id": "NT1",
+      "line": 3,
+      "patient": "T3",
+      "sev": "alerte",
+      "msg": "AMI : base 3.15 € au lieu de 3.35 € (3.35 € au 04/12/2026)"
+    },
+    {
+      "id": "D8",
+      "line": 5,
+      "patient": "T5",
+      "sev": "alerte",
+      "msg": "Dépassement de 206.50 € sur TO : devis signé à vérifier"
+    },
+    {
+      "id": "D7",
+      "line": 6,
+      "patient": "T6",
+      "sev": "info",
+      "msg": "Dépassement de 5.00 € sur APC (motif non renseigné)"
+    },
+    {
+      "id": "MD11",
+      "line": 6,
+      "patient": "T6",
+      "sev": "bloq",
+      "msg": "Dépassement de 5.00 € sur APC"
+    },
+    {
+      "id": "NT1",
+      "line": 6,
+      "patient": "T6",
+      "sev": "alerte",
+      "msg": "APC : base 55.00 € au lieu de 60.00 € (60.00 € au 04/12/2026)"
+    }
+  ]
+}

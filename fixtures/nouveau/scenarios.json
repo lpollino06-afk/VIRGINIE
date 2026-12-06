@@ -1,0 +1,112 @@
+{
+  "description": "Scénarios de parité : chaque export « today » est contrôlé par le legacy et par le nouveau moteur, après versement des exports « past » dans l'historique. Données entièrement fictives.",
+  "scenarios": [
+    {
+      "name": "cas",
+      "today": "fixtures/cas.csv"
+    },
+    {
+      "name": "cas2",
+      "today": "fixtures/cas2.csv"
+    },
+    {
+      "name": "cas3",
+      "today": "fixtures/cas3.csv"
+    },
+    {
+      "name": "c2s",
+      "today": "fixtures/c2s.csv"
+    },
+    {
+      "name": "inc",
+      "today": "fixtures/inc.csv"
+    },
+    {
+      "name": "mcs",
+      "today": "fixtures/mcs.csv"
+    },
+    {
+      "name": "reed",
+      "today": "fixtures/reed.csv"
+    },
+    {
+      "name": "tar",
+      "today": "fixtures/tar.csv"
+    },
+    {
+      "name": "hpast",
+      "today": "fixtures/hpast.csv"
+    },
+    {
+      "name": "hpast2",
+      "today": "fixtures/hpast2.csv"
+    },
+    {
+      "name": "htoday",
+      "today": "fixtures/htoday.csv"
+    },
+    {
+      "name": "historique",
+      "today": "fixtures/htoday.csv",
+      "past": [
+        "fixtures/hpast.csv",
+        "fixtures/hpast2.csv"
+      ]
+    },
+    {
+      "name": "regles-facturation",
+      "today": "fixtures/nouveau/regles/facturation.csv"
+    },
+    {
+      "name": "regles-administratif",
+      "today": "fixtures/nouveau/regles/administratif.csv"
+    },
+    {
+      "name": "regles-mutuelle",
+      "today": "fixtures/nouveau/regles/mutuelle.csv"
+    },
+    {
+      "name": "regles-nomenclature",
+      "today": "fixtures/nouveau/regles/nomenclature.csv"
+    },
+    {
+      "name": "regles-nomenclature-sans-base",
+      "today": "fixtures/nouveau/regles/nomenclature-sans-base.csv"
+    },
+    {
+      "name": "regles-associations",
+      "today": "fixtures/nouveau/regles/associations.csv"
+    },
+    {
+      "name": "regles-medical",
+      "today": "fixtures/nouveau/regles/medical.csv"
+    },
+    {
+      "name": "regles-imagerie",
+      "today": "fixtures/nouveau/regles/imagerie.csv"
+    },
+    {
+      "name": "regles-paramedical",
+      "today": "fixtures/nouveau/regles/paramedical.csv"
+    },
+    {
+      "name": "regles-odf",
+      "today": "fixtures/nouveau/regles/odf.csv"
+    },
+    {
+      "name": "regles-dossier",
+      "today": "fixtures/nouveau/regles/dossier.csv"
+    },
+    {
+      "name": "regles-dossier-minimal",
+      "today": "fixtures/nouveau/regles/dossier-minimal.csv"
+    },
+    {
+      "name": "regles-historique",
+      "today": "fixtures/nouveau/regles/historique.csv",
+      "past": [
+        "fixtures/nouveau/regles/historique-passe.csv"
+      ]
+    }
+  ]
+}

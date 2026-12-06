@@ -1,0 +1,13 @@
+{
+  "name": "@cfs/shared",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "description": "Constantes, schémas Zod et types partagés entre le serveur et le front",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "^4.1.12"
+  }
+}

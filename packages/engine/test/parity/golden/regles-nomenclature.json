@@ -1,0 +1,372 @@
+{
+  "scenario": {
+    "name": "regles-nomenclature",
+    "today": "fixtures/nouveau/regles/nomenclature.csv"
+  },
+  "issues": [
+    {
+      "id": "N1",
+      "line": 1,
+      "patient": "N1+",
+      "sev": "bloq",
+      "msg": "Lettre clé « XYZ » absente de l’annexe 2 de la NGAP"
+    },
+    {
+      "id": "N16",
+      "line": 3,
+      "patient": "N16+",
+      "sev": "alerte",
+      "msg": "AMI 99 : coefficients prévus 0.5, 1, 1.2, 1.25, 1.5, 1.6, 2, 2.02, 2.5, 2.8, 3, 3.5, 3.9, 4, 4.1, 4.2, 4.5, 5, 6, 7, 9, 14, 15"
+    },
+    {
+      "id": "D3",
+      "line": 5,
+      "patient": "N17+",
+      "sev": "alerte",
+      "msg": "Z"
+    },
+    {
+      "id": "N17",
+      "line": 5,
+      "patient": "N17+",
+      "sev": "info",
+      "msg": "Z 999 : coefficients prévus 15, 17, 18, 19, 20, 25, 26, 35"
+    },
+    {
+      "id": "D3",
+      "line": 6,
+      "patient": "N17-",
+      "sev": "alerte",
+      "msg": "Z"
+    },
+    {
+      "id": "N2",
+      "line": 7,
+      "patient": "N2+",
+      "sev": "bloq",
+      "msg": "CD : chirurgien-dentiste omnipraticien uniquement"
+    },
+    {
+      "id": "N3",
+      "line": 9,
+      "patient": "N3+",
+      "sev": "bloq",
+      "msg": "HBMD038 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N13",
+      "line": 11,
+      "patient": "N4+",
+      "sev": "bloq",
+      "msg": "X non prévu pour HBMD038 (autorisés : N, 9)"
+    },
+    {
+      "id": "N4",
+      "line": 11,
+      "patient": "N4+",
+      "sev": "bloq",
+      "msg": "Inconnu : X"
+    },
+    {
+      "id": "N10",
+      "line": 13,
+      "patient": "N10+",
+      "sev": "alerte",
+      "msg": "Modificateur F sur C"
+    },
+    {
+      "id": "N9",
+      "line": 13,
+      "patient": "N10+",
+      "sev": "alerte",
+      "msg": "F facturé un jour ouvré (04/12/2026)"
+    },
+    {
+      "id": "N5",
+      "line": 15,
+      "patient": "N5+",
+      "sev": "bloq",
+      "msg": "Âge 46 ans, dent 16"
+    },
+    {
+      "id": "A4",
+      "line": 16,
+      "patient": "N5-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "N6",
+      "line": 17,
+      "patient": "N6+",
+      "sev": "bloq",
+      "msg": "Âge 46 ans (cohorte 1–26 ans en 2026)"
+    },
+    {
+      "id": "A4",
+      "line": 18,
+      "patient": "N6-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2006"
+    },
+    {
+      "id": "D3",
+      "line": 19,
+      "patient": "N7+",
+      "sev": "alerte",
+      "msg": "HBQK002"
+    },
+    {
+      "id": "N7",
+      "line": 19,
+      "patient": "N7+",
+      "sev": "bloq",
+      "msg": "E (radio < 5 ans) avec un patient de 46 ans"
+    },
+    {
+      "id": "A4",
+      "line": 20,
+      "patient": "N7-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2023"
+    },
+    {
+      "id": "D3",
+      "line": 20,
+      "patient": "N7-",
+      "sev": "alerte",
+      "msg": "HBQK002"
+    },
+    {
+      "id": "N13",
+      "line": 21,
+      "patient": "N8+",
+      "sev": "bloq",
+      "msg": "U non prévu pour HBMD038 (autorisés : N, 9)"
+    },
+    {
+      "id": "N8",
+      "line": 21,
+      "patient": "N8+",
+      "sev": "bloq",
+      "msg": "U, F : une seule majoration d’urgence par patient et par praticien"
+    },
+    {
+      "id": "S2",
+      "line": 21,
+      "patient": "N8+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBMD038, HBMD038"
+    },
+    {
+      "id": "N13",
+      "line": 22,
+      "patient": "N8+",
+      "sev": "bloq",
+      "msg": "F non prévu pour HBMD038 (autorisés : N, 9)"
+    },
+    {
+      "id": "N9",
+      "line": 22,
+      "patient": "N8+",
+      "sev": "alerte",
+      "msg": "F facturé un jour ouvré (04/12/2026)"
+    },
+    {
+      "id": "N13",
+      "line": 23,
+      "patient": "N8-",
+      "sev": "bloq",
+      "msg": "U non prévu pour HBMD038 (autorisés : N, 9)"
+    },
+    {
+      "id": "N13",
+      "line": 24,
+      "patient": "N9+",
+      "sev": "bloq",
+      "msg": "U non prévu pour HBMD038 (autorisés : N, 9)"
+    },
+    {
+      "id": "N9",
+      "line": 24,
+      "patient": "N9+",
+      "sev": "alerte",
+      "msg": "U facturé à 10:00 (20 h – 8 h attendu)"
+    },
+    {
+      "id": "N13",
+      "line": 25,
+      "patient": "N9-",
+      "sev": "bloq",
+      "msg": "U non prévu pour HBMD038 (autorisés : N, 9)"
+    },
+    {
+      "id": "D4",
+      "line": 26,
+      "patient": "N11+",
+      "sev": "alerte",
+      "msg": "HBGD036"
+    },
+    {
+      "id": "N11",
+      "line": 26,
+      "patient": "N11+",
+      "sev": "bloq",
+      "msg": "Praticien OMNI"
+    },
+    {
+      "id": "N13",
+      "line": 26,
+      "patient": "N11+",
+      "sev": "bloq",
+      "msg": "K non prévu pour HBGD036 (autorisés : F, U)"
+    },
+    {
+      "id": "D4",
+      "line": 27,
+      "patient": "N11-",
+      "sev": "alerte",
+      "msg": "HBGD036"
+    },
+    {
+      "id": "N13",
+      "line": 27,
+      "patient": "N11-",
+      "sev": "bloq",
+      "msg": "K non prévu pour HBGD036 (autorisés : F, U)"
+    },
+    {
+      "id": "N12",
+      "line": 28,
+      "patient": "N12+",
+      "sev": "bloq",
+      "msg": "ZZZZ999 absent de la CCAM v84"
+    },
+    {
+      "id": "N13",
+      "line": 30,
+      "patient": "N13+",
+      "sev": "bloq",
+      "msg": "U non prévu pour HBMD038 (autorisés : N, 9)"
+    },
+    {
+      "id": "A4",
+      "line": 31,
+      "patient": "N13-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "N14",
+      "line": 32,
+      "patient": "N14+",
+      "sev": "info",
+      "msg": "Base 50.00 € pour un tarif CCAM de 68.12 € – Restauration d’une dent d’un secteur prémolomolaire sur 3 fa"
+    },
+    {
+      "id": "N18",
+      "line": 34,
+      "patient": "N18+",
+      "sev": "alerte",
+      "msg": "HBMD038 : tarif CCAM 68.12 €, facturé en non remboursable"
+    },
+    {
+      "id": "N20",
+      "line": 36,
+      "patient": "N20+",
+      "sev": "info",
+      "msg": "BANP003 : tarif CCAM 41.80 €, facturé en non remboursable (acte remboursable sous conditions : NR admis si les conditions ne sont pas remplies)"
+    },
+    {
+      "id": "D11",
+      "line": 37,
+      "patient": "N20-",
+      "sev": "info",
+      "msg": "BANP003 – Facturation : les actes à visée esthétique ne peuvent pas être facturés"
+    },
+    {
+      "id": "N19",
+      "line": 38,
+      "patient": "N19+",
+      "sev": "alerte",
+      "msg": "Montant correspondant au modificateur N (+15,7 %) pour un patient de 46 ans, dent 16"
+    },
+    {
+      "id": "A4",
+      "line": 40,
+      "patient": "N21+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2006"
+    },
+    {
+      "id": "D4",
+      "line": 40,
+      "patient": "N21+",
+      "sev": "alerte",
+      "msg": "HBGD036"
+    },
+    {
+      "id": "N13",
+      "line": 40,
+      "patient": "N21+",
+      "sev": "bloq",
+      "msg": "9 non prévu pour HBGD036 (autorisés : F, U)"
+    },
+    {
+      "id": "N21",
+      "line": 40,
+      "patient": "N21+",
+      "sev": "bloq",
+      "msg": "HBGD036 – Avulsion d'1 dent permanente sur arcade sans alvéolectomie : hors liste des soins conservateurs éligibles au modificateur 9"
+    },
+    {
+      "id": "A4",
+      "line": 41,
+      "patient": "N21-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2006"
+    },
+    {
+      "id": "D1",
+      "line": 42,
+      "patient": "N22+",
+      "sev": "bloq",
+      "msg": "HBLD425 : devis non signé"
+    },
+    {
+      "id": "N12",
+      "line": 42,
+      "patient": "N22+",
+      "sev": "bloq",
+      "msg": "HBLD425 absent de la CCAM v84"
+    },
+    {
+      "id": "N22",
+      "line": 42,
+      "patient": "N22+",
+      "sev": "bloq",
+      "msg": "HBLD425 supprimé au 1er janvier 2026 : remplacé par HBLD099 (bridge zircone, RAC 0) ou HBLD426 (céramique hors zircone, tarif libre)"
+    },
+    {
+      "id": "D1",
+      "line": 43,
+      "patient": "N22-",
+      "sev": "bloq",
+      "msg": "HBLD634 : devis non signé"
+    },
+    {
+      "id": "NT1",
+      "line": 44,
+      "patient": "NT1+",
+      "sev": "alerte",
+      "msg": "G : base 25.00 € au lieu de 30.00 € (30.00 € au 04/12/2026)"
+    },
+    {
+      "id": "N15",
+      "line": 47,
+      "patient": "N15+",
+      "sev": "alerte",
+      "msg": "Dr N15 mixte facture CD et CSD : préciser sa qualification dans Paramètres (Z dentaire réservé aux spécialistes qualifiés en ODF)"
+    }
+  ]
+}

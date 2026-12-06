@@ -1,0 +1,36 @@
+{
+  "scenario": {
+    "name": "cas3",
+    "today": "fixtures/cas3.csv"
+  },
+  "issues": [
+    {
+      "id": "IM7",
+      "line": 8,
+      "patient": "8003",
+      "sev": "alerte",
+      "msg": "3 actes de médecine nucléaire : ACQL007, ACQL005, ACQL008"
+    },
+    {
+      "id": "IM9",
+      "line": 10,
+      "patient": "8004",
+      "sev": "alerte",
+      "msg": "BZQX004 facturé à 50 % – Examen anatomopathologique à visée carcinologique de pièce d"
+    },
+    {
+      "id": "DA3",
+      "line": 13,
+      "patient": "8005",
+      "sev": "alerte",
+      "msg": "3 actes hors bucco-dentaire tarifés (QZHA001, QZHA005, QZHA001) : 2 au plus, le second à 50 %"
+    },
+    {
+      "id": "S6",
+      "line": 13,
+      "patient": "8005",
+      "sev": "alerte",
+      "msg": "QZHA001"
+    }
+  ]
+}

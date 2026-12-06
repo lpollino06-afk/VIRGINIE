@@ -1,0 +1,7 @@
+N° dossier patient;Date de naissance;Date Acte;Praticien;Spécialité;Code Acte;Lettre clé;Coefficient lettre clé;N° facture;Honoraire facturé;BRSS facturé;Nature
+T1;10/03/1970;04/12/2026;Dr Gen;MG;G;G;1;N1;30,00;30,00;F
+T2;10/03/1970;04/12/2026;Dr Gen;MG;G;G;1;N2;26,50;26,50;F
+T3;10/03/1970;04/12/2026;IDE A;INF;AMI;AMI;1;N3;3,15;3,15;F
+T4;10/03/1970;04/11/2026;IDE A;INF;AMI;AMI;2;N4;6,30;6,30;F
+T5;10/03/2012;04/12/2026;Dr O;ODF;TO;TO;90;N5;400,00;193,50;F
+T6;10/03/1970;04/12/2026;Dr Car;CARDIO;APC;APC;1;N6;60,00;55,00;F

@@ -1,0 +1,4 @@
+N° dossier patient;Date de naissance;Date Acte;Praticien;Code Acte;Dents;Coefficient lettre clé;N° facture;Honoraire facturé;Nature;Lettre clé
+P6;10/03/1980;01/07/2026;Dr A;HBJD001;;;Z1;28,92;F;
+P6;10/03/1980;01/10/2026;Dr A;HBJD001;;;Z2;28,92;F;
+P7;10/03/1980;01/03/2026;Dr A;HBGD036;46;;Z3;33,44;F;

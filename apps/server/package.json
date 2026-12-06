@@ -1,0 +1,24 @@
+{
+  "name": "@cfs/server",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "description": "Serveur local Fastify : API REST, SQLite, import, exports. Écoute uniquement sur 127.0.0.1.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/index.ts"
+  },
+  "dependencies": {
+    "@cfs/engine": "*",
+    "@cfs/shared": "*",
+    "@fastify/static": "^8.3.0",
+    "chokidar": "^6.0.0",
+    "fastify": "^5.6.2",
+    "iconv-lite": "^0.7.3",
+    "papaparse": "^5.7.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.5.2"
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "scenario": {
+    "name": "regles-associations",
+    "today": "fixtures/nouveau/regles/associations.csv"
+  },
+  "issues": [
+    {
+      "id": "S1",
+      "line": 1,
+      "patient": "S1+",
+      "sev": "bloq",
+      "msg": "C avec HBMD038 : la consultation ne se cumule pas"
+    },
+    {
+      "id": "S2",
+      "line": 4,
+      "patient": "S2+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBMD038"
+    },
+    {
+      "id": "S3",
+      "line": 8,
+      "patient": "S3+",
+      "sev": "bloq",
+      "msg": "Code « 9 »"
+    },
+    {
+      "id": "S4",
+      "line": 10,
+      "patient": "S4+",
+      "sev": "alerte",
+      "msg": "Actes à des moments différents : justification à porter au dossier"
+    },
+    {
+      "id": "S2",
+      "line": 12,
+      "patient": "S5+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBMD038, HBMD038"
+    },
+    {
+      "id": "S5",
+      "line": 14,
+      "patient": "S5+",
+      "sev": "alerte",
+      "msg": "3 actes : 2 au plus (100 % puis 50 %)"
+    },
+    {
+      "id": "S2",
+      "line": 17,
+      "patient": "S6+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBMD038, HBMD038"
+    },
+    {
+      "id": "S6",
+      "line": 18,
+      "patient": "S6+",
+      "sev": "alerte",
+      "msg": "HBMD038 dent 16"
+    },
+    {
+      "id": "S2",
+      "line": 19,
+      "patient": "S6-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBMD038, HBMD038"
+    },
+    {
+      "id": "S7",
+      "line": 21,
+      "patient": "S7+",
+      "sev": "bloq",
+      "msg": "SNP avec HBGD036"
+    },
+    {
+      "id": "D4",
+      "line": 22,
+      "patient": "S7+",
+      "sev": "alerte",
+      "msg": "HBGD036"
+    },
+    {
+      "id": "S8",
+      "line": 24,
+      "patient": "S8+",
+      "sev": "alerte",
+      "msg": "Régulation non tracée"
+    },
+    {
+      "id": "S6",
+      "line": 27,
+      "patient": "S9+",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 28,
+      "patient": "S9+",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 30,
+      "patient": "S9+",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 32,
+      "patient": "S9+",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 33,
+      "patient": "S9+",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 35,
+      "patient": "S9+",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S9",
+      "line": 36,
+      "patient": "S9+",
+      "sev": "bloq",
+      "msg": "11 SNP en semaine 49 (Dr S9+)"
+    },
+    {
+      "id": "S6",
+      "line": 38,
+      "patient": "S9-",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 39,
+      "patient": "S9-",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 41,
+      "patient": "S9-",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 43,
+      "patient": "S9-",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 44,
+      "patient": "S9-",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S6",
+      "line": 46,
+      "patient": "S9-",
+      "sev": "alerte",
+      "msg": "SNP"
+    },
+    {
+      "id": "S10",
+      "line": 47,
+      "patient": "S10+",
+      "sev": "bloq",
+      "msg": "Grille des adaptations / AEEH-PCH non renseignée"
+    },
+    {
+      "id": "N3",
+      "line": 49,
+      "patient": "S11-",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N3",
+      "line": 50,
+      "patient": "S12+",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N3",
+      "line": 51,
+      "patient": "S12+",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N3",
+      "line": 52,
+      "patient": "S12+",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "S12",
+      "line": 52,
+      "patient": "S12+",
+      "sev": "alerte",
+      "msg": "3 HBJD001 en moins de 6 mois (01/08/2026, 01/10/2026, 04/12/2026)"
+    },
+    {
+      "id": "N3",
+      "line": 53,
+      "patient": "S12-",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N3",
+      "line": 54,
+      "patient": "S12-",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "DA1",
+      "line": 55,
+      "patient": "DA1+",
+      "sev": "alerte",
+      "msg": "HBMD038 facturé à 50 % (34.06 €) alors qu’il est associable à taux plein (code 4) – Restauration d’une dent d’un secteur prémolomolair"
+    },
+    {
+      "id": "N3",
+      "line": 57,
+      "patient": "DA2+",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "S2",
+      "line": 57,
+      "patient": "DA2+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBJD001, HBJD001"
+    },
+    {
+      "id": "DA2",
+      "line": 58,
+      "patient": "DA2+",
+      "sev": "bloq",
+      "msg": "2 HBJD001 à taux plein dans la séance : acte non associable à lui-même à taux plein"
+    },
+    {
+      "id": "F4",
+      "line": 58,
+      "patient": "DA2+",
+      "sev": "bloq",
+      "msg": "HBJD001 facturé sur FDA2+ et FDA2b"
+    },
+    {
+      "id": "N3",
+      "line": 58,
+      "patient": "DA2+",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N3",
+      "line": 59,
+      "patient": "DA2-",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "S2",
+      "line": 59,
+      "patient": "DA2-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBJD001, HBJD001"
+    },
+    {
+      "id": "F4",
+      "line": 60,
+      "patient": "DA2-",
+      "sev": "bloq",
+      "msg": "HBJD001 facturé sur FDA2- et FDA2c"
+    },
+    {
+      "id": "N3",
+      "line": 60,
+      "patient": "DA2-",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "S2",
+      "line": 61,
+      "patient": "DA3+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur MZHH003, MEQC001"
+    },
+    {
+      "id": "DA3",
+      "line": 62,
+      "patient": "DA3+",
+      "sev": "alerte",
+      "msg": "MZHH003 + MEQC001 tous deux à taux plein : le second se facture à 50 % (règle générale)"
+    },
+    {
+      "id": "S2",
+      "line": 63,
+      "patient": "DA3-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur MZHH003, MEQC001"
+    },
+    {
+      "id": "S2",
+      "line": 65,
+      "patient": "CH1+",
+      "sev": "alerte",
+      "msg": "3 actes CCAM, code association manquant sur MZHH003, MEQC001, MEQC002"
+    },
+    {
+      "id": "CH1",
+      "line": 67,
+      "patient": "CH1+",
+      "sev": "info",
+      "msg": "MZHH003 100 % + MEQC001 75 % + MEQC002 50 %"
+    },
+    {
+      "id": "S2",
+      "line": 68,
+      "patient": "CH1-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur MZHH003, MEQC001"
+    },
+    {
+      "id": "D3",
+      "line": 70,
+      "patient": "DA4+",
+      "sev": "alerte",
+      "msg": "HBQK389"
+    },
+    {
+      "id": "DA4",
+      "line": 70,
+      "patient": "DA4+",
+      "sev": "bloq",
+      "msg": "HBQK389 (radio diagnostique) avec HBFD033 (endodontie) sur la dent 36"
+    },
+    {
+      "id": "S2",
+      "line": 70,
+      "patient": "DA4+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBQK389, HBFD033"
+    },
+    {
+      "id": "D3",
+      "line": 72,
+      "patient": "DA4-",
+      "sev": "alerte",
+      "msg": "HBQK389"
+    },
+    {
+      "id": "S2",
+      "line": 72,
+      "patient": "DA4-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBQK389, HBFD033"
+    },
+    {
+      "id": "DA5",
+      "line": 74,
+      "patient": "DA5+",
+      "sev": "bloq",
+      "msg": "GELE001 – Intubation trachéale par fibroscopie ou dispositif laryngé particulier : aucun acte principal de la séance ne l’autorise"
+    },
+    {
+      "id": "S2",
+      "line": 75,
+      "patient": "DA5-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur AALA002, GELE001"
+    },
+    {
+      "id": "DA6",
+      "line": 77,
+      "patient": "DA6+",
+      "sev": "bloq",
+      "msg": "Dents 11 hors 1res et 2es molaires permanentes ; patient de 46 ans"
+    },
+    {
+      "id": "A4",
+      "line": 78,
+      "patient": "DA6-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "DA7",
+      "line": 79,
+      "patient": "DA7+",
+      "sev": "bloq",
+      "msg": "Codes 4, 1 dans la même séance"
+    },
+    {
+      "id": "IC1",
+      "line": 83,
+      "patient": "IC1+",
+      "sev": "bloq",
+      "msg": "BHQP002 et BZQP003 le 04/12/2026 : ne peut pas être facturé avec l'acte Biomicroscopie de l'œil aux ultrasons (BZQP003)"
+    },
+    {
+      "id": "IC2",
+      "line": 86,
+      "patient": "IC2+",
+      "sev": "alerte",
+      "msg": "DZQM006 et DEQP003 le 04/12/2026 : la réalisation de l'électrocardiographie sur au moins 12 dérivations (DEQP003) ne peut pas être facturée en sus de l'échographie du cœur et des vaisseaux intrathoraciques à l’excep"
+    },
+    {
+      "id": "N14",
+      "line": 86,
+      "patient": "IC2+",
+      "sev": "info",
+      "msg": "Base 96.25 € pour un tarif CCAM de 94.28 € – Échographie-doppler transthoracique du cœur et des vaisseaux"
+    },
+    {
+      "id": "S2",
+      "line": 86,
+      "patient": "IC2+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur DZQM006, DEQP003"
+    },
+    {
+      "id": "N14",
+      "line": 88,
+      "patient": "IC2-",
+      "sev": "info",
+      "msg": "Base 96.25 € pour un tarif CCAM de 94.28 € – Échographie-doppler transthoracique du cœur et des vaisseaux"
+    },
+    {
+      "id": "D3",
+      "line": 89,
+      "patient": "IC3+",
+      "sev": "alerte",
+      "msg": "HBQK002"
+    },
+    {
+      "id": "IC3",
+      "line": 89,
+      "patient": "IC3+",
+      "sev": "alerte",
+      "msg": "HBQK002 le jour de la pose d’implant LBLD015"
+    },
+    {
+      "id": "S2",
+      "line": 89,
+      "patient": "IC3+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBQK002, LBLD015"
+    },
+    {
+      "id": "D11",
+      "line": 90,
+      "patient": "IC3+",
+      "sev": "info",
+      "msg": "LBLD015 – Facturation :  - prise en charge dans le cadre du traitement des agénésies dentaires multiples liées à une maladie rare - prise en charge dans le cadre du traitement implantoprothétique des séquelles d'une tumeur de la c"
+    },
+    {
+      "id": "D4",
+      "line": 90,
+      "patient": "IC3+",
+      "sev": "alerte",
+      "msg": "LBLD015"
+    },
+    {
+      "id": "D3",
+      "line": 91,
+      "patient": "IC3-",
+      "sev": "alerte",
+      "msg": "HBQK002"
+    },
+    {
+      "id": "S2",
+      "line": 91,
+      "patient": "IC3-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBQK002, HBMD038"
+    },
+    {
+      "id": "A4",
+      "line": 93,
+      "patient": "IC4+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2009"
+    },
+    {
+      "id": "D3",
+      "line": 93,
+      "patient": "IC4+",
+      "sev": "alerte",
+      "msg": "LAQK001"
+    },
+    {
+      "id": "IC4",
+      "line": 93,
+      "patient": "IC4+",
+      "sev": "alerte",
+      "msg": "LAQK001 chez un patient de 17 ans en orthodontie : vérifier le début du traitement avant 16 ans ou la chirurgie orthognathique"
+    },
+    {
+      "id": "A4",
+      "line": 95,
+      "patient": "IC4-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "D3",
+      "line": 95,
+      "patient": "IC4-",
+      "sev": "alerte",
+      "msg": "LAQK001"
+    },
+    {
+      "id": "IC5",
+      "line": 97,
+      "patient": "IC5+",
+      "sev": "bloq",
+      "msg": "YYYY044 avec MZHH003 (chapitre 13)"
+    },
+    {
+      "id": "S2",
+      "line": 97,
+      "patient": "IC5+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur YYYY044, MZHH003"
+    },
+    {
+      "id": "V1",
+      "line": 100,
+      "patient": "V1+",
+      "sev": "bloq",
+      "msg": "Vernis fluoré pour un patient de 46 ans (pris en charge de 1 à 26 ans, risque carieux élevé)"
+    },
+    {
+      "id": "A4",
+      "line": 101,
+      "patient": "V1-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "A4",
+      "line": 102,
+      "patient": "V2+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "A4",
+      "line": 103,
+      "patient": "V2+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "A4",
+      "line": 104,
+      "patient": "V2+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "V2",
+      "line": 104,
+      "patient": "V2+",
+      "sev": "alerte",
+      "msg": "3 vernis fluorés HBLD045 dans l’année (01/02/2026, 01/06/2026, 04/12/2026) : 2 séances par an prises en charge"
+    },
+    {
+      "id": "A4",
+      "line": 105,
+      "patient": "V2-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "A4",
+      "line": 106,
+      "patient": "V2-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    }
+  ]
+}

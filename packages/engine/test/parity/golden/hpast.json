@@ -1,0 +1,7 @@
+{
+  "scenario": {
+    "name": "hpast",
+    "today": "fixtures/hpast.csv"
+  },
+  "issues": []
+}

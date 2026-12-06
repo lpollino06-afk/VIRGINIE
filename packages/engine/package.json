@@ -1,0 +1,13 @@
+{
+  "name": "@cfs/engine",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "description": "Moteur de règles PUR : actes + historique + configuration + référentiels → points de contrôle. Aucun accès disque ni réseau.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@cfs/shared": "*"
+  }
+}

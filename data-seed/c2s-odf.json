@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "name": "c2s-odf",
+    "version": "2024-02-23",
+    "effectiveDate": "2024-02-23",
+    "source": "Arrêté du 23 février 2024 (panier C2S, orthopédie dento-faciale ; docs/sources/tarifs-orthodontie-C2S.pdf) — extrait de legacy/controle-facturation.html (v1.6)"
+  },
+  "tarifs": [
+    {
+      "coef": 5,
+      "tarifResponsabilite": 10.75,
+      "tarifMaximum": 10.75,
+      "libelle": "séance de surveillance"
+    },
+    {
+      "coef": 15,
+      "tarifResponsabilite": 32.25,
+      "tarifMaximum": 32.25,
+      "libelle": "examen avec prise d’empreinte et diagnostic"
+    },
+    {
+      "coef": 50,
+      "tarifResponsabilite": 107.5,
+      "tarifMaximum": 107.5,
+      "libelle": "contention 2e année"
+    },
+    {
+      "coef": 60,
+      "tarifResponsabilite": 129,
+      "tarifMaximum": 129,
+      "libelle": "orthopédie des malformations, période d’attente"
+    },
+    {
+      "coef": 75,
+      "tarifResponsabilite": 161.25,
+      "tarifMaximum": 161.25,
+      "libelle": "contention 1re année"
+    },
+    {
+      "coef": 90,
+      "tarifResponsabilite": 193.5,
+      "tarifMaximum": 464,
+      "libelle": "semestre de traitement actif (464 € avec multiattaches, 333 € sans)"
+    },
+    {
+      "coef": 180,
+      "tarifResponsabilite": 387,
+      "tarifMaximum": 387,
+      "libelle": "disjonction intermaxillaire rapide"
+    },
+    {
+      "coef": 200,
+      "tarifResponsabilite": 430,
+      "tarifMaximum": 430,
+      "libelle": "orthopédie des malformations, forfait annuel"
+    }
+  ],
+  "preChirurgieOu16Ans": {
+    "coef": 90,
+    "tarifMaximum": 381.12,
+    "note": "Valeur codée en dur dans le legacy (règle C6), source à confirmer : voir docs/QUESTIONS-METIER.md Q4."
+  }
+}

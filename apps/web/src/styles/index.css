@@ -1,0 +1,220 @@
+/*
+ * Design system — Contrôle facturation santé.
+ *
+ * Esprit : poste de contrôle clinique, clair et précis.
+ * Fond gris-bleu très clair (pas blanc), cartes blanches, bleu médical pour l'identité.
+ * Gravités : rouge = Bloquant, ambre = Alerte, ardoise = Info, vert = Conforme,
+ * toujours accompagnées d'une icône et d'un libellé (jamais la couleur seule).
+ *
+ * Deux familles de couleurs de gravité :
+ *  - `--bloq`, `--alerte`… : TEXTE et icônes (contraste AA ≥ 4,5:1 sur leur fond) ;
+ *  - `--bloq-mark`, `--alerte-mark`, `--ok-mark` : REMPLISSAGES de graphiques (barre segmentée),
+ *    validés pour la distinction daltonisme (scripts/validate_palette.js, clair et sombre).
+ */
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-2: #f0f3f8;
+  --surface-3: #e5eaf1;
+  --ink: #111827;
+  --muted: #586274;
+  --line: #e2e7ee;
+  --line-strong: #c9d2de;
+  --brand: #1d5bd8;
+  --brand-hover: #174bb5;
+  --brand-ink: #ffffff;
+  --brand-soft: #eaf1fe;
+  --focus: #1d5bd8;
+
+  --bloq: #b42318;
+  --bloq-soft: #fdeeec;
+  --alerte: #a14a04;
+  --alerte-soft: #fff4e2;
+  --info: #475467;
+  --info-soft: #eef1f6;
+  --ok: #0f7449;
+  --ok-soft: #e7f6ee;
+
+  --bloq-mark: #c92a2a;
+  --alerte-mark: #e9a20f;
+  --ok-mark: #1c9d6b;
+
+  --shadow-sm: 0 1px 2px rgb(16 24 40 / 0.05);
+  --shadow-md: 0 8px 24px -8px rgb(16 24 40 / 0.14), 0 2px 6px rgb(16 24 40 / 0.04);
+  --shadow-lg: 0 24px 64px -16px rgb(16 24 40 / 0.24);
+}
+
+.dark {
+  --bg: #0d131c;
+  --surface: #131b26;
+  --surface-2: #1a2431;
+  --surface-3: #223042;
+  --ink: #e6ecf3;
+  --muted: #98a6b8;
+  --line: #243142;
+  --line-strong: #33445a;
+  --brand: #6f9dff;
+  --brand-hover: #8cb0ff;
+  --brand-ink: #0b1220;
+  --brand-soft: #182a4a;
+  --focus: #8cb0ff;
+
+  --bloq: #ff8a80;
+  --bloq-soft: #3a1a1a;
+  --alerte: #f5b453;
+  --alerte-soft: #33260f;
+  --info: #b2bfd0;
+  --info-soft: #1d2735;
+  --ok: #6fd6a2;
+  --ok-soft: #12291f;
+
+  --bloq-mark: #d23f45;
+  --alerte-mark: #c3962b;
+  --ok-mark: #2a9a6c;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 8px 28px -10px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 24px 64px -16px rgb(0 0 0 / 0.75);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-focus: var(--focus);
+  --color-bloq: var(--bloq);
+  --color-bloq-soft: var(--bloq-soft);
+  --color-alerte: var(--alerte);
+  --color-alerte-soft: var(--alerte-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-bloq-mark: var(--bloq-mark);
+  --color-alerte-mark: var(--alerte-mark);
+  --color-ok-mark: var(--ok-mark);
+
+  --font-sans: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+
+  --shadow-card: var(--shadow-sm);
+  --shadow-pop: var(--shadow-md);
+  --shadow-sheet: var(--shadow-lg);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    font-size: 16px;
+    line-height: 1.55;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--brand) 22%, transparent);
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Barre de défilement discrète, cohérente dans les deux thèmes. */
+@layer utilities {
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
+  }
+}
+
+/* Réglage système « réduire les animations » : aucune animation CSS. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Impression (rapport PDF) : toujours sur fond blanc, quel que soit le thème. */
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #111827 !important;
+  }
+  @page {
+    margin: 14mm;
+  }
+}
+
+/* Reflet des squelettes de chargement. */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Contour animé de la zone de dépôt quand un fichier la survole. */
+@keyframes dash-march {
+  to {
+    background-position:
+      100% 0,
+      0 100%,
+      0 0,
+      100% 100%;
+  }
+}
+.drop-active {
+  background-image:
+    linear-gradient(90deg, var(--brand) 50%, transparent 50%),
+    linear-gradient(90deg, var(--brand) 50%, transparent 50%),
+    linear-gradient(0deg, var(--brand) 50%, transparent 50%),
+    linear-gradient(0deg, var(--brand) 50%, transparent 50%);
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  background-size:
+    16px 2px,
+    16px 2px,
+    2px 16px,
+    2px 16px;
+  background-position:
+    0 0,
+    100% 100%,
+    0 100%,
+    100% 0;
+  animation: dash-march 0.6s linear infinite;
+}

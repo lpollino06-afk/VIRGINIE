@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "name": "c2s-dentaire",
+    "version": "2026",
+    "effectiveDate": "2026-01-01",
+    "source": "Convention dentaire, annexe XVIII (tarifs C2S au 1er janvier 2026), même mémo — extrait de legacy/controle-facturation.html (v1.6)"
+  },
+  "tarifs": [
+    {
+      "code": "HBLD031",
+      "codification": "FDA",
+      "tarifResponsabilite": 182.75,
+      "tarifMaximum": 993.28
+    },
+    {
+      "code": "HBLD032",
+      "codification": "FDA",
+      "tarifResponsabilite": 182.75,
+      "tarifMaximum": 523.32
+    },
+    {
+      "code": "HBLD035",
+      "codification": "FDA",
+      "tarifResponsabilite": 365.5,
+      "tarifMaximum": 2054.02
+    },
+    {
+      "code": "HBLD083",
+      "codification": "FDA",
+      "tarifResponsabilite": 150.5,
+      "tarifMaximum": 712.76
+    },
+    {
+      "code": "HBLD101",
+      "codification": "FDA",
+      "tarifResponsabilite": 129,
+      "tarifMaximum": 624.36
+    },
+    {
+      "code": "HBLD123",
+      "codification": "FDA",
+      "tarifResponsabilite": 107.5,
+      "tarifMaximum": 441.61
+    },
+    {
+      "code": "HBLD138",
+      "codification": "FDA",
+      "tarifResponsabilite": 139.75,
+      "tarifMaximum": 651.35
+    },
+    {
+      "code": "HBLD148",
+      "codification": "FDA",
+      "tarifResponsabilite": 129,
+      "tarifMaximum": 441.61
+    },
+    {
+      "code": "HBLD215",
+      "codification": "FDA",
+      "tarifResponsabilite": 150.5,
+      "tarifMaximum": 475.49
+    },
+    {
+      "code": "HBLD224",
+      "codification": "FDA",
+      "tarifResponsabilite": 86,
+      "tarifMaximum": 369.02
+    },
+    {
+      "code": "HBLD231",
+      "codification": "FDA",
+      "tarifResponsabilite": 139.75,
+      "tarifMaximum": 448.51
+    },
+    {
+      "code": "HBLD232",
+      "codification": "FDA",
+      "tarifResponsabilite": 172,
+      "tarifMaximum": 492.58
+    },
+    {
+      "code": "HBLD259",
+      "codification": "FDA",
+      "tarifResponsabilite": 365.5,
+      "tarifMaximum": 1134.35
+    },
+    {
+      "code": "HBLD262",
+      "codification": "FDA",
+      "tarifResponsabilite": 161.25,
+      "tarifMaximum": 482.23
+    },
+    {
+      "code": "HBLD270",
+      "codification": "FDA",
+      "tarifResponsabilite": 118.25,
+      "tarifMaximum": 441.61
+    },
+    {
+      "code": "HBLD349",
+      "codification": "FDA",
+      "tarifResponsabilite": 172,
+      "tarifMaximum": 770.12
+    },
+    {
+      "code": "HBLD364",
+      "codification": "FDA",
+      "tarifResponsabilite": 64.5,
+      "tarifMaximum": 280.4
+    },
+    {
+      "code": "HBLD370",
+      "codification": "FDA",
+      "tarifResponsabilite": 161.25,
+      "tarifMaximum": 736.37
+    },
+    {
+      "code": "HBLD371",
+      "codification": "FDA",
+      "tarifResponsabilite": 96.75,
+      "tarifMaximum": 390.61
+    },
+    {
+      "code": "HBLD476",
+      "codification": "FDA",
+      "tarifResponsabilite": 75.25,
+      "tarifMaximum": 316.1
+    },
+    {
+      "code": "YYYY176",
+      "codification": "FDA",
+      "tarifResponsabilite": 21.5,
+      "tarifMaximum": 48.38
+    },
+    {
+      "code": "YYYY246",
+      "codification": "FDA",
+      "tarifResponsabilite": 64.5,
+      "tarifMaximum": 118.16
+    },
+    {
+      "code": "YYYY275",
+      "codification": "FDA",
+      "tarifResponsabilite": 43,
+      "tarifMaximum": 83.29
+    },
+    {
+      "code": "YYYY389",
+      "codification": "FDA",
+      "tarifResponsabilite": 129,
+      "tarifMaximum": 189.09
+    },
+    {
+      "code": "YYYY426",
+      "codification": "FDA",
+      "tarifResponsabilite": 107.5,
+      "tarifMaximum": 170.4
+    },
+    {
+      "code": "YYYY478",
+      "codification": "FDA",
+      "tarifResponsabilite": 86,
+      "tarifMaximum": 146.31
+    },
+    {
+      "code": "HBLD033",
+      "codification": "FDC",
+      "tarifResponsabilite": 279.5,
+      "tarifMaximum": 845.78
+    },
+    {
+      "code": "HBLD038",
+      "codification": "FDC",
+      "tarifResponsabilite": 120,
+      "tarifMaximum": 281.91
+    },
+    {
+      "code": "HBLD073",
+      "codification": "FDC",
+      "tarifResponsabilite": 120,
+      "tarifMaximum": 453.2
+    },
+    {
+      "code": "HBLD090",
+      "codification": "FDC",
+      "tarifResponsabilite": 70,
+      "tarifMaximum": 130
+    },
+    {
+      "code": "HBLD099",
+      "codification": "FDC",
+      "tarifResponsabilite": 279.5,
+      "tarifMaximum": 1359.6
+    },
+    {
+      "code": "HBLD350",
+      "codification": "FDC",
+      "tarifResponsabilite": 120,
+      "tarifMaximum": 434.85
+    },
+    {
+      "code": "HBLD490",
+      "codification": "FDC",
+      "tarifResponsabilite": 10,
+      "tarifMaximum": 54.28
+    },
+    {
+      "code": "HBLD634",
+      "codification": "FDC",
+      "tarifResponsabilite": 120,
+      "tarifMaximum": 485.68
+    },
+    {
+      "code": "HBLD680",
+      "codification": "FDC",
+      "tarifResponsabilite": 120,
+      "tarifMaximum": 485.68
+    },
+    {
+      "code": "HBLD745",
+      "codification": "FDC",
+      "tarifResponsabilite": 70,
+      "tarifMaximum": 130
+    },
+    {
+      "code": "HBLD785",
+      "codification": "FDC",
+      "tarifResponsabilite": 279.5,
+      "tarifMaximum": 1414.71
+    },
+    {
+      "code": "HBKD140",
+      "codification": "FDR",
+      "tarifResponsabilite": 120.4,
+      "tarifMaximum": 224.32
+    },
+    {
+      "code": "HBKD212",
+      "codification": "FDR",
+      "tarifResponsabilite": 68.8,
+      "tarifMaximum": 132.57
+    },
+    {
+      "code": "HBKD213",
+      "codification": "FDR",
+      "tarifResponsabilite": 103.2,
+      "tarifMaximum": 193.75
+    },
+    {
+      "code": "HBKD244",
+      "codification": "FDR",
+      "tarifResponsabilite": 137.6,
+      "tarifMaximum": 254.93
+    },
+    {
+      "code": "HBKD300",
+      "codification": "FDR",
+      "tarifResponsabilite": 51.6,
+      "tarifMaximum": 101.97
+    },
+    {
+      "code": "HBKD396",
+      "codification": "FDR",
+      "tarifResponsabilite": 17.2,
+      "tarifMaximum": 47.55
+    },
+    {
+      "code": "HBKD431",
+      "codification": "FDR",
+      "tarifResponsabilite": 34.4,
+      "tarifMaximum": 78.12
+    },
+    {
+      "code": "HBKD462",
+      "codification": "FDR",
+      "tarifResponsabilite": 86,
+      "tarifMaximum": 163.14
+    },
+    {
+      "code": "HBMD017",
+      "codification": "FDR",
+      "tarifResponsabilite": 21.5,
+      "tarifMaximum": 86.68
+    },
+    {
+      "code": "HBMD020",
+      "codification": "FDR",
+      "tarifResponsabilite": 21.5,
+      "tarifMaximum": 79.85
+    },
+    {
+      "code": "HBMD114",
+      "codification": "FDR",
+      "tarifResponsabilite": 32.25,
+      "tarifMaximum": 118.91
+    },
+    {
+      "code": "HBMD134",
+      "codification": "FDR",
+      "tarifResponsabilite": 150.5,
+      "tarifMaximum": 530.22
+    },
+    {
+      "code": "HBMD174",
+      "codification": "FDR",
+      "tarifResponsabilite": 161.25,
+      "tarifMaximum": 571
+    },
+    {
+      "code": "HBMD198",
+      "codification": "FDR",
+      "tarifResponsabilite": 75.25,
+      "tarifMaximum": 252.13
+    },
+    {
+      "code": "HBMD226",
+      "codification": "FDR",
+      "tarifResponsabilite": 129,
+      "tarifMaximum": 448.65
+    },
+    {
+      "code": "HBMD228",
+      "codification": "FDR",
+      "tarifResponsabilite": 96.75,
+      "tarifMaximum": 328.99
+    },
+    {
+      "code": "HBMD245",
+      "codification": "FDR",
+      "tarifResponsabilite": 64.5,
+      "tarifMaximum": 214.04
+    },
+    {
+      "code": "HBMD286",
+      "codification": "FDR",
+      "tarifResponsabilite": 107.5,
+      "tarifMaximum": 367.07
+    },
+    {
+      "code": "HBMD322",
+      "codification": "FDR",
+      "tarifResponsabilite": 43,
+      "tarifMaximum": 149.51
+    },
+    {
+      "code": "HBMD329",
+      "codification": "FDR",
+      "tarifResponsabilite": 118.25,
+      "tarifMaximum": 407.86
+    },
+    {
+      "code": "HBMD356",
+      "codification": "FDR",
+      "tarifResponsabilite": 21.5,
+      "tarifMaximum": 84.5
+    },
+    {
+      "code": "HBMD373",
+      "codification": "FDR",
+      "tarifResponsabilite": 86,
+      "tarifMaximum": 290.22
+    },
+    {
+      "code": "HBMD387",
+      "codification": "FDR",
+      "tarifResponsabilite": 139.75,
+      "tarifMaximum": 489.43
+    },
+    {
+      "code": "HBMD404",
+      "codification": "FDR",
+      "tarifResponsabilite": 53.75,
+      "tarifMaximum": 183.47
+    },
+    {
+      "code": "HBLD006",
+      "codification": "FDC",
+      "tarifResponsabilite": 30,
+      "tarifMaximum": 150
+    }
+  ]
+}

@@ -1,0 +1,1310 @@
+{
+  "version": "1.6",
+  "nombre": 163,
+  "regles": [
+    {
+      "id": "A1",
+      "categorie": "Administratif",
+      "gravite": "bloq",
+      "libelle": "Champs obligatoires manquants (date, praticien, dossier, code)",
+      "source": "Facturation de base",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "A2",
+      "categorie": "Administratif",
+      "gravite": "bloq",
+      "libelle": "NIR absent ou clé de contrôle invalide",
+      "source": "Identification de l’assuré",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "A3",
+      "categorie": "Administratif",
+      "gravite": "alerte",
+      "libelle": "Date de naissance absente ou postérieure aux soins",
+      "source": "Identification du bénéficiaire",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "A4",
+      "categorie": "Administratif",
+      "gravite": "info",
+      "libelle": "NIR et date de naissance discordants (NIR de l’ouvrant droit ?)",
+      "source": "Identification du bénéficiaire",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "F1",
+      "categorie": "Facturation",
+      "gravite": "info",
+      "libelle": "Facture annulée par un avoir dans la même extraction (neutralisée)",
+      "source": "Suivi des avoirs",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "F2",
+      "categorie": "Facturation",
+      "gravite": "info",
+      "libelle": "Avoir sur une facture absente de l’extraction",
+      "source": "Suivi des avoirs",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "F3",
+      "categorie": "Facturation",
+      "gravite": "alerte",
+      "libelle": "Acte annulé puis refacturé sous un autre praticien ou à une autre date",
+      "source": "NGAP art. 5 ; Liste art. I-4 (acte effectué personnellement)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "F4",
+      "categorie": "Facturation",
+      "gravite": "bloq",
+      "libelle": "Double facturation : même patient, même acte, même date, non annulé",
+      "source": "Liste art. I-12",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "F5",
+      "categorie": "Facturation",
+      "gravite": "alerte",
+      "libelle": "FSE en mode dégradé ou non sécurisé : adresser par courrier à la caisse les pièces justificatives (feuille de soins papier)",
+      "source": "Procédure SESAM-Vitale, mode dégradé (ameli)",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "F6",
+      "categorie": "Facturation",
+      "gravite": "alerte",
+      "libelle": "Facture établie après le délai de transmission (3 jours ouvrés en paiement direct, 8 en tiers payant)",
+      "source": "CSS art. R161-47 ; seuil réglable dans Paramètres",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "F7",
+      "categorie": "Facturation",
+      "gravite": "bloq",
+      "libelle": "Acte de plus de 2 ans : prescription des prestations",
+      "source": "CSS art. L332-1",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "C1",
+      "categorie": "Mutuelle",
+      "gravite": "bloq",
+      "libelle": "Bénéficiaire C2S avec une part patient : tiers payant intégral attendu",
+      "source": "C2S, dispense d’avance de frais",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "C2",
+      "categorie": "Mutuelle",
+      "gravite": "bloq",
+      "libelle": "Bénéficiaire C2S : dépassement sur un acte de soins",
+      "source": "C2S, tarifs opposables",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "C3",
+      "categorie": "Mutuelle",
+      "gravite": "info",
+      "libelle": "Bénéficiaire C2S : dépassement en ODF ou prothèse, vérifier le plafond C2S",
+      "source": "C2S, paniers et plafonds",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "M5",
+      "categorie": "Mutuelle",
+      "gravite": "alerte",
+      "libelle": "Part complémentaire sans n° d’adhérent AMC",
+      "source": "Tiers payant complémentaire",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "O10",
+      "categorie": "ODF",
+      "gravite": "alerte",
+      "libelle": "Coefficient TO non prévu par la NGAP",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O11",
+      "categorie": "ODF",
+      "gravite": "alerte",
+      "libelle": "Début de traitement estimé après 16 ans (d’après le n° de semestre)",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O12",
+      "categorie": "ODF",
+      "gravite": "alerte",
+      "libelle": "Patient de 16 ans ou plus en ODF, date de début inconnue",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D6",
+      "categorie": "Dossier",
+      "gravite": "info",
+      "libelle": "Acte prothétique : devis signé à vérifier (non présent dans l’export)",
+      "source": "Convention dentaire ; devis préalable",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D7",
+      "categorie": "Dossier",
+      "gravite": "info",
+      "libelle": "Dépassement facturé : vérifier devis et information du patient",
+      "source": "Information du patient",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D8",
+      "categorie": "Dossier",
+      "gravite": "alerte",
+      "libelle": "Dépassement de plus de 70 € ou dispositif sur mesure : devis écrit obligatoire",
+      "source": "Règles d’information du patient (DGCCRF)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D9",
+      "categorie": "Dossier",
+      "gravite": "bloq",
+      "libelle": "Honoraire supérieur à l’honoraire limite de facturation (panier RAC 0 ou RAC modéré)",
+      "source": "Convention dentaire, annexe V (plafonds au 1er janvier 2026)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S11",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Deux détartrages HBJD001 à taux plein dans la même séance : le second se facture à 50 %",
+      "source": "HBJD001 non associable à lui-même à taux plein (ameli)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S12",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Plus de 2 détartrages HBJD001 pour un patient : 2 actes au plus par période de 6 mois",
+      "source": "Note de facturation HBJD001",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "C4",
+      "categorie": "Mutuelle",
+      "gravite": "alerte",
+      "libelle": "Dépassement sur un soin conservateur ou chirurgical : tarif opposable obligatoire (hors inlay-onlay et actes à entente directe)",
+      "source": "Convention dentaire ; soins à tarifs opposables",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "M1",
+      "categorie": "Mutuelle",
+      "gravite": "bloq",
+      "libelle": "Droits AMO expirés à la date des soins",
+      "source": "Ouverture des droits",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "M2",
+      "categorie": "Mutuelle",
+      "gravite": "bloq",
+      "libelle": "Tiers payant AMC sans mutuelle ou sans n° d’adhérent",
+      "source": "Tiers payant complémentaire",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "M3",
+      "categorie": "Mutuelle",
+      "gravite": "bloq",
+      "libelle": "Droits AMC expirés à la date des soins",
+      "source": "Tiers payant complémentaire",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "M4",
+      "categorie": "Mutuelle",
+      "gravite": "alerte",
+      "libelle": "Parts AMO + AMC + patient ≠ montant facturé",
+      "source": "Ventilation du paiement",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "N1",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Code CCAM mal formé ou lettre clé NGAP inconnue",
+      "source": "Liste art. I-3 ; NGAP annexe 2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N2",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Lettre clé incompatible avec la qualification du praticien",
+      "source": "NGAP annexe 2 ; 3e partie titre I",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N3",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Localisation dentaire absente ou hors norme ISO 3950",
+      "source": "Liste art. I-3",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N4",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Plus de 4 modificateurs, ou modificateur inconnu",
+      "source": "Liste art. I-9, III-2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N5",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Modificateur N hors conditions (dent permanente, < 13 ans)",
+      "source": "Liste art. III-2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N6",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Modificateur 9 hors de la cohorte d’âge (1–26 ans en 2026, puis 27 en 2027, 28 en 2028)",
+      "source": "Liste art. III-2 ; avenant 1 à la convention dentaire",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N7",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Modificateur E / A hors condition d’âge",
+      "source": "Liste art. III-2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N8",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Modificateurs d’urgence O/U/P/S/F cumulés ou répétés pour un même patient",
+      "source": "Liste art. III-2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N9",
+      "categorie": "Nomenclature",
+      "gravite": "alerte",
+      "libelle": "Modificateur U ou F incohérent avec l’heure ou le jour",
+      "source": "Liste art. III-2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N10",
+      "categorie": "Nomenclature",
+      "gravite": "alerte",
+      "libelle": "Modificateur CCAM porté sur un acte NGAP",
+      "source": "Liste art. III-3 A",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N11",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Modificateur K réservé aux spécialistes en chirurgie orale (dentaire)",
+      "source": "Liste art. III-2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N12",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Code absent de la CCAM enregistrée",
+      "source": "Liste art. I-2 (acte non inscrit : non pris en charge)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N18",
+      "categorie": "Nomenclature",
+      "gravite": "alerte",
+      "libelle": "Acte remboursable facturé en non remboursable (NR)",
+      "source": "Liste art. I-2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N13",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Modificateur non autorisé pour ce code (référentiel)",
+      "source": "Liste art. I-9",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N15",
+      "categorie": "Nomenclature",
+      "gravite": "alerte",
+      "libelle": "Qualification incohérente : le praticien facture CD (omnipraticien) et Z ou CSD (spécialiste)",
+      "source": "NGAP annexe 2 ; 3e partie titre I",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N16",
+      "categorie": "Nomenclature",
+      "gravite": "alerte",
+      "libelle": "Coefficient absent de la NGAP pour cette lettre clé",
+      "source": "NGAP (version enregistrée)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N17",
+      "categorie": "Nomenclature",
+      "gravite": "info",
+      "libelle": "Cotation Z non retrouvée dans la NGAP (ni seule, ni en addition de deux actes) : vérifier les actes et le supplément de numérisation",
+      "source": "NGAP 3e partie, titre I, art. 2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N14",
+      "categorie": "Nomenclature",
+      "gravite": "info",
+      "libelle": "Base de remboursement différente du tarif du référentiel",
+      "source": "Liste Livre II",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S1",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Consultation et acte technique CCAM facturés dans le même temps",
+      "source": "Liste art. III-3 A",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S2",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Plusieurs actes CCAM sans code association",
+      "source": "Liste art. III-3 B",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S3",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Code association invalide (1 à 5 attendus)",
+      "source": "Liste art. III-3, annexe 2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S4",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Code association 5 sans justification au dossier",
+      "source": "Liste art. III-3 B 2 h",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S5",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Actes CCAM + NGAP (hors TO) : plus de 2 actes tarifés",
+      "source": "Liste art. III-3, cas particulier",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S6",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Doublon : même code, même dent, même jour",
+      "source": "Liste art. I-12",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S7",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "SNP cumulée avec un acte technique",
+      "source": "NGAP art. 14.1.4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S8",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "SNP sans régulation SAS / centre 15",
+      "source": "NGAP art. 14.1.4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S9",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Plus de 10 SNP dans la semaine pour un praticien",
+      "source": "NGAP art. 14.1.4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "S10",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "CXD sans situation de handicap renseignée",
+      "source": "NGAP art. 15 B (CBX / CXD)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O1",
+      "categorie": "ODF",
+      "gravite": "bloq",
+      "libelle": "Traitement TO sans accord préalable",
+      "source": "NGAP 2e partie, titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O2",
+      "categorie": "ODF",
+      "gravite": "bloq",
+      "libelle": "Traitement débuté après le 16e anniversaire (hors pré-chirurgie)",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O3",
+      "categorie": "ODF",
+      "gravite": "bloq",
+      "libelle": "Traitement débuté plus de 6 mois après l’accord (accord caduc)",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O4",
+      "categorie": "ODF",
+      "gravite": "alerte",
+      "libelle": "Accord préalable de plus d’un an : renouvellement annuel requis",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O5",
+      "categorie": "ODF",
+      "gravite": "bloq",
+      "libelle": "Au-delà du plafond de 540 TO (6 semestres)",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O6",
+      "categorie": "ODF",
+      "gravite": "alerte",
+      "libelle": "Denture lactéale ou mixte : plus de 3 semestres",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O7",
+      "categorie": "ODF",
+      "gravite": "alerte",
+      "libelle": "Plus de 2 séances de surveillance par semestre",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O8",
+      "categorie": "ODF",
+      "gravite": "bloq",
+      "libelle": "Pré-chirurgie après 16 ans : un seul semestre, non renouvelable",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "O9",
+      "categorie": "ODF",
+      "gravite": "alerte",
+      "libelle": "Date de début de traitement ODF manquante",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD1",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Majoration de coordination (MCS, MCC, MCG) avec un dépassement d’honoraires",
+      "source": "NGAP art. 2 bis",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MC1",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "MCS facturée par un généraliste ou avec une consultation de médecine générale (G, GS, VG) : majoration réservée au spécialiste correspondant",
+      "source": "Convention médicale 2024, art. 16.2 et annexe 11 ; mémo ameli 01/01/2026",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MC2",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "MCS sans consultation de spécialiste le même jour : la majoration s’ajoute à la consultation (CS, CNP…)",
+      "source": "Convention médicale 2024, annexe 11 ; mémo ameli 01/01/2026",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MC3",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "MCS facturée plusieurs fois le même jour par le même praticien pour le même patient",
+      "source": "Convention médicale 2024, annexe 11",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MC4",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "MCS avec un avis ponctuel de consultant (APC, APY, ACD) : cumul à vérifier",
+      "source": "NGAP art. 18 (avis ponctuel de consultant) ; convention médicale 2024",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "NT1",
+      "categorie": "Nomenclature",
+      "gravite": "alerte",
+      "libelle": "Base de remboursement différente du tarif NGAP en vigueur (valeur de la lettre clé × coefficient)",
+      "source": "Tarifs conventionnels métropole (annexes tarifaires des conventions, décisions UNCAM)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "NT2",
+      "categorie": "Nomenclature",
+      "gravite": "info",
+      "libelle": "Montant facturé inférieur au tarif NGAP en vigueur (sous-facturation possible)",
+      "source": "Tarifs conventionnels métropole",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PK1",
+      "categorie": "Paramédical",
+      "gravite": "alerte",
+      "libelle": "Kinésithérapie : plus de 30 séances de rééducation sur 12 mois pour le patient, vérifier le référentiel et la demande d’accord préalable",
+      "source": "NGAP titre XIV ; référentiels HAS / Assurance Maladie (art. L.162-1-7 CSS)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PO1",
+      "categorie": "Paramédical",
+      "gravite": "alerte",
+      "libelle": "Orthophonie : plus de 50 séances depuis le dernier bilan, un bilan de renouvellement est attendu",
+      "source": "NGAP titre IV, ch. II, art. 2 (séries de séances et renouvellement)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IC5",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Acte complémentaire YYYY044 facturé avec un acte des chapitres 1 à 19 de la CCAM",
+      "source": "Note de facturation YYYY044",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD2",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Téléconsultation (TC, TCG, TCS, TCH, TCK) avec MCS ou une majoration F, MM, MN",
+      "source": "NGAP art. 14.9.3",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD3",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Majoration d’urgence MU cumulée avec une majoration de nuit ou de dimanche",
+      "source": "NGAP art. 14.1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD4",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Majoration de nuit ou de dimanche incohérente avec l’heure ou le jour",
+      "source": "NGAP art. 14 (nuit : 20 h – 8 h, appel entre 19 h et 7 h)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD5",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "MHP cumulée avec F, MN, MM, MDD ou MDN",
+      "source": "NGAP art. 22-4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD6",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Téléexpertise TE2 cumulée avec un autre acte ou une majoration NGAP",
+      "source": "NGAP art. 14.9.4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD7",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Plus de 4 téléexpertises TE2 pour un même patient et un même médecin",
+      "source": "NGAP art. 14.9.4 (4 par an)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD8",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Lettre clé ou majoration incompatible avec l’âge du patient",
+      "source": "NGAP annexe 2 ; art. 14.7 (MEG), 15.2 (GL), 15.2.5 (MOP)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD9",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "GL1, GL2, GL3 ou IMT facturé plusieurs fois pour un même patient",
+      "source": "NGAP art. 15.2 (1 par an) ; IMT (1 seule fois)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD10",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Avis ponctuel de consultant répété en moins de 4 mois pour un même patient",
+      "source": "NGAP art. 18 B",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD11",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Dépassement sur un acte médical : tarifs opposables en centre de santé",
+      "source": "Accord national des centres de santé ; secteur 1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD12",
+      "categorie": "Médical",
+      "gravite": "info",
+      "libelle": "Part de téléconsultation supérieure à 20 % de l’activité du praticien dans l’extraction",
+      "source": "Convention médicale (seuil annuel 20 %, 40 % en psychiatrie)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD13",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "CsC et électrocardiogramme facturés ensemble : l’ECG est inclus dans la CsC",
+      "source": "NGAP art. 15.1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD14",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Biopsie cumulée avec une consultation : à facturer à 50 %",
+      "source": "Liste art. III-3 A 6 ; NGAP art. 18",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD15",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Spirométrie cumulée avec une consultation : patient de plus de 40 ans exigé",
+      "source": "Liste art. III-3 A 11",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD16",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Cumul consultation + acte réservé à certaines spécialités",
+      "source": "Liste art. III-3 A",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "DA1",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Acte bucco-dentaire facturé à 50 % alors qu’il est associable à taux plein : manque à gagner",
+      "source": "Liste art. III-3 B 2 g ; Grands principes CCAM bucco-dentaire (code 4)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "DA2",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Actes identiques à taux plein alors qu’ils ne sont pas associables à eux-mêmes à 100 %",
+      "source": "Liste art. III-3 B 2 g, modalités particulières",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "DA3",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Actes CCAM hors bucco-dentaire : 2 au plus par séance, le second à 50 %",
+      "source": "Liste art. III-3 B 1 ; Cahier d’exemples, § VII",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "DA4",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Radiographie diagnostique facturée avec un traitement endodontique sur la même dent",
+      "source": "Note du sous-paragraphe 07.02.02.06 ; Cahier d’exemples, § IV",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "DA5",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Geste complémentaire facturé sans l’acte principal qui l’autorise",
+      "source": "Liste art. I-6 ; Grands principes, § 2.2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "DA6",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Scellement de sillons hors 1res/2es molaires permanentes ou après 16 ans",
+      "source": "Note de facturation CCAM (HBBD…)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "DA7",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Code association 4 mélangé avec d’autres codes dans la séance",
+      "source": "Cahier d’exemples, § VII (le code 4 ne s’emploie pas avec un autre code)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N19",
+      "categorie": "Nomenclature",
+      "gravite": "alerte",
+      "libelle": "Montant incluant un modificateur (N ou 9) dont les conditions d’âge ou de dent ne sont pas remplies",
+      "source": "Liste art. III-2 et annexe 1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N20",
+      "categorie": "Nomenclature",
+      "gravite": "info",
+      "libelle": "Acte remboursable sous conditions facturé en non remboursable : vérifier que les conditions ne sont pas remplies",
+      "source": "CCAM, remboursement sous conditions",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D10",
+      "categorie": "Dossier",
+      "gravite": "info",
+      "libelle": "Acte soumis à accord préalable (CCAM) : vérifier l’accord, absent de l’export",
+      "source": "Liste art. I-4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D11",
+      "categorie": "Dossier",
+      "gravite": "info",
+      "libelle": "Acte remboursable sous conditions : les conditions de la note CCAM doivent être tracées au dossier",
+      "source": "Liste art. I-4 (code X)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "C5",
+      "categorie": "Mutuelle",
+      "gravite": "bloq",
+      "libelle": "Bénéficiaire C2S : honoraires supérieurs au tarif maximum autorisé",
+      "source": "Convention dentaire, annexe XVIII (tarifs C2S au 1er janvier 2026)",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "C6",
+      "categorie": "Mutuelle",
+      "gravite": "bloq",
+      "libelle": "Bénéficiaire C2S en orthodontie : honoraires supérieurs au tarif maximum C2S (TO + forfait FDO)",
+      "source": "Arrêté du 23 février 2024 (panier C2S, orthopédie dento-faciale)",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "C7",
+      "categorie": "Mutuelle",
+      "gravite": "info",
+      "libelle": "Bénéficiaire C2S, semestre TO 90 entre 333 € et 464 € : tarif réservé au traitement avec multiattaches",
+      "source": "Arrêté du 23 février 2024 (FDO sans / avec multiattaches)",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "C8",
+      "categorie": "Mutuelle",
+      "gravite": "alerte",
+      "libelle": "Bénéficiaire C2S : forfait FDO sans acte TO correspondant dans la séance",
+      "source": "Arrêté du 23 février 2024 ; table de compatibilité forfait C2S / acte NGAP",
+      "actif_par_defaut": false
+    },
+    {
+      "id": "V1",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Vernis fluoré HBLD045 hors de la tranche d’âge prise en charge",
+      "source": "Mémo convention dentaire 2026 (1 à 26 ans, risque carieux élevé)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "V2",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Plus de 2 vernis fluorés dans l’année pour un patient",
+      "source": "Mémo convention dentaire 2026 (2 séances par an)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N21",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Modificateur 9 sur un acte hors de la liste des soins conservateurs éligibles",
+      "source": "Liste art. III-2 ; mémo convention dentaire 2026",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "N22",
+      "categorie": "Nomenclature",
+      "gravite": "bloq",
+      "libelle": "Code CCAM supprimé",
+      "source": "Mémo convention dentaire 2026",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM1",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "Lettre clé réservée à une autre profession que celle du praticien",
+      "source": "NGAP annexe 2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM2",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "Lettre clé AIS supprimée (depuis le 2 juin 2026)",
+      "source": "NGAP art. 11 B (décision UNCAM du 02/06/2026)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM3",
+      "categorie": "Paramédical",
+      "gravite": "alerte",
+      "libelle": "Actes multiples NGAP dans la séance : second acte à 50 %, pas d’honoraires à partir du troisième",
+      "source": "NGAP art. 11 B",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM4",
+      "categorie": "Paramédical",
+      "gravite": "alerte",
+      "libelle": "Kinésithérapie : plusieurs cotations le même jour (une seule par séance, sauf deux prescriptions distinctes)",
+      "source": "NGAP titre XIV, dispositions liminaires",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM5",
+      "categorie": "Paramédical",
+      "gravite": "alerte",
+      "libelle": "Orthophonie : plusieurs actes le même jour (sauf deux projets rééducatifs distincts)",
+      "source": "NGAP titre IV, ch. II, art. 2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM6",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "MAU non cumulable (BSA/BSB/BSC, AMX, IFI, MCI) ou hors acte unique AMI ≤ 1,5",
+      "source": "NGAP art. 23.1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM7",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "MCI facturée plus d’une fois dans l’intervention",
+      "source": "NGAP art. 23.2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM8",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "AMI facturé le même jour qu’un forfait BSA, BSB ou BSC (hors intervention régulée MIR)",
+      "source": "NGAP art. 11 B 5 et 23.6",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM9",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "Plus de 20 majorations MIR dans la semaine pour un infirmier",
+      "source": "NGAP art. 23.6",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM10",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "Traitement des verrues plantaires (AMP 31,7) facturé avec un POD ou un POT",
+      "source": "NGAP titre XII, ch. II, art. 1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM11",
+      "categorie": "Paramédical",
+      "gravite": "alerte",
+      "libelle": "Plus de 4 séances de traitement des verrues plantaires pour un patient",
+      "source": "NGAP titre XII, ch. II, art. 1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM12",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "Sage-femme : consultation ou visite cumulée avec un autre acte de la séance",
+      "source": "NGAP art. 11 A (cas des sages-femmes)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "PM13",
+      "categorie": "Paramédical",
+      "gravite": "bloq",
+      "libelle": "MIP hors des âges prévus (moins de 7 ans ou 80 ans et plus)",
+      "source": "NGAP art. 23.4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD17",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Consultation obligatoire de l’enfant cumulée avec MEG ou NFE",
+      "source": "NGAP art. 14.9",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD18",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Examen obligatoire de l’enfant : code réservé à l’autre spécialité (COD/COB généraliste, COH/COK/COG pédiatre)",
+      "source": "NGAP art. 14.9",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD19",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Consultation limitée en fréquence facturée plusieurs fois (CCP 1 fois, CDE 1 par an, VL 4 par an)",
+      "source": "NGAP art. 14.8, 15.2.1, 15.2.3",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD20",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Consultation complexe ou très complexe cumulée avec une majoration de coordination",
+      "source": "NGAP art. 15.8, 15.9, 14.8",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD21",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "MCC sans CsC (majoration réservée au cardiologue en cumul avec la CsC)",
+      "source": "NGAP art. 2 bis",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD22",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Lettre clé de psychiatrie (CNPSY, VNPSY, APY, MCY) facturée par un non-psychiatre",
+      "source": "NGAP annexe 2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "OP1",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "Mesure de l’acuité et de la réfraction (AMY 8,5) le même jour qu’une consultation ophtalmologique ou BLQP010/BJQP002",
+      "source": "Circulaires CNAM CIR-39-2019 et CIR-33-2022",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "OP2",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "RNO avec une majoration ou le même jour qu’un acte d’ophtalmologie ou d’orthoptie exclu",
+      "source": "NGAP art. 6-1 ; circulaire CIR-18-2018",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "OP3",
+      "categorie": "Médical",
+      "gravite": "alerte",
+      "libelle": "RNO facturé plusieurs fois pour un même patient",
+      "source": "NGAP art. 6-1 (une seule fois par patient)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM1",
+      "categorie": "Imagerie",
+      "gravite": "alerte",
+      "libelle": "Plusieurs échographies dans la séance : un seul acte (sauf abdomen/pelvis + sein, thyroïde ou testicules)",
+      "source": "Liste art. III-3 B 2 d",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM2",
+      "categorie": "Imagerie",
+      "gravite": "bloq",
+      "libelle": "Guidage échographique YYYY028 sans acte nécessitant un guidage échographique",
+      "source": "Liste art. III-3 B 2 d",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM3",
+      "categorie": "Imagerie",
+      "gravite": "bloq",
+      "libelle": "Scanographie : association non autorisée (même région, plus de 2 actes, ou examen conjoint associé)",
+      "source": "Liste art. III-3 B 2 e",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM4",
+      "categorie": "Imagerie",
+      "gravite": "bloq",
+      "libelle": "IRM associée à un autre acte d’IRM ou à un autre acte (hors guidage)",
+      "source": "Liste art. III-3 B 2 f",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM5",
+      "categorie": "Imagerie",
+      "gravite": "alerte",
+      "libelle": "Endoscopies nez, cavum, larynx ou pharynx : un seul acte dans la séance",
+      "source": "Liste art. III-3 B 2 j",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM6",
+      "categorie": "Imagerie",
+      "gravite": "alerte",
+      "libelle": "Plus de 2 actes de radiologie conventionnelle tarifés dans la séance",
+      "source": "Liste art. III-3 B 2 i et B 1",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "AN1",
+      "categorie": "Imagerie",
+      "gravite": "bloq",
+      "libelle": "Geste d’anesthésie complémentaire facturé par le praticien qui réalise l’acte",
+      "source": "Liste art. I-7 (anesthésie par un médecin autre que l’opérateur)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM7",
+      "categorie": "Imagerie",
+      "gravite": "alerte",
+      "libelle": "Médecine nucléaire : 2 actes au plus, à taux plein",
+      "source": "Liste art. III-3 B 2 g",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM8",
+      "categorie": "Imagerie",
+      "gravite": "alerte",
+      "libelle": "Radiologie vasculaire et interventionnelle : 2 actes au plus, à taux plein",
+      "source": "Liste art. III-3 B 2 g",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IM9",
+      "categorie": "Imagerie",
+      "gravite": "alerte",
+      "libelle": "Acte associable à taux plein (anatomopathologie, EMG, radiothérapie, médecine nucléaire, radiologie interventionnelle) facturé à 50 % : manque à gagner",
+      "source": "Liste art. III-3 B 2 g",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "MD23",
+      "categorie": "Médical",
+      "gravite": "bloq",
+      "libelle": "Lettre clé réservée à une spécialité (CsC cardiologue, CDE dermatologue, U03/U45 urgentiste, CEP pédiatre)",
+      "source": "NGAP annexe 2",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "CH1",
+      "categorie": "Associations",
+      "gravite": "info",
+      "libelle": "Trois actes avec 2e à 75 % et 3e à 50 % : réservé aux lésions traumatiques multiples et récentes",
+      "source": "Liste art. III-3 B 2 b",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D1",
+      "categorie": "Dossier",
+      "gravite": "bloq",
+      "libelle": "Acte prothétique sans devis signé",
+      "source": "Convention dentaire ; devis préalable",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D2",
+      "categorie": "Dossier",
+      "gravite": "alerte",
+      "libelle": "Dépassement facturé sans devis ou information écrite",
+      "source": "Information du patient",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D3",
+      "categorie": "Dossier",
+      "gravite": "alerte",
+      "libelle": "Imagerie sans compte rendu",
+      "source": "NGAP 3e partie, titre I, art. 1 ; Liste art. I-5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D4",
+      "categorie": "Dossier",
+      "gravite": "alerte",
+      "libelle": "Acte chirurgical sans consentement tracé",
+      "source": "Dossier patient (Liste art. I-5)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "D5",
+      "categorie": "Dossier",
+      "gravite": "bloq",
+      "libelle": "Acte soumis à accord préalable (référentiel) sans date d’accord",
+      "source": "Liste art. I-4",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IC1",
+      "categorie": "Associations",
+      "gravite": "bloq",
+      "libelle": "Actes incompatibles le même jour selon la note de facturation CCAM",
+      "source": "CCAM v84, notes de facturation (« ne peut pas être facturé avec »)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IC2",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Actes incompatibles le même jour selon la note de facturation CCAM, sauf exception prévue par la note",
+      "source": "CCAM v84, notes de facturation (exceptions et conditions)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IC3",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Radiographie dentaire facturée le jour d’une pose d’implant : non facturable sauf agénésies liées à une maladie rare ou séquelles de tumeur",
+      "source": "Notes de facturation HBQK (bilan implantaire)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "IC4",
+      "categorie": "Associations",
+      "gravite": "alerte",
+      "libelle": "Téléradiographie en orthodontie après 16 ans : facturable seulement si traitement commencé avant 16 ans ou chirurgie orthognathique",
+      "source": "Notes de facturation LAQK001, LAQK008, LAQK012",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H1",
+      "categorie": "Historique",
+      "gravite": "bloq",
+      "libelle": "Acte sur une dent déjà extraite lors d’une séance antérieure",
+      "source": "Historique patient ; CCAM chap. 07 (avulsion HBGD)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H2",
+      "categorie": "Historique",
+      "gravite": "bloq",
+      "libelle": "Scellement de sillons déjà facturé sur cette dent (1 fois par dent)",
+      "source": "Note de facturation HBBD005 et suivants",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H3",
+      "categorie": "Historique",
+      "gravite": "alerte",
+      "libelle": "Même acte d’endodontie déjà facturé sur cette dent : un retraitement a ses propres codes",
+      "source": "CCAM 07.02.02 ; historique patient",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H4",
+      "categorie": "Historique",
+      "gravite": "alerte",
+      "libelle": "Même prothèse refaite sur la même dent en moins de 5 ans : justification au dossier",
+      "source": "Historique patient ; contrôle CPAM des renouvellements",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H5",
+      "categorie": "Historique",
+      "gravite": "info",
+      "libelle": "Restauration refaite sur la même dent en moins de 6 mois",
+      "source": "Historique patient",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H6",
+      "categorie": "Historique",
+      "gravite": "alerte",
+      "libelle": "Détartrage HBJD001 dans les 6 mois suivant un assainissement parodontal (même arcade non facturable)",
+      "source": "Notes de facturation HBJD001 et HBJA003",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H7",
+      "categorie": "Historique",
+      "gravite": "bloq",
+      "libelle": "Plus de 6 semestres de traitement actif TO 90 pour le patient",
+      "source": "NGAP titre III, ch. VI, art. 5 (540 TO)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H8",
+      "categorie": "Historique",
+      "gravite": "alerte",
+      "libelle": "Année de contention TO 75 ou TO 50 facturée plusieurs fois",
+      "source": "NGAP titre III, ch. VI, art. 5",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H9",
+      "categorie": "Historique",
+      "gravite": "bloq",
+      "libelle": "Acte déjà facturé sur une autre facture lors d’un export précédent",
+      "source": "Liste art. I-12 (double facturation)",
+      "actif_par_defaut": true
+    },
+    {
+      "id": "H10",
+      "categorie": "Historique",
+      "gravite": "alerte",
+      "libelle": "Identité incohérente avec l’historique (NIR ou date de naissance différents pour le même dossier)",
+      "source": "Identification du bénéficiaire",
+      "actif_par_defaut": true
+    }
+  ]
+}

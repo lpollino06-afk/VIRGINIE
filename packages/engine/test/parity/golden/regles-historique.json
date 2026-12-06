@@ -1,0 +1,191 @@
+{
+  "scenario": {
+    "name": "regles-historique",
+    "today": "fixtures/nouveau/regles/historique.csv",
+    "past": ["fixtures/nouveau/regles/historique-passe.csv"]
+  },
+  "issues": [
+    {
+      "id": "H1",
+      "line": 1,
+      "patient": "H1+",
+      "sev": "bloq",
+      "msg": "HBMD038 dent 46 : dent extraite le 01/03/2026 (HBGD036, export précédent)"
+    },
+    {
+      "id": "A4",
+      "line": 3,
+      "patient": "H2+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "H2",
+      "line": 3,
+      "patient": "H2+",
+      "sev": "bloq",
+      "msg": "Dent 36 : scellement déjà facturé le 01/03/2026 (HBBD005)"
+    },
+    {
+      "id": "A4",
+      "line": 4,
+      "patient": "H2-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "H3",
+      "line": 5,
+      "patient": "H3+",
+      "sev": "alerte",
+      "msg": "HBFD035 dent 46 déjà facturé le 01/03/2026"
+    },
+    {
+      "id": "H4",
+      "line": 7,
+      "patient": "H4+",
+      "sev": "alerte",
+      "msg": "HBLD634 dent 14 : déjà posée le 01/01/2025 (23 mois)"
+    },
+    {
+      "id": "H5",
+      "line": 9,
+      "patient": "H5+",
+      "sev": "info",
+      "msg": "Dent 26 : HBMD038 le 01/09/2026, HBMD044 le 04/12/2026"
+    },
+    {
+      "id": "H6",
+      "line": 11,
+      "patient": "H6+",
+      "sev": "alerte",
+      "msg": "Assainissement HBJA003 le 01/09/2026 : vérifier que le détartrage porte sur une autre arcade"
+    },
+    {
+      "id": "N3",
+      "line": 11,
+      "patient": "H6+",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N3",
+      "line": 12,
+      "patient": "H6-",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "A4",
+      "line": 13,
+      "patient": "H7+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2012"
+    },
+    {
+      "id": "H7",
+      "line": 13,
+      "patient": "H7+",
+      "sev": "bloq",
+      "msg": "7e semestre TO 90 (dates : 10/01/2023, 10/07/2023, 10/01/2024, 10/07/2024, 10/01/2025, 10/07/2025, 04/12/2026)"
+    },
+    {
+      "id": "O1",
+      "line": 13,
+      "patient": "H7+",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "O9",
+      "line": 13,
+      "patient": "H7+",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 14,
+      "patient": "H7-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2012"
+    },
+    {
+      "id": "O1",
+      "line": 14,
+      "patient": "H7-",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "O9",
+      "line": 14,
+      "patient": "H7-",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 15,
+      "patient": "H8+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2010"
+    },
+    {
+      "id": "H8",
+      "line": 15,
+      "patient": "H8+",
+      "sev": "alerte",
+      "msg": "TO 75 déjà facturé le 01/01/2026"
+    },
+    {
+      "id": "O1",
+      "line": 15,
+      "patient": "H8+",
+      "sev": "bloq",
+      "msg": "TO 75 sans date d’accord"
+    },
+    {
+      "id": "O12",
+      "line": 15,
+      "patient": "H8+",
+      "sev": "alerte",
+      "msg": "Patient de 16 ans, TO 75"
+    },
+    {
+      "id": "A4",
+      "line": 16,
+      "patient": "H8-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2010"
+    },
+    {
+      "id": "O1",
+      "line": 16,
+      "patient": "H8-",
+      "sev": "bloq",
+      "msg": "TO 75 sans date d’accord"
+    },
+    {
+      "id": "O12",
+      "line": 16,
+      "patient": "H8-",
+      "sev": "alerte",
+      "msg": "Patient de 16 ans, TO 75"
+    },
+    {
+      "id": "H9",
+      "line": 17,
+      "patient": "H9+",
+      "sev": "bloq",
+      "msg": "HBMD038 dent 16 du 04/12/2026 : déjà facturé sur la facture P1 (export historique-passe.csv)"
+    },
+    {
+      "id": "H10",
+      "line": 19,
+      "patient": "H10+",
+      "sev": "alerte",
+      "msg": "naissance 11/03/1980 ≠ 10/03/1980"
+    }
+  ]
+}

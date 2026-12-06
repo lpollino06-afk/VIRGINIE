@@ -1,0 +1,47 @@
+{
+  "name": "controle-facturation",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "description": "Contrôle facturation santé — web app locale (NGAP, CCAM, historique patients)",
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "packages/engine",
+    "apps/server",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "release": "node scripts/build-release.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json && tsc -p packages/shared && tsc -p packages/engine && tsc -p apps/server && tsc -p apps/web",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "parity": "node scripts/legacy-parity.mjs",
+    "import-ccam": "node scripts/import-ccam.mjs",
+    "extract-legacy": "node scripts/extract-legacy-referentiels.mjs",
+    "make-icon": "node scripts/make-icon.mjs",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^24.10.1",
+    "@vitest/coverage-v8": "^4.1.12",
+    "esbuild": "^0.27.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.47.0",
+    "vitest": "^4.0.10"
+  }
+}

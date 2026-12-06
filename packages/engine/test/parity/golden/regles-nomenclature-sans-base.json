@@ -1,0 +1,15 @@
+{
+  "scenario": {
+    "name": "regles-nomenclature-sans-base",
+    "today": "fixtures/nouveau/regles/nomenclature-sans-base.csv"
+  },
+  "issues": [
+    {
+      "id": "NT2",
+      "line": 1,
+      "patient": "NT2+",
+      "sev": "info",
+      "msg": "G : 25.00 € facturés pour un tarif de 30.00 €"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "scenario": {
+    "name": "cas",
+    "today": "fixtures/cas.csv"
+  },
+  "issues": [
+    {
+      "id": "C5",
+      "line": 1,
+      "patient": "9001",
+      "sev": "bloq",
+      "msg": "HBLD634 : 600.00 € facturés pour un tarif maximum C2S de 485.68 € (FDC, tarif de responsabilité 120.00 €)"
+    },
+    {
+      "id": "D6",
+      "line": 1,
+      "patient": "9001",
+      "sev": "info",
+      "msg": "HBLD634 : 600.00 €"
+    },
+    {
+      "id": "D9",
+      "line": 1,
+      "patient": "9001",
+      "sev": "bloq",
+      "msg": "HBLD634 facturé 600.00 € pour un plafond de 515.00 € (panier RAC 0, 2026)"
+    },
+    {
+      "id": "V1",
+      "line": 2,
+      "patient": "9002",
+      "sev": "bloq",
+      "msg": "Vernis fluoré pour un patient de 41 ans (pris en charge de 1 à 26 ans, risque carieux élevé)"
+    },
+    {
+      "id": "N13",
+      "line": 3,
+      "patient": "9003",
+      "sev": "bloq",
+      "msg": "9 non prévu pour HBGD036 (autorisés : F, U)"
+    },
+    {
+      "id": "N21",
+      "line": 3,
+      "patient": "9003",
+      "sev": "bloq",
+      "msg": "HBGD036 – Avulsion d'1 dent permanente sur arcade sans alvéolectomie : hors liste des soins conservateurs éligibles au modificateur 9"
+    },
+    {
+      "id": "D6",
+      "line": 4,
+      "patient": "9004",
+      "sev": "info",
+      "msg": "HBLD425 : 1200.00 €"
+    },
+    {
+      "id": "N12",
+      "line": 4,
+      "patient": "9004",
+      "sev": "bloq",
+      "msg": "HBLD425 absent de la CCAM v84"
+    },
+    {
+      "id": "N22",
+      "line": 4,
+      "patient": "9004",
+      "sev": "bloq",
+      "msg": "HBLD425 supprimé au 1er janvier 2026 : remplacé par HBLD099 (bridge zircone, RAC 0) ou HBLD426 (céramique hors zircone, tarif libre)"
+    },
+    {
+      "id": "D6",
+      "line": 5,
+      "patient": "9005",
+      "sev": "info",
+      "msg": "HBLD090 : 180.00 €"
+    },
+    {
+      "id": "D9",
+      "line": 5,
+      "patient": "9005",
+      "sev": "bloq",
+      "msg": "HBLD090 facturé 180.00 € pour un plafond de 150.00 € (panier RAC 0, 2026)"
+    }
+  ]
+}

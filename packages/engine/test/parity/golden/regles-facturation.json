@@ -1,0 +1,92 @@
+{
+  "scenario": {
+    "name": "regles-facturation",
+    "today": "fixtures/nouveau/regles/facturation.csv"
+  },
+  "issues": [
+    {
+      "id": "F1",
+      "line": 1,
+      "patient": "F1+",
+      "sev": "info",
+      "msg": "Facture A1 annulée par l’avoir AV1"
+    },
+    {
+      "id": "F2",
+      "line": 4,
+      "patient": "F2+",
+      "sev": "info",
+      "msg": "Avoir AV2 sur la facture X9 (acte du 04/12/2026, Dr F2+)"
+    },
+    {
+      "id": "F1",
+      "line": 5,
+      "patient": "F2-",
+      "sev": "info",
+      "msg": "Facture A2 annulée par l’avoir AV3"
+    },
+    {
+      "id": "F1",
+      "line": 7,
+      "patient": "F3+",
+      "sev": "info",
+      "msg": "Facture B1 annulée par l’avoir "
+    },
+    {
+      "id": "F3",
+      "line": 9,
+      "patient": "F3+",
+      "sev": "alerte",
+      "msg": "Annulé : Dr F3A, acte du 03/12/2026 → refacturé : Dr F3B, acte du 04/12/2026"
+    },
+    {
+      "id": "F1",
+      "line": 10,
+      "patient": "F3-",
+      "sev": "info",
+      "msg": "Facture B3 annulée par l’avoir "
+    },
+    {
+      "id": "S2",
+      "line": 13,
+      "patient": "F4+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBMD038, HBMD038"
+    },
+    {
+      "id": "F4",
+      "line": 14,
+      "patient": "F4+",
+      "sev": "bloq",
+      "msg": "HBMD038 facturé sur Q1 et Q2 (dent 16)"
+    },
+    {
+      "id": "S2",
+      "line": 15,
+      "patient": "F4-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur HBMD038, HBMD038"
+    },
+    {
+      "id": "F5",
+      "line": 17,
+      "patient": "F5+",
+      "sev": "alerte",
+      "msg": "FSE dégradé – facture FF5+"
+    },
+    {
+      "id": "F6",
+      "line": 19,
+      "patient": "F6+",
+      "sev": "alerte",
+      "msg": "Acte du 01/12/2026 facturé le 15/12/2026 (10 jours ouvrés, seuil 8)"
+    },
+    {
+      "id": "F7",
+      "line": 21,
+      "patient": "F7+",
+      "sev": "bloq",
+      "msg": "Acte du 01/01/2024 facturé le 04/12/2026 (1068 jours)"
+    }
+  ]
+}

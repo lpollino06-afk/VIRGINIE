@@ -1,0 +1,71 @@
+{
+  "scenario": {
+    "name": "c2s",
+    "today": "fixtures/c2s.csv"
+  },
+  "issues": [
+    {
+      "id": "C6",
+      "line": 1,
+      "patient": "Q1",
+      "sev": "bloq",
+      "msg": "TO 90 (semestre de traitement actif (464 € avec multiattaches, 333 € sans)) : 500.00 € facturés pour un maximum C2S de 464.00 € (base 193.50 €)"
+    },
+    {
+      "id": "C7",
+      "line": 2,
+      "patient": "Q2",
+      "sev": "info",
+      "msg": "TO 90 à 400.00 € : vérifier que le traitement est avec multiattaches (sinon maximum 333,00 €)"
+    },
+    {
+      "id": "C7",
+      "line": 3,
+      "patient": "Q3",
+      "sev": "info",
+      "msg": "TO 90 à 464.00 € : vérifier que le traitement est avec multiattaches (sinon maximum 333,00 €)"
+    },
+    {
+      "id": "N1",
+      "line": 4,
+      "patient": "Q3",
+      "sev": "bloq",
+      "msg": "FDO sans coefficient"
+    },
+    {
+      "id": "C6",
+      "line": 5,
+      "patient": "Q4",
+      "sev": "bloq",
+      "msg": "TO 90 (multiattaches après 16 ans, préalable à la chirurgie) : 400.00 € facturés pour un maximum C2S de 381.12 € (base 193.50 €)"
+    },
+    {
+      "id": "O12",
+      "line": 5,
+      "patient": "Q4",
+      "sev": "alerte",
+      "msg": "Patient de 17 ans, TO 90"
+    },
+    {
+      "id": "C6",
+      "line": 6,
+      "patient": "Q5",
+      "sev": "bloq",
+      "msg": "TO 75 (contention 1re année) : 200.00 € facturés pour un maximum C2S de 161.25 € (base 161.25 €)"
+    },
+    {
+      "id": "C8",
+      "line": 7,
+      "patient": "Q6",
+      "sev": "alerte",
+      "msg": "FDO 139.50 € sans TO 90, 180 ou 60 le même jour"
+    },
+    {
+      "id": "N1",
+      "line": 7,
+      "patient": "Q6",
+      "sev": "bloq",
+      "msg": "FDO sans coefficient"
+    }
+  ]
+}

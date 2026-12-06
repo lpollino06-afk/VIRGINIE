@@ -1,0 +1,190 @@
+{
+  "scenario": {
+    "name": "cas2",
+    "today": "fixtures/cas2.csv"
+  },
+  "issues": [
+    {
+      "id": "N14",
+      "line": 1,
+      "patient": "7001",
+      "sev": "info",
+      "msg": "Base 56.70 € pour un tarif CCAM de 54.02 € – Échographie transcutanée de l'abdomen, avec échographie-dopp"
+    },
+    {
+      "id": "N14",
+      "line": 2,
+      "patient": "7001",
+      "sev": "info",
+      "msg": "Base 35.91 € pour un tarif CCAM de 34.97 € – Échographie transcutanée de la glande thyroïde"
+    },
+    {
+      "id": "N14",
+      "line": 3,
+      "patient": "7002",
+      "sev": "info",
+      "msg": "Base 56.70 € pour un tarif CCAM de 54.02 € – Échographie transcutanée de l'abdomen, avec échographie-dopp"
+    },
+    {
+      "id": "IM1",
+      "line": 4,
+      "patient": "7002",
+      "sev": "alerte",
+      "msg": "2 échographies : ZCQM001, DZQM006"
+    },
+    {
+      "id": "N14",
+      "line": 4,
+      "patient": "7002",
+      "sev": "info",
+      "msg": "Base 96.25 € pour un tarif CCAM de 94.28 € – Échographie-doppler transthoracique du cœur et des vaisseaux"
+    },
+    {
+      "id": "IM4",
+      "line": 5,
+      "patient": "7003",
+      "sev": "bloq",
+      "msg": "ACQN001 + ZBQK002"
+    },
+    {
+      "id": "IM2",
+      "line": 7,
+      "patient": "7004",
+      "sev": "bloq",
+      "msg": "YYYY028 avec aucun autre acte"
+    },
+    {
+      "id": "N14",
+      "line": 7,
+      "patient": "7004",
+      "sev": "info",
+      "msg": "Base 20.00 € pour un tarif CCAM de 34.97 € – Guidage échographique"
+    },
+    {
+      "id": "NT1",
+      "line": 8,
+      "patient": "7005",
+      "sev": "alerte",
+      "msg": "AMI : base 3.15 € au lieu de 3.35 € (3.35 € au 05/12/2026)"
+    },
+    {
+      "id": "PM8",
+      "line": 8,
+      "patient": "7005",
+      "sev": "bloq",
+      "msg": "AMI et BSB le 05/12/2026"
+    },
+    {
+      "id": "MD8",
+      "line": 10,
+      "patient": "7006",
+      "sev": "bloq",
+      "msg": "MIE pour un patient de 16 ans (prévu : moins de 7 ans)"
+    },
+    {
+      "id": "NT1",
+      "line": 11,
+      "patient": "7006",
+      "sev": "alerte",
+      "msg": "AMI 2 : base 6.30 € au lieu de 6.70 € (3.35 € × 2 au 05/12/2026)"
+    },
+    {
+      "id": "PM6",
+      "line": 12,
+      "patient": "7006",
+      "sev": "bloq",
+      "msg": "MIE + AMI + MAU"
+    },
+    {
+      "id": "N16",
+      "line": 13,
+      "patient": "7007",
+      "sev": "alerte",
+      "msg": "AMK 7.5 : coefficients prévus 2.5, 3.5, 4, 5, 8.5, 10, 10.7, 10.8, 20"
+    },
+    {
+      "id": "NT1",
+      "line": 13,
+      "patient": "7007",
+      "sev": "alerte",
+      "msg": "AMK 7.5 : base 16.13 € au lieu de 16.58 € (2.21 € × 7.5 au 05/12/2026)"
+    },
+    {
+      "id": "N16",
+      "line": 14,
+      "patient": "7007",
+      "sev": "alerte",
+      "msg": "AMK 9.5 : coefficients prévus 2.5, 3.5, 4, 5, 8.5, 10, 10.7, 10.8, 20"
+    },
+    {
+      "id": "NT1",
+      "line": 14,
+      "patient": "7007",
+      "sev": "alerte",
+      "msg": "AMK 9.5 : base 20.43 € au lieu de 21.00 € (2.21 € × 9.5 au 05/12/2026)"
+    },
+    {
+      "id": "PM4",
+      "line": 14,
+      "patient": "7007",
+      "sev": "alerte",
+      "msg": "AMK 7,5 + AMK 9,5"
+    },
+    {
+      "id": "NT1",
+      "line": 15,
+      "patient": "7008",
+      "sev": "alerte",
+      "msg": "AMI : base 3.15 € au lieu de 3.35 € (3.35 € au 05/12/2026)"
+    },
+    {
+      "id": "PM1",
+      "line": 15,
+      "patient": "7008",
+      "sev": "bloq",
+      "msg": "AMI : lettre clé des infirmiers (praticien KINE)"
+    },
+    {
+      "id": "MD18",
+      "line": 16,
+      "patient": "7009",
+      "sev": "bloq",
+      "msg": "COD facturé par un pédiatre (COH, COK ou COG)"
+    },
+    {
+      "id": "MD17",
+      "line": 17,
+      "patient": "7010",
+      "sev": "bloq",
+      "msg": "COD + MEG"
+    },
+    {
+      "id": "MD8",
+      "line": 19,
+      "patient": "7011",
+      "sev": "bloq",
+      "msg": "CCP pour un patient de 36 ans (prévu : moins de 26 ans)"
+    },
+    {
+      "id": "MD8",
+      "line": 20,
+      "patient": "7012",
+      "sev": "bloq",
+      "msg": "RNO pour un patient de 66 ans (prévu : de 6 à moins de 51 ans)"
+    },
+    {
+      "id": "MD21",
+      "line": 21,
+      "patient": "7013",
+      "sev": "bloq",
+      "msg": "CS + MCC"
+    },
+    {
+      "id": "PM2",
+      "line": 23,
+      "patient": "7014",
+      "sev": "bloq",
+      "msg": "AIS facturé le 05/12/2026"
+    }
+  ]
+}

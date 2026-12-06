@@ -1,0 +1,379 @@
+{
+  "scenario": {
+    "name": "regles-medical",
+    "today": "fixtures/nouveau/regles/medical.csv"
+  },
+  "issues": [
+    {
+      "id": "D2",
+      "line": 1,
+      "patient": "MD1+",
+      "sev": "alerte",
+      "msg": "Dépassement de 5.00 €"
+    },
+    {
+      "id": "MD1",
+      "line": 1,
+      "patient": "MD1+",
+      "sev": "bloq",
+      "msg": "MCS avec dépassement"
+    },
+    {
+      "id": "MD11",
+      "line": 1,
+      "patient": "MD1+",
+      "sev": "bloq",
+      "msg": "Dépassement de 5.00 € sur CS"
+    },
+    {
+      "id": "MC1",
+      "line": 6,
+      "patient": "MC1+",
+      "sev": "bloq",
+      "msg": "MCS avec praticien généraliste (Dr MC1+)"
+    },
+    {
+      "id": "MC2",
+      "line": 9,
+      "patient": "MC2+",
+      "sev": "bloq",
+      "msg": "MCS facturée avec aucun autre acte"
+    },
+    {
+      "id": "MC3",
+      "line": 14,
+      "patient": "MC3+",
+      "sev": "bloq",
+      "msg": "2 MCS le 04/12/2026"
+    },
+    {
+      "id": "S6",
+      "line": 14,
+      "patient": "MC3+",
+      "sev": "alerte",
+      "msg": "MCS"
+    },
+    {
+      "id": "MC4",
+      "line": 18,
+      "patient": "MC4+",
+      "sev": "alerte",
+      "msg": "MCS + APC"
+    },
+    {
+      "id": "MD2",
+      "line": 21,
+      "patient": "MD2+",
+      "sev": "bloq",
+      "msg": "TC + MN"
+    },
+    {
+      "id": "MD3",
+      "line": 24,
+      "patient": "MD3+",
+      "sev": "bloq",
+      "msg": "MU + MN"
+    },
+    {
+      "id": "MD4",
+      "line": 27,
+      "patient": "MD4+",
+      "sev": "alerte",
+      "msg": "MN à 10:00"
+    },
+    {
+      "id": "MD5",
+      "line": 29,
+      "patient": "MD5+",
+      "sev": "bloq",
+      "msg": "MHP + MN"
+    },
+    {
+      "id": "MD6",
+      "line": 32,
+      "patient": "MD6+",
+      "sev": "bloq",
+      "msg": "TE2 + C"
+    },
+    {
+      "id": "MD7",
+      "line": 39,
+      "patient": "MD7+",
+      "sev": "alerte",
+      "msg": "5 TE2 dans l’année (Dr MD7+)"
+    },
+    {
+      "id": "MD8",
+      "line": 44,
+      "patient": "MD8+",
+      "sev": "bloq",
+      "msg": "MEG pour un patient de 46 ans (prévu : moins de 6 ans)"
+    },
+    {
+      "id": "A4",
+      "line": 45,
+      "patient": "MD8-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2023"
+    },
+    {
+      "id": "A4",
+      "line": 46,
+      "patient": "MD9+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1940"
+    },
+    {
+      "id": "A4",
+      "line": 47,
+      "patient": "MD9+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1940"
+    },
+    {
+      "id": "MD9",
+      "line": 47,
+      "patient": "MD9+",
+      "sev": "alerte",
+      "msg": "GL1 facturé 2 fois (01/03/2026, 04/12/2026)"
+    },
+    {
+      "id": "A4",
+      "line": 48,
+      "patient": "MD9-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1940"
+    },
+    {
+      "id": "MD10",
+      "line": 50,
+      "patient": "MD10+",
+      "sev": "alerte",
+      "msg": "APC le 01/10/2026 puis le 04/12/2026"
+    },
+    {
+      "id": "D2",
+      "line": 53,
+      "patient": "MD11+",
+      "sev": "alerte",
+      "msg": "Dépassement de 10.00 €"
+    },
+    {
+      "id": "MD11",
+      "line": 53,
+      "patient": "MD11+",
+      "sev": "bloq",
+      "msg": "Dépassement de 10.00 € sur G"
+    },
+    {
+      "id": "MD12",
+      "line": 55,
+      "patient": "MD12+",
+      "sev": "info",
+      "msg": "Dr MD12+ : 30 % de téléconsultations sur 10 consultations (seuil annuel 20 %)"
+    },
+    {
+      "id": "MD13",
+      "line": 75,
+      "patient": "MD13+",
+      "sev": "alerte",
+      "msg": "CsC + DEQP003"
+    },
+    {
+      "id": "MD14",
+      "line": 79,
+      "patient": "MD14+",
+      "sev": "alerte",
+      "msg": "QZHA001 facturé 21.43 € (100 %)"
+    },
+    {
+      "id": "A4",
+      "line": 82,
+      "patient": "MD15+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1996"
+    },
+    {
+      "id": "MD15",
+      "line": 83,
+      "patient": "MD15+",
+      "sev": "alerte",
+      "msg": "Patient de 30 ans"
+    },
+    {
+      "id": "MD16",
+      "line": 87,
+      "patient": "MD16+",
+      "sev": "alerte",
+      "msg": "KCQM001 cumulable avec la consultation pour ENDOC uniquement (praticien MG)"
+    },
+    {
+      "id": "A4",
+      "line": 90,
+      "patient": "MD17+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2026"
+    },
+    {
+      "id": "MD17",
+      "line": 90,
+      "patient": "MD17+",
+      "sev": "bloq",
+      "msg": "COE + MEG"
+    },
+    {
+      "id": "A4",
+      "line": 92,
+      "patient": "MD17-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2026"
+    },
+    {
+      "id": "A4",
+      "line": 93,
+      "patient": "MD18+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2026"
+    },
+    {
+      "id": "MD18",
+      "line": 93,
+      "patient": "MD18+",
+      "sev": "bloq",
+      "msg": "COD facturé par un pédiatre (COH, COK ou COG)"
+    },
+    {
+      "id": "A4",
+      "line": 94,
+      "patient": "MD18-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2026"
+    },
+    {
+      "id": "A4",
+      "line": 95,
+      "patient": "MD19+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2001"
+    },
+    {
+      "id": "A4",
+      "line": 96,
+      "patient": "MD19+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2001"
+    },
+    {
+      "id": "MD19",
+      "line": 96,
+      "patient": "MD19+",
+      "sev": "alerte",
+      "msg": "CCP facturé 2 fois (01/03/2026, 04/12/2026)"
+    },
+    {
+      "id": "A4",
+      "line": 97,
+      "patient": "MD19-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2001"
+    },
+    {
+      "id": "MD20",
+      "line": 98,
+      "patient": "MD20+",
+      "sev": "bloq",
+      "msg": "CCX + MCS"
+    },
+    {
+      "id": "MD21",
+      "line": 101,
+      "patient": "MD21+",
+      "sev": "bloq",
+      "msg": "CS + MCC"
+    },
+    {
+      "id": "MD22",
+      "line": 105,
+      "patient": "MD22+",
+      "sev": "bloq",
+      "msg": "CNPSY (praticien MG)"
+    },
+    {
+      "id": "MD23",
+      "line": 107,
+      "patient": "MD23+",
+      "sev": "bloq",
+      "msg": "CDE (praticien MG)"
+    },
+    {
+      "id": "N16",
+      "line": 109,
+      "patient": "OP1+",
+      "sev": "alerte",
+      "msg": "AMY 8.5 : coefficients prévus 4, 6, 6.1, 6.7, 7, 7.7, 8, 8.4, 8.7, 9, 10, 11.5, 12.3, 14.5, 15, 15.5, 19.2, 30, 30.5"
+    },
+    {
+      "id": "OP1",
+      "line": 109,
+      "patient": "OP1+",
+      "sev": "alerte",
+      "msg": "AMY 8,5 avec CS"
+    },
+    {
+      "id": "N16",
+      "line": 111,
+      "patient": "OP1-",
+      "sev": "alerte",
+      "msg": "AMY 8.5 : coefficients prévus 4, 6, 6.1, 6.7, 7, 7.7, 8, 8.4, 8.7, 9, 10, 11.5, 12.3, 14.5, 15, 15.5, 19.2, 30, 30.5"
+    },
+    {
+      "id": "A4",
+      "line": 112,
+      "patient": "OP2+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1990"
+    },
+    {
+      "id": "OP2",
+      "line": 112,
+      "patient": "OP2+",
+      "sev": "bloq",
+      "msg": "RNO + CS"
+    },
+    {
+      "id": "A4",
+      "line": 114,
+      "patient": "OP2-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1990"
+    },
+    {
+      "id": "A4",
+      "line": 115,
+      "patient": "OP3+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1990"
+    },
+    {
+      "id": "A4",
+      "line": 116,
+      "patient": "OP3+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1990"
+    },
+    {
+      "id": "OP3",
+      "line": 116,
+      "patient": "OP3+",
+      "sev": "alerte",
+      "msg": "RNO facturé 2 fois (01/03/2026, 04/12/2026)"
+    },
+    {
+      "id": "A4",
+      "line": 117,
+      "patient": "OP3-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1990"
+    }
+  ]
+}

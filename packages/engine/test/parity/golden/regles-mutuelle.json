@@ -1,0 +1,281 @@
+{
+  "scenario": {
+    "name": "regles-mutuelle",
+    "today": "fixtures/nouveau/regles/mutuelle.csv"
+  },
+  "issues": [
+    {
+      "id": "M1",
+      "line": 1,
+      "patient": "M1+",
+      "sev": "bloq",
+      "msg": "Droits AMO clos le 01/01/2026"
+    },
+    {
+      "id": "M2",
+      "line": 3,
+      "patient": "M2+",
+      "sev": "bloq",
+      "msg": "Part complémentaire de 10.00 € sans mutuelle renseignée"
+    },
+    {
+      "id": "M5",
+      "line": 5,
+      "patient": "M5+",
+      "sev": "alerte",
+      "msg": "MUTUELLE X"
+    },
+    {
+      "id": "M3",
+      "line": 7,
+      "patient": "M3+",
+      "sev": "bloq",
+      "msg": "MUTUELLE X : droits clos le 01/06/2026"
+    },
+    {
+      "id": "M2",
+      "line": 9,
+      "patient": "M4+",
+      "sev": "bloq",
+      "msg": "Part complémentaire de 10.00 € sans mutuelle renseignée"
+    },
+    {
+      "id": "M4",
+      "line": 9,
+      "patient": "M4+",
+      "sev": "alerte",
+      "msg": "Parts 25.00 € pour 30.00 € facturés"
+    },
+    {
+      "id": "M2",
+      "line": 10,
+      "patient": "M4-",
+      "sev": "bloq",
+      "msg": "Part complémentaire de 10.00 € sans mutuelle renseignée"
+    },
+    {
+      "id": "C1",
+      "line": 11,
+      "patient": "C1+",
+      "sev": "bloq",
+      "msg": "Part patient de 5.00 €"
+    },
+    {
+      "id": "M4",
+      "line": 11,
+      "patient": "C1+",
+      "sev": "alerte",
+      "msg": "Parts 5.00 € pour 30.00 € facturés"
+    },
+    {
+      "id": "M4",
+      "line": 12,
+      "patient": "C1-",
+      "sev": "alerte",
+      "msg": "Parts 0.00 € pour 30.00 € facturés"
+    },
+    {
+      "id": "C8",
+      "line": 13,
+      "patient": "C8+",
+      "sev": "alerte",
+      "msg": "FDO 100.00 € sans TO 90, 180 ou 60 le même jour"
+    },
+    {
+      "id": "N1",
+      "line": 13,
+      "patient": "C8+",
+      "sev": "bloq",
+      "msg": "FDO sans coefficient"
+    },
+    {
+      "id": "A4",
+      "line": 14,
+      "patient": "C8-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 14,
+      "patient": "C8-",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "O9",
+      "line": 14,
+      "patient": "C8-",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "N1",
+      "line": 15,
+      "patient": "C8-",
+      "sev": "bloq",
+      "msg": "FDO sans coefficient"
+    },
+    {
+      "id": "C2",
+      "line": 16,
+      "patient": "C2+",
+      "sev": "bloq",
+      "msg": "Dépassement de 11.88 € (HBMD038)"
+    },
+    {
+      "id": "C3",
+      "line": 18,
+      "patient": "C3+",
+      "sev": "info",
+      "msg": "Dépassement de 5.00 € (HBQK002)"
+    },
+    {
+      "id": "D3",
+      "line": 18,
+      "patient": "C3+",
+      "sev": "alerte",
+      "msg": "HBQK002"
+    },
+    {
+      "id": "D3",
+      "line": 19,
+      "patient": "C3-",
+      "sev": "alerte",
+      "msg": "HBQK002"
+    },
+    {
+      "id": "C4",
+      "line": 20,
+      "patient": "C4+",
+      "sev": "alerte",
+      "msg": "Dépassement de 10.00 € sur HBMD038"
+    },
+    {
+      "id": "C5",
+      "line": 22,
+      "patient": "C5+",
+      "sev": "bloq",
+      "msg": "HBLD031 : 1200.00 € facturés pour un tarif maximum C2S de 993.28 € (FDA, tarif de responsabilité 182.75 €)"
+    },
+    {
+      "id": "D1",
+      "line": 22,
+      "patient": "C5+",
+      "sev": "bloq",
+      "msg": "HBLD031 : devis non signé"
+    },
+    {
+      "id": "D9",
+      "line": 22,
+      "patient": "C5+",
+      "sev": "bloq",
+      "msg": "HBLD031 facturé 1200.00 € pour un plafond de 1133.00 € (panier RAC 0, 2026)"
+    },
+    {
+      "id": "D1",
+      "line": 23,
+      "patient": "C5-",
+      "sev": "bloq",
+      "msg": "HBLD031 : devis non signé"
+    },
+    {
+      "id": "A4",
+      "line": 24,
+      "patient": "C6+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "C6",
+      "line": 24,
+      "patient": "C6+",
+      "sev": "bloq",
+      "msg": "TO 90 (semestre de traitement actif (464 € avec multiattaches, 333 € sans)) : 500.00 € facturés pour un maximum C2S de 464.00 € (base 193.50 €)"
+    },
+    {
+      "id": "O1",
+      "line": 24,
+      "patient": "C6+",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "O9",
+      "line": 24,
+      "patient": "C6+",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 25,
+      "patient": "C6-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 25,
+      "patient": "C6-",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "O9",
+      "line": 25,
+      "patient": "C6-",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 26,
+      "patient": "C7+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "C7",
+      "line": 26,
+      "patient": "C7+",
+      "sev": "info",
+      "msg": "TO 90 à 400.00 € : vérifier que le traitement est avec multiattaches (sinon maximum 333,00 €)"
+    },
+    {
+      "id": "O1",
+      "line": 26,
+      "patient": "C7+",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "O9",
+      "line": 26,
+      "patient": "C7+",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 27,
+      "patient": "C7-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 27,
+      "patient": "C7-",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "O9",
+      "line": 27,
+      "patient": "C7-",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    }
+  ]
+}

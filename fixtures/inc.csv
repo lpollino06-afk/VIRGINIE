@@ -1,0 +1,9 @@
+N° dossier patient;Date de naissance;Date Acte;Praticien;Code Acte;Dents;Lettre clé;Coefficient lettre clé;N° facture;Honoraire facturé;Nature;Nom AMC
+R1;10/03/1970;04/12/2026;Dr X;BHQP002;;;;K1;20,00;F;
+R1;10/03/1970;04/12/2026;Dr Y;BZQP003;;;;K2;40,00;F;
+R2;10/03/1970;04/12/2026;Dr A;HBQK002;36;;;K3;20,00;F;
+R2;10/03/1970;04/12/2026;Dr A;LBLD015;36;;;K3;422,18;F;
+R3;10/03/2009;04/12/2026;Dr O;LAQK001;;;;K4;20,00;F;
+R3;10/03/2009;04/12/2026;Dr O;TO;;TO;15;K4;32,25;F;
+R4;10/03/1960;04/12/2026;Dr C;DZQM006;;;;K5;95,66;F;
+R4;10/03/1960;04/12/2026;Dr C;DEQP003;;;;K5;14,26;F;

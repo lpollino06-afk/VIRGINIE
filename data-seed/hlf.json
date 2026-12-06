@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "name": "hlf",
+    "version": "2026",
+    "effectiveDate": "2026-01-01",
+    "source": "Convention dentaire, annexe V (honoraires limites de facturation au 1er janvier 2026), mémo Assurance Maladie « Ce qui change au 1er janvier 2026 » (docs/sources/memo-dentiste-ce-qui-change-2026.pdf) — extrait de legacy/controle-facturation.html (v1.6)"
+  },
+  "plafonds": [
+    {
+      "code": "HBLD090",
+      "panier": "RAC0",
+      "plafond": 150
+    },
+    {
+      "code": "HBLD073",
+      "panier": "RAC0",
+      "plafond": 453.2
+    },
+    {
+      "code": "HBLD099",
+      "panier": "RAC0",
+      "plafond": 1359.6
+    },
+    {
+      "code": "HBLD490",
+      "panier": "RAC0",
+      "plafond": 61.8
+    },
+    {
+      "code": "HBLD038",
+      "panier": "RAC0",
+      "plafond": 298.7
+    },
+    {
+      "code": "HBLD634",
+      "panier": "RAC0",
+      "plafond": 515
+    },
+    {
+      "code": "HBLD350",
+      "panier": "RAC0",
+      "plafond": 453.2
+    },
+    {
+      "code": "HBLD680",
+      "panier": "RAC0",
+      "plafond": 515
+    },
+    {
+      "code": "HBLD364",
+      "panier": "RAC0",
+      "plafond": 283.25
+    },
+    {
+      "code": "HBLD476",
+      "panier": "RAC0",
+      "plafond": 319.3
+    },
+    {
+      "code": "HBLD224",
+      "panier": "RAC0",
+      "plafond": 379.04
+    },
+    {
+      "code": "HBLD371",
+      "panier": "RAC0",
+      "plafond": 412
+    },
+    {
+      "code": "HBLD123",
+      "panier": "RAC0",
+      "plafond": 463.5
+    },
+    {
+      "code": "HBLD270",
+      "panier": "RAC0",
+      "plafond": 463.5
+    },
+    {
+      "code": "HBLD148",
+      "panier": "RAC0",
+      "plafond": 463.5
+    },
+    {
+      "code": "HBLD231",
+      "panier": "RAC0",
+      "plafond": 463.5
+    },
+    {
+      "code": "HBLD215",
+      "panier": "RAC0",
+      "plafond": 504.7
+    },
+    {
+      "code": "HBLD262",
+      "panier": "RAC0",
+      "plafond": 515
+    },
+    {
+      "code": "HBLD232",
+      "panier": "RAC0",
+      "plafond": 515
+    },
+    {
+      "code": "HBLD032",
+      "panier": "RAC0",
+      "plafond": 535.6
+    },
+    {
+      "code": "HBLD259",
+      "panier": "RAC0",
+      "plafond": 1205.1
+    },
+    {
+      "code": "HBLD101",
+      "panier": "RAC0",
+      "plafond": 700.4
+    },
+    {
+      "code": "HBLD138",
+      "panier": "RAC0",
+      "plafond": 741.6
+    },
+    {
+      "code": "HBLD083",
+      "panier": "RAC0",
+      "plafond": 787.95
+    },
+    {
+      "code": "HBLD370",
+      "panier": "RAC0",
+      "plafond": 824
+    },
+    {
+      "code": "HBLD349",
+      "panier": "RAC0",
+      "plafond": 875.5
+    },
+    {
+      "code": "HBLD031",
+      "panier": "RAC0",
+      "plafond": 1133
+    },
+    {
+      "code": "HBLD035",
+      "panier": "RAC0",
+      "plafond": 2369
+    },
+    {
+      "code": "HBLD033",
+      "panier": "RAC0",
+      "plafond": 896.1
+    },
+    {
+      "code": "HBLD785",
+      "panier": "RAC0",
+      "plafond": 1508.95
+    },
+    {
+      "code": "HBMD017",
+      "panier": "RAC0",
+      "plafond": 87.55
+    },
+    {
+      "code": "HBMD114",
+      "panier": "RAC0",
+      "plafond": 123.6
+    },
+    {
+      "code": "HBMD322",
+      "panier": "RAC0",
+      "plafond": 154.5
+    },
+    {
+      "code": "HBMD404",
+      "panier": "RAC0",
+      "plafond": 190.55
+    },
+    {
+      "code": "HBMD245",
+      "panier": "RAC0",
+      "plafond": 221.45
+    },
+    {
+      "code": "HBMD198",
+      "panier": "RAC0",
+      "plafond": 258.53
+    },
+    {
+      "code": "HBMD373",
+      "panier": "RAC0",
+      "plafond": 295.61
+    },
+    {
+      "code": "HBMD228",
+      "panier": "RAC0",
+      "plafond": 333.72
+    },
+    {
+      "code": "HBMD286",
+      "panier": "RAC0",
+      "plafond": 370.8
+    },
+    {
+      "code": "HBMD329",
+      "panier": "RAC0",
+      "plafond": 412
+    },
+    {
+      "code": "HBMD226",
+      "panier": "RAC0",
+      "plafond": 453.2
+    },
+    {
+      "code": "HBMD387",
+      "panier": "RAC0",
+      "plafond": 494.4
+    },
+    {
+      "code": "HBMD134",
+      "panier": "RAC0",
+      "plafond": 535.6
+    },
+    {
+      "code": "HBMD174",
+      "panier": "RAC0",
+      "plafond": 576.8
+    },
+    {
+      "code": "HBKD396",
+      "panier": "RAC0",
+      "plafond": 51.5
+    },
+    {
+      "code": "HBKD431",
+      "panier": "RAC0",
+      "plafond": 82.4
+    },
+    {
+      "code": "HBKD300",
+      "panier": "RAC0",
+      "plafond": 103
+    },
+    {
+      "code": "HBKD212",
+      "panier": "RAC0",
+      "plafond": 133.9
+    },
+    {
+      "code": "HBKD462",
+      "panier": "RAC0",
+      "plafond": 164.8
+    },
+    {
+      "code": "HBKD213",
+      "panier": "RAC0",
+      "plafond": 195.7
+    },
+    {
+      "code": "HBKD140",
+      "panier": "RAC0",
+      "plafond": 226.6
+    },
+    {
+      "code": "HBKD244",
+      "panier": "RAC0",
+      "plafond": 257.5
+    },
+    {
+      "code": "HBMD020",
+      "panier": "RAC0",
+      "plafond": 82.4
+    },
+    {
+      "code": "HBMD356",
+      "panier": "RAC0",
+      "plafond": 87.55
+    },
+    {
+      "code": "YYYY176",
+      "panier": "RAC0",
+      "plafond": 61.8
+    },
+    {
+      "code": "YYYY275",
+      "panier": "RAC0",
+      "plafond": 103
+    },
+    {
+      "code": "YYYY246",
+      "panier": "RAC0",
+      "plafond": 144.2
+    },
+    {
+      "code": "YYYY478",
+      "panier": "RAC0",
+      "plafond": 175.1
+    },
+    {
+      "code": "YYYY426",
+      "panier": "RAC0",
+      "plafond": 199.82
+    },
+    {
+      "code": "YYYY389",
+      "panier": "RAC0",
+      "plafond": 216.3
+    },
+    {
+      "code": "HBLD745",
+      "panier": "RACM",
+      "plafond": 150
+    },
+    {
+      "code": "HBLD006",
+      "panier": "RACM",
+      "plafond": 150
+    },
+    {
+      "code": "HBMD351",
+      "panier": "RACM",
+      "plafond": 360.5
+    },
+    {
+      "code": "HBLD724",
+      "panier": "RACM",
+      "plafond": 61.8
+    },
+    {
+      "code": "HBLD491",
+      "panier": "RACM",
+      "plafond": 566.5
+    },
+    {
+      "code": "HBLD158",
+      "panier": "RACM",
+      "plafond": 566.5
+    },
+    {
+      "code": "HBLD131",
+      "panier": "RACM",
+      "plafond": 1133
+    },
+    {
+      "code": "HBLD332",
+      "panier": "RACM",
+      "plafond": 1236
+    },
+    {
+      "code": "HBLD452",
+      "panier": "RACM",
+      "plafond": 1277.2
+    },
+    {
+      "code": "HBLD474",
+      "panier": "RACM",
+      "plafond": 1319.43
+    },
+    {
+      "code": "HBLD075",
+      "panier": "RACM",
+      "plafond": 1354.45
+    },
+    {
+      "code": "HBLD470",
+      "panier": "RACM",
+      "plafond": 1405.95
+    },
+    {
+      "code": "HBLD435",
+      "panier": "RACM",
+      "plafond": 1442
+    },
+    {
+      "code": "HBLD079",
+      "panier": "RACM",
+      "plafond": 1472.9
+    },
+    {
+      "code": "HBLD203",
+      "panier": "RACM",
+      "plafond": 1493.5
+    },
+    {
+      "code": "HBLD112",
+      "panier": "RACM",
+      "plafond": 1545
+    },
+    {
+      "code": "HBLD308",
+      "panier": "RACM",
+      "plafond": 1565.6
+    },
+    {
+      "code": "HBLD047",
+      "panier": "RACM",
+      "plafond": 1648
+    },
+    {
+      "code": "HBLD046",
+      "panier": "RACM",
+      "plafond": 3708
+    },
+    {
+      "code": "HBLD048",
+      "panier": "RACM",
+      "plafond": 2884
+    },
+    {
+      "code": "HBLD040",
+      "panier": "RACM",
+      "plafond": 1205.1
+    },
+    {
+      "code": "HBLD043",
+      "panier": "RACM",
+      "plafond": 1684.05
+    },
+    {
+      "code": "HBLD227",
+      "panier": "RACM",
+      "plafond": 1684.05
+    },
+    {
+      "code": "HBMD249",
+      "panier": "RACM",
+      "plafond": 154.5
+    },
+    {
+      "code": "HBMD292",
+      "panier": "RACM",
+      "plafond": 216.3
+    },
+    {
+      "code": "HBMD188",
+      "panier": "RACM",
+      "plafond": 298.7
+    },
+    {
+      "code": "HBMD432",
+      "panier": "RACM",
+      "plafond": 360.5
+    },
+    {
+      "code": "HBMD283",
+      "panier": "RACM",
+      "plafond": 429.51
+    },
+    {
+      "code": "HBMD439",
+      "panier": "RACM",
+      "plafond": 469.68
+    },
+    {
+      "code": "HBMD425",
+      "panier": "RACM",
+      "plafond": 515
+    },
+    {
+      "code": "HBMD444",
+      "panier": "RACM",
+      "plafond": 566.5
+    },
+    {
+      "code": "HBMD485",
+      "panier": "RACM",
+      "plafond": 618
+    },
+    {
+      "code": "HBMD410",
+      "panier": "RACM",
+      "plafond": 669.5
+    },
+    {
+      "code": "HBMD429",
+      "panier": "RACM",
+      "plafond": 721
+    },
+    {
+      "code": "HBMD281",
+      "panier": "RACM",
+      "plafond": 772.5
+    },
+    {
+      "code": "HBMD200",
+      "panier": "RACM",
+      "plafond": 824
+    },
+    {
+      "code": "HBMD298",
+      "panier": "RACM",
+      "plafond": 901.25
+    },
+    {
+      "code": "HBMD008",
+      "panier": "RACM",
+      "plafond": 124.63
+    },
+    {
+      "code": "HBMD002",
+      "panier": "RACM",
+      "plafond": 149.35
+    },
+    {
+      "code": "HBMD488",
+      "panier": "RACM",
+      "plafond": 189.52
+    },
+    {
+      "code": "HBMD469",
+      "panier": "RACM",
+      "plafond": 231.75
+    },
+    {
+      "code": "HBMD110",
+      "panier": "RACM",
+      "plafond": 257.5
+    },
+    {
+      "code": "HBMD349",
+      "panier": "RACM",
+      "plafond": 288.4
+    },
+    {
+      "code": "HBMD386",
+      "panier": "RACM",
+      "plafond": 309
+    },
+    {
+      "code": "HBMD339",
+      "panier": "RACM",
+      "plafond": 334.75
+    },
+    {
+      "code": "HBMD459",
+      "panier": "RACM",
+      "plafond": 360.5
+    },
+    {
+      "code": "HBMD438",
+      "panier": "RACM",
+      "plafond": 386.25
+    },
+    {
+      "code": "HBMD481",
+      "panier": "RACM",
+      "plafond": 412
+    },
+    {
+      "code": "HBMD449",
+      "panier": "RACM",
+      "plafond": 432.6
+    },
+    {
+      "code": "HBMD312",
+      "panier": "RACM",
+      "plafond": 442.9
+    },
+    {
+      "code": "HBMD289",
+      "panier": "RACM",
+      "plafond": 453.2
+    },
+    {
+      "code": "HBMD400",
+      "panier": "RACM",
+      "plafond": 463.5
+    },
+    {
+      "code": "LBLD017",
+      "panier": "RACM",
+      "plafond": 288.4
+    },
+    {
+      "code": "YYYY159",
+      "panier": "RACM",
+      "plafond": 103
+    },
+    {
+      "code": "YYYY329",
+      "panier": "RACM",
+      "plafond": 206
+    },
+    {
+      "code": "YYYY258",
+      "panier": "RACM",
+      "plafond": 309
+    },
+    {
+      "code": "YYYY259",
+      "panier": "RACM",
+      "plafond": 403.76
+    },
+    {
+      "code": "YYYY440",
+      "panier": "RACM",
+      "plafond": 484.1
+    },
+    {
+      "code": "YYYY447",
+      "panier": "RACM",
+      "plafond": 556.2
+    },
+    {
+      "code": "YYYY142",
+      "panier": "RACM",
+      "plafond": 654.05
+    },
+    {
+      "code": "YYYY158",
+      "panier": "RACM",
+      "plafond": 723.06
+    },
+    {
+      "code": "YYYY476",
+      "panier": "RACM",
+      "plafond": 772.5
+    },
+    {
+      "code": "YYYY079",
+      "panier": "RACM",
+      "plafond": 834.3
+    },
+    {
+      "code": "YYYY184",
+      "panier": "RACM",
+      "plafond": 865.2
+    },
+    {
+      "code": "YYYY284",
+      "panier": "RACM",
+      "plafond": 885.8
+    },
+    {
+      "code": "YYYY236",
+      "panier": "RACM",
+      "plafond": 906.4
+    },
+    {
+      "code": "YYYY353",
+      "panier": "RACM",
+      "plafond": 927
+    }
+  ]
+}

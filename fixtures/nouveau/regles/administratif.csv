@@ -1,0 +1,9 @@
+date_acte;date_de_facture;heure;praticien;specialite;n_dossier_patient;nom;date_naissance;nir;nature;n_facture;n_avoir;type_facture;mode_facture;fin_droits_amo;nom_amc;n_adherent_amc;fin_droits_amc;tiers_payant;code_acte;libelle;coefficient;prix_unitaire;dents;modificateurs;association;honoraire_facture;brss_facture;depassement;motif_de_depassement;nr;code_comptable;part_ro;part_rc;part_patient;date_ap;debut_odf;semestre;denture;pre_chirurgie;devis;consentement;compte_rendu;regule;handicap;justification
+04/12/2026;;;Dr A1+;;A1+;;10/03/1980;180037505612310;F;FA1+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+04/12/2026;;;Dr A1-;;A1-;;10/03/1980;180037505612310;F;FA1-;;;;;;;;;C;;;;;;;;;;;;;;;;;;;;;;;;;;
+04/12/2026;;;Dr A2+;;A2+;;10/03/1980;123;F;FA2+;;;;;;;;;C;;;;;;;;;;;;;;;;;;;;;;;;;;
+04/12/2026;;;Dr A2-;;A2-;;10/03/1980;180037505612310;F;FA2-;;;;;;;;;C;;;;;;;;;;;;;;;;;;;;;;;;;;
+04/12/2026;;;Dr A3+;;A3+;;;180037505612310;F;FA3+;;;;;;;;;C;;;;;;;;;;;;;;;;;;;;;;;;;;
+04/12/2026;;;Dr A3-;;A3-;;10/03/1980;180037505612310;F;FA3-;;;;;;;;;C;;;;;;;;;;;;;;;;;;;;;;;;;;
+04/12/2026;;;Dr A4+;;A4+;;10/03/1990;180037505612310;F;FA4+;;;;;;;;;C;;;;;;;;;;;;;;;;;;;;;;;;;;
+04/12/2026;;;Dr A4-;;A4-;;10/03/1980;180037505612310;F;FA4-;;;;;;;;;C;;;;;;;;;;;;;;;;;;;;;;;;;;

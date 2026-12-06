@@ -1,0 +1,22 @@
+{
+  "scenario": {
+    "name": "hpast2",
+    "today": "fixtures/hpast2.csv"
+  },
+  "issues": [
+    {
+      "id": "N3",
+      "line": 1,
+      "patient": "P6",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "N3",
+      "line": 2,
+      "patient": "P6",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    }
+  ]
+}

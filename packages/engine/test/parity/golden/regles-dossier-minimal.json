@@ -1,0 +1,29 @@
+{
+  "scenario": {
+    "name": "regles-dossier-minimal",
+    "today": "fixtures/nouveau/regles/dossier-minimal.csv"
+  },
+  "issues": [
+    {
+      "id": "D6",
+      "line": 1,
+      "patient": "D6+",
+      "sev": "info",
+      "msg": "HBLD634 : 120.00 €"
+    },
+    {
+      "id": "D7",
+      "line": 3,
+      "patient": "D7+",
+      "sev": "info",
+      "msg": "Dépassement de 10.00 € sur K (motif non renseigné)"
+    },
+    {
+      "id": "D10",
+      "line": 5,
+      "patient": "D10+",
+      "sev": "info",
+      "msg": "GAMA008 – Rhinoplastie primitive de la pointe"
+    }
+  ]
+}

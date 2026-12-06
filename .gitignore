@@ -1,0 +1,29 @@
+# ATTENTION : Tailwind CSS ignore aussi les fichiers listés ici. Les dossiers de build sont donc
+# ancrés à la racine (« /app/ ») pour ne pas masquer apps/web/src/app/.
+
+# Dépendances et sorties de build
+node_modules/
+/app/
+/dist/
+apps/web/dist/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+
+# Runtime Node portable (téléchargé, non versionné)
+/runtime/
+
+# Données locales (ne jamais versionner de données patient)
+/.data/
+*.sqlite
+*.sqlite-*
+*.log
+
+# Divers
+.DS_Store
+Thumbs.db
+*.zip
+
+# Cache du script de release (zip Node.js)
+/.cache/

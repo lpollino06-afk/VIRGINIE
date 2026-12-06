@@ -1,0 +1,358 @@
+{
+  "scenario": {
+    "name": "regles-odf",
+    "today": "fixtures/nouveau/regles/odf.csv"
+  },
+  "issues": [
+    {
+      "id": "A4",
+      "line": 1,
+      "patient": "O10+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O10",
+      "line": 1,
+      "patient": "O10+",
+      "sev": "alerte",
+      "msg": "TO 33 (valeurs prévues : 15, 5, 90, 75, 50, 180, 200, 100, 60)"
+    },
+    {
+      "id": "A4",
+      "line": 2,
+      "patient": "O10-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "A4",
+      "line": 3,
+      "patient": "O1+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 3,
+      "patient": "O1+",
+      "sev": "bloq",
+      "msg": "TO 90 sans date d’accord"
+    },
+    {
+      "id": "A4",
+      "line": 4,
+      "patient": "O1-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "A4",
+      "line": 5,
+      "patient": "O9+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O9",
+      "line": 5,
+      "patient": "O9+",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 6,
+      "patient": "O9-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "A4",
+      "line": 7,
+      "patient": "O2+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2008"
+    },
+    {
+      "id": "O2",
+      "line": 7,
+      "patient": "O2+",
+      "sev": "bloq",
+      "msg": "Âge au début du traitement : 17 ans"
+    },
+    {
+      "id": "O4",
+      "line": 7,
+      "patient": "O2+",
+      "sev": "alerte",
+      "msg": "Accord du 01/05/2025"
+    },
+    {
+      "id": "A4",
+      "line": 8,
+      "patient": "O2-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "A4",
+      "line": 9,
+      "patient": "O11+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 01/10/2009"
+    },
+    {
+      "id": "O11",
+      "line": 9,
+      "patient": "O11+",
+      "sev": "alerte",
+      "msg": "Semestre 2 : début estimé vers 04/06/2026, patient alors âgé de 16 ans"
+    },
+    {
+      "id": "O9",
+      "line": 9,
+      "patient": "O11+",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 10,
+      "patient": "O11-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O9",
+      "line": 10,
+      "patient": "O11-",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 11,
+      "patient": "O12+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2008"
+    },
+    {
+      "id": "O12",
+      "line": 11,
+      "patient": "O12+",
+      "sev": "alerte",
+      "msg": "Patient de 18 ans, TO 90"
+    },
+    {
+      "id": "O9",
+      "line": 11,
+      "patient": "O12+",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 12,
+      "patient": "O12-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O9",
+      "line": 12,
+      "patient": "O12-",
+      "sev": "alerte",
+      "msg": "Contrôle des 16 ans impossible"
+    },
+    {
+      "id": "A4",
+      "line": 13,
+      "patient": "O8+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2005"
+    },
+    {
+      "id": "O4",
+      "line": 13,
+      "patient": "O8+",
+      "sev": "alerte",
+      "msg": "Accord du 01/05/2025"
+    },
+    {
+      "id": "O8",
+      "line": 13,
+      "patient": "O8+",
+      "sev": "bloq",
+      "msg": "Semestre n° 2"
+    },
+    {
+      "id": "A4",
+      "line": 14,
+      "patient": "O8-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2005"
+    },
+    {
+      "id": "A4",
+      "line": 15,
+      "patient": "O3+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O3",
+      "line": 15,
+      "patient": "O3+",
+      "sev": "bloq",
+      "msg": "Accord du 01/01/2026, début le 01/09/2026"
+    },
+    {
+      "id": "A4",
+      "line": 16,
+      "patient": "O3-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "A4",
+      "line": 17,
+      "patient": "O4+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O4",
+      "line": 17,
+      "patient": "O4+",
+      "sev": "alerte",
+      "msg": "Accord du 01/01/2025"
+    },
+    {
+      "id": "A4",
+      "line": 18,
+      "patient": "O4-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "A4",
+      "line": 19,
+      "patient": "O5+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O5",
+      "line": 19,
+      "patient": "O5+",
+      "sev": "bloq",
+      "msg": "Semestre n° 7 (90 TO × 6 = 540 TO)"
+    },
+    {
+      "id": "A4",
+      "line": 20,
+      "patient": "O5-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "A4",
+      "line": 21,
+      "patient": "O6+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "O6",
+      "line": 21,
+      "patient": "O6+",
+      "sev": "alerte",
+      "msg": "Semestre n° 4 en denture mixte : 4e semestre sur examen conjoint uniquement"
+    },
+    {
+      "id": "A4",
+      "line": 22,
+      "patient": "O6-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2016"
+    },
+    {
+      "id": "A4",
+      "line": 23,
+      "patient": "O7+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 23,
+      "patient": "O7+",
+      "sev": "bloq",
+      "msg": "TO 5 sans date d’accord"
+    },
+    {
+      "id": "A4",
+      "line": 24,
+      "patient": "O7+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 24,
+      "patient": "O7+",
+      "sev": "bloq",
+      "msg": "TO 5 sans date d’accord"
+    },
+    {
+      "id": "A4",
+      "line": 25,
+      "patient": "O7+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 25,
+      "patient": "O7+",
+      "sev": "bloq",
+      "msg": "TO 5 sans date d’accord"
+    },
+    {
+      "id": "O7",
+      "line": 25,
+      "patient": "O7+",
+      "sev": "alerte",
+      "msg": "3 surveillances TO 5 sur le semestre"
+    },
+    {
+      "id": "A4",
+      "line": 26,
+      "patient": "O7-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 26,
+      "patient": "O7-",
+      "sev": "bloq",
+      "msg": "TO 5 sans date d’accord"
+    },
+    {
+      "id": "A4",
+      "line": 27,
+      "patient": "O7-",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/2014"
+    },
+    {
+      "id": "O1",
+      "line": 27,
+      "patient": "O7-",
+      "sev": "bloq",
+      "msg": "TO 5 sans date d’accord"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "scenario": {
+    "name": "mcs",
+    "today": "fixtures/mcs.csv"
+  },
+  "issues": [
+    {
+      "id": "MC1",
+      "line": 2,
+      "patient": "S1",
+      "sev": "bloq",
+      "msg": "MCS avec praticien généraliste (Dr Gen)"
+    },
+    {
+      "id": "MC2",
+      "line": 3,
+      "patient": "S2",
+      "sev": "bloq",
+      "msg": "MCS facturée avec DEQP003"
+    },
+    {
+      "id": "MC3",
+      "line": 7,
+      "patient": "S3",
+      "sev": "bloq",
+      "msg": "2 MCS le 04/12/2026"
+    },
+    {
+      "id": "S6",
+      "line": 7,
+      "patient": "S3",
+      "sev": "alerte",
+      "msg": "MCS"
+    },
+    {
+      "id": "MC4",
+      "line": 9,
+      "patient": "S4",
+      "sev": "alerte",
+      "msg": "MCS + APC"
+    }
+  ]
+}

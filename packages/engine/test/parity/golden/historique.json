@@ -1,0 +1,51 @@
+{
+  "scenario": {
+    "name": "historique",
+    "today": "fixtures/htoday.csv",
+    "past": ["fixtures/hpast.csv", "fixtures/hpast2.csv"]
+  },
+  "issues": [
+    {
+      "id": "H2",
+      "line": 1,
+      "patient": "P1",
+      "sev": "bloq",
+      "msg": "Dent 36 : scellement déjà facturé le 10/03/2026 (HBBD005)"
+    },
+    {
+      "id": "H3",
+      "line": 2,
+      "patient": "P2",
+      "sev": "alerte",
+      "msg": "HBFD035 dent 46 déjà facturé le 15/02/2026"
+    },
+    {
+      "id": "H6",
+      "line": 3,
+      "patient": "P3",
+      "sev": "alerte",
+      "msg": "Assainissement HBJA003 le 20/09/2026 : vérifier que le détartrage porte sur une autre arcade"
+    },
+    {
+      "id": "N3",
+      "line": 3,
+      "patient": "P3",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    },
+    {
+      "id": "H7",
+      "line": 4,
+      "patient": "P4",
+      "sev": "bloq",
+      "msg": "7e semestre TO 90 (dates : 10/01/2023, 10/07/2023, 10/01/2024, 10/07/2024, 10/01/2025, 10/07/2025, 04/12/2026)"
+    },
+    {
+      "id": "H8",
+      "line": 5,
+      "patient": "P5",
+      "sev": "alerte",
+      "msg": "TO 75 déjà facturé le 10/01/2026"
+    }
+  ]
+}

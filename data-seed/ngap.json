@@ -1,0 +1,2432 @@
+{
+  "meta": {
+    "name": "ngap",
+    "version": "16/11/2026",
+    "effectiveDate": "2026-11-16",
+    "source": "NGAP en vigueur au 16/11/2026 (PDF Assurance Maladie, docs/sources/NGAP-16-11-2026.pdf), extraite de legacy/controle-facturation.html (v1.6)"
+  },
+  "actes": [
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 15,
+      "ap": false,
+      "lib": "Examens avec prise d'empreinte, diagnostic et durée probable du traitement (examens spéciaux, radiographies et téléradiographie remboursés en sus)",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 5,
+      "ap": false,
+      "lib": "Examen ODF : analyse céphalométrique, en supplément",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 90,
+      "ap": true,
+      "lib": "Traitement des dysmorphoses, par période de six mois (plafond 540 TO ; denture lactéale ou mixte limitée à trois semestres)",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 540,
+      "ap": true,
+      "lib": "Traitement des dysmorphoses : plafond",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 5,
+      "ap": true,
+      "lib": "Séance de surveillance en cas d'interruption provisoire du traitement (au maximum 2 séances par semestre)",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 75,
+      "ap": true,
+      "lib": "Contention après traitement orthodontique, première année",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 50,
+      "ap": true,
+      "lib": "Contention après traitement orthodontique, deuxième année",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 180,
+      "ap": true,
+      "lib": "Disjonction intermaxillaire rapide pour dysmorphose maxillaire en cas d'insuffisance respiratoire confirmée",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 200,
+      "ap": true,
+      "lib": "ODF des malformations consécutives au bec-de-lièvre total ou à la division palatine : forfait annuel, facturé à la fin de l'année de soins",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 100,
+      "ap": true,
+      "lib": "ODF des malformations consécutives au bec-de-lièvre total ou à la division palatine : forfait semestriel, facturé à la fin du semestre de soins",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 60,
+      "ap": true,
+      "lib": "ODF des malformations (bec-de-lièvre, division palatine) : en période d'attente",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "TO",
+      "alt": "ORT",
+      "coef": 90,
+      "ap": true,
+      "lib": "Traitement d'ODF au-delà du seizième anniversaire, préalable à une intervention chirurgicale sur les maxillaires, pour une période de six mois non renouvelable",
+      "sect": "Deuxième partie, Titre III, Chapitre VI, Article 5 - Orthopédie dento-faciale"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Nettoyage ou pansement d'une brûlure - surface au-dessous de 10 cm²",
+      "sect": "CHAPITRE III. - PLAIES RÉCENTES OU ANCIENNES / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-sociaux"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 16,
+      "ap": false,
+      "lib": "Nettoyage ou pansement d'une brûlure - surface inférieure à 10% de la surface du corps Ces chiffres sont à majorer de 50% s'il s'agit de plaies ou brûlures de la face ou des mains",
+      "sect": "CHAPITRE III. - PLAIES RÉCENTES OU ANCIENNES / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-sociaux"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "Prélèvements aseptiques à différents niveaux des muqueuses ou de la peau, quel qu'en soit le nombre pour examen cytologique, bactériologique, parasitologique, mycologique ou virologique à l'exception de biopsies.",
+      "sect": "CHAPITRE I - PEAU ET TISSU CELLULAIRE SOUSCUTANÉ / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-socia"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Prélèvement simple de peau ou de muqueuse pour examen histologique",
+      "sect": "CHAPITRE I - PEAU ET TISSU CELLULAIRE SOUSCUTANÉ / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-socia"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 7,
+      "ap": false,
+      "lib": "Prélèvement de peau suivi de suture pour examen histologique",
+      "sect": "CHAPITRE I - PEAU ET TISSU CELLULAIRE SOUSCUTANÉ / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-socia"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Nettoyage ou pansement d'une brûlure - si ce dernier prélèvement est effectué sur les parties découvertes de la tête, du cou ou des mains",
+      "sect": "CHAPITRE I - PEAU ET TISSU CELLULAIRE SOUSCUTANÉ / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-socia"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "Ponction d'abcès ou de ganglion",
+      "sect": "CHAPITRE I - PEAU ET TISSU CELLULAIRE SOUSCUTANÉ / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-socia"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Nettoyage ou pansement d'une brûlure Ponction biopsique osseuse",
+      "sect": "CHAPITRE III - OS / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-sociaux"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Ponction articulaire à l'aiguille ou au trocart - toutes articulations sauf la hanche",
+      "sect": "CHAPITRE IV – ARTICULATIONS / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-sociaux"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Ponction articulaire à l'aiguille ou au trocart - hanche",
+      "sect": "CHAPITRE IV – ARTICULATIONS / Article 24 –Bilan dentaire spécifique (BDE) lors de l'entrée dans les établissements et services médico-sociaux"
+    },
+    {
+      "lc": "K",
+      "alt": "AMI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Ponction d'un tronc veineux de la tête et du cou",
+      "sect": "CHAPITRE V - VAISSEAUX / Article 1 - Ponctions vasculaires et actes de transfusion sanguine"
+    },
+    {
+      "lc": "K",
+      "alt": "AMI",
+      "coef": 5,
+      "ap": false,
+      "lib": "Section II. - ARTÈRES ET VEINES Ponction artérielle percutanée",
+      "sect": "CHAPITRE V - VAISSEAUX / Article 1 - Ponctions vasculaires et actes de transfusion sanguine"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 15,
+      "ap": true,
+      "lib": "utilisés - perfusion courte (\"bolus\"), par séance d'une durée inférieure à six heures",
+      "sect": "CHAPITRE V - VAISSEAUX / Article 3 – Cancérologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 20,
+      "ap": true,
+      "lib": "utilisés - perfusion semicontinue, par séance d'une durée égale ou supérieure à six heures et inférieure à vingt-quatre heures",
+      "sect": "CHAPITRE V - VAISSEAUX / Article 3 – Cancérologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 30,
+      "ap": true,
+      "lib": "utilisés - perfusion continue de durée égale ou supérieure à vingt-quatre heures, par séance de vingt-quatre heures Surveillance intensive dans un établissement à compétence carcinologique, pratiquant la chimiothérapie ambulatoire et/ou la ",
+      "sect": "CHAPITRE V - VAISSEAUX / Article 3 – Cancérologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 30,
+      "ap": true,
+      "lib": "atteint d'une affection maligne et présentant - soit un accident aigu (du type aplasie médullaire, choc consécutif à un traitement chimiothérapique et/ou radiothérapique, compression médiastinale, syndrome abdominal aigu iatrogène, dysphagi",
+      "sect": "CHAPITRE V - VAISSEAUX / Article 3 – Cancérologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": true,
+      "lib": "atteint d'une affection maligne et présentant - soit un état précaire prolongé nécessitant des soins constants (antalgiques majeurs, équilibrage du métabolisme, prévention de complications graves, traitement d'une détérioration sévère de l'",
+      "sect": "CHAPITRE V - VAISSEAUX / Article 3 – Cancérologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Branches terminales du trijumeau (sus et sous-orbitaire, à l'épine de Spix, mentonnier, dans le canal palatin postérieur, etc.)",
+      "sect": "CHAPITRE VI – NERFS / Article 3 – Cancérologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 8,
+      "ap": false,
+      "lib": "Ponction lombaire ou sous-occipitale avec ou sans injection médicamenteuse, avec ou sans épreuve au manomètre de Queckenstedt Stookey",
+      "sect": "CHAPITRE I - CRÂNE ET ENCÉPHALE / Article 1 - Investigations neurologiques centrales et périphériques"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 30,
+      "ap": false,
+      "lib": "Bilan orthoptique des déficiences visuelles d’origine périphérique ou neuro",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 30.5,
+      "ap": false,
+      "lib": "Bilan des conséquences neuro-ophtalmologiques des pathologies générales et des déficiences neuro-visuelles d’origine fonctionnelle avec un maximum de deux bilans par an. La réalisation du 2ème bilan doit être justifiée par l’évolution de la",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 10,
+      "ap": true,
+      "lib": "Bilan des déséquilibres de la vision binoculaire lié à un trouble des capacités fusionnelles avec établissement d’un compte rendu tenu à la disposition du service médical, avec un maximum de deux actes par an ; au-delà l’orthoptiste établit",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 14.5,
+      "ap": true,
+      "lib": "Bilan des déséquilibres de la vision binoculaire lié à un trouble des capacités fusionnelles et un trouble neurosensoriel, accommodatif ou à un trouble de l’orientation du regard (hors enregistrement) avec établissement d’un compte rendu te",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 15,
+      "ap": true,
+      "lib": "Bilan des troubles oculomoteurs : hétérophories, strabismes, paralysies oculomotrices avec établissement d’un compte rendu tenu à la disposition du service médical, avec un maximum de deux actes par an ; au-delà l’orthoptiste établit une de",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 15.5,
+      "ap": true,
+      "lib": "Bilan d’une amblyopie avec établissement d’un compte rendu tenu à la disposition du service médical, avec un maximum de deux actes par an ; au-delà l’orthoptiste établit une demande d’accord préalable. 3) Actes de rééducation Les actes de r",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 19.2,
+      "ap": false,
+      "lib": "Cette rééducation est destinée - Patients de plus de 16 ans - Patients de 16 ans et moins de 16 ans 13,2",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 7,
+      "ap": false,
+      "lib": "Traitement de l'amblyopie par série de vingt séances de l’ordre de 20 minutes, par séance ; au-delà de 20 séances, l’orthoptiste établit une demande d’accord préalable dans le cadre de la prescription médicale initiale.",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 7.7,
+      "ap": false,
+      "lib": "Traitement du strabisme par série de vingt séances de l’ordre de 20 minutes par séance ; au-delà de 20 séances, l’orthoptiste établit une demande d’accord préalable dans le cadre de la prescription médicale initiale.",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 4,
+      "ap": false,
+      "lib": "Traitement des hétérophories et des déséquilibres binoculaires par série de vingt séances de l’ordre de 20 minutes, par séance ; au-delà de 20 séances, l’orthoptiste établit une demande d’accord préalable dans le cadre de la prescription mé",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 1 - Orthoptie : bilans et rééducations"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 11.5,
+      "ap": false,
+      "lib": "Périmétrie (champ visuel) ou campimétrie réalisée sans mesure de seuil",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 2 - Orthoptie : actes avec enregistrements"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 12.3,
+      "ap": false,
+      "lib": "Périmétrie (champ visuel) ou campimétrie réalisée avec mesure de seuil",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 2 - Orthoptie : actes avec enregistrements"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "au préalable. Courbe d'adaptation à l'obscurité,",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 2 - Orthoptie : actes avec enregistrements"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 6,
+      "ap": false,
+      "lib": "au préalable. Exploration du sens chromatique,",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 2 - Orthoptie : actes avec enregistrements"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Exploration du sens chromatique au test de Farnsworth 100 HUE, assisté par ordinateur, avec graphique et score.",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 2 - Orthoptie : actes avec enregistrements"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 6.7,
+      "ap": false,
+      "lib": "Acte de dépistage de la rétinopathie diabétique par rétinographie en couleur dans les conditions définies réglementairement avec télétransmission au médecin lecteur",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 2 - Orthoptie : actes avec enregistrements"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 6.1,
+      "ap": false,
+      "lib": "Acte de dépistage de la rétinopathie diabétique par rétinographie en couleur dans les conditions définies réglementairement avec transmission par autre moyen que la télétransmission au médecin lecteur - une formation - la réalisation de 2 c",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 2 - Orthoptie : actes avec enregistrements"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 8.7,
+      "ap": false,
+      "lib": "Lorsque cet acte donne lieu à une primo-prescription de verres correcteurs associés, le cas échéant, de lentilles de contact par un orthoptiste en accès direct chez un patient non appareillé.",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 3 - Orthoptie : acte spécifique d’étude de la réfraction et de l’acuité visuelle"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 8,
+      "ap": false,
+      "lib": "Mesure de l'acuité visuelle et de la réfraction avec ou sans dilatation Dans toutes les autres situations, dont le renouvellement de verres correcteurs précédemment prescrits, associés, le cas échéant, à des lentilles de contact.",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 3 - Orthoptie : acte spécifique d’étude de la réfraction et de l’acuité visuelle"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 7.7,
+      "ap": false,
+      "lib": "Dépistage de l'amblyopie chez les nourrissons âgés de 9 à 15 mois",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 3 - Orthoptie : acte spécifique d’étude de la réfraction et de l’acuité visuelle"
+    },
+    {
+      "lc": "AMY",
+      "alt": "",
+      "coef": 8.4,
+      "ap": false,
+      "lib": "Dépistage des troubles de la réfraction chez les enfants âgés de 30 mois à 5 ans",
+      "sect": "CHAPITRE II – ORBITE – ŒIL / Article 3 - Orthoptie : acte spécifique d’étude de la réfraction et de l’acuité visuelle"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Ponction isolée du sinus maxillaire",
+      "sect": "CHAPITRE IV – FACE / Article 2 – Sinus"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Prélèvement en vue d'un examen de laboratoire - d'une lésion intrabuccale de l'oropharynx",
+      "sect": "CHAPITRE V - BOUCHE - PHARYNX (parties molles) / Article 6 - Traitement de tumeurs diverses"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Prélèvement en vue d'un examen de laboratoire - d'une lésion intrabuccale de l'hypopharynx ou du cavum",
+      "sect": "CHAPITRE V - BOUCHE - PHARYNX (parties molles) / Article 6 - Traitement de tumeurs diverses"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Diathermo-coagulation d'une leucoplasie, d'un lupus ou d'une tumeur bénigne",
+      "sect": "CHAPITRE V - BOUCHE - PHARYNX (parties molles) / Article 6 - Traitement de tumeurs diverses"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 20,
+      "ap": false,
+      "lib": "Bilan de prévention et d'accompagnement parental 1-2 Bilans avec compte rendu écrit obligatoire En cas de bilan orthophonique, en renouvellement, la cotation du bilan est minorée de 30 %",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 26,
+      "ap": false,
+      "lib": "Bilan de la déglutition et des fonctions vélo-tubo-tympaniques",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 33.98,
+      "ap": false,
+      "lib": "1-1 Bilan avec rédaction d'une note au prescripteur Bilan de la phonation",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 33.99,
+      "ap": false,
+      "lib": "Bilan des fonctions oro-myo-faciales et de l'oralité",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 34.01,
+      "ap": false,
+      "lib": "Bilan de la communication et du langage oral et/ou bilan d'aptitudes à l'acquisition de la communication et du langage écrit",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 34.02,
+      "ap": false,
+      "lib": "Bilan de la communication et du langage écrit",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 34.03,
+      "ap": false,
+      "lib": "Bilan de la cognition mathématique (troubles du calcul, troubles du raisonnement logico-mathématique…)",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 39.99,
+      "ap": false,
+      "lib": "Bilan des troubles d'origine neurologique",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 40.01,
+      "ap": false,
+      "lib": "Bilan des bégaiements et des autres troubles de la fluence",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 40.02,
+      "ap": false,
+      "lib": "Bilan de la communication et du langage dans le cadre des handicaps moteur, sensoriel et/ou déficiences intellectuelles, des paralysies cérébrales, des troubles du spectre de l'autisme, des maladies génétiques et de la surdité 2-Rééducation",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9.7,
+      "ap": false,
+      "lib": "Rééducation des troubles de l'articulation, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9.8,
+      "ap": false,
+      "lib": "Rééducation de la déglutition dysfonctionnelle, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9.9,
+      "ap": false,
+      "lib": "procédure décrite pour le premier type de bilan. Rééducation vélo-tubo-tympanique, par séance Pour les actes suivants en rééducation individuelle, la séance doit avoir une durée minimale de 30 minutes, sauf mention particulière. La première",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 11.4,
+      "ap": false,
+      "lib": "Rééducation des troubles de la voix d'origine organique ou fonctionnelle, et les dyskinésies laryngées par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 12.8,
+      "ap": false,
+      "lib": "Rééducation des dysphagies, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 13.5,
+      "ap": false,
+      "lib": "Rééducation des anomalies des fonctions oro-myo-faciales et de l'oralité, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 13,
+      "ap": false,
+      "lib": "Éducation et rééducation de la voix dans le cadre de pathologies tumorales (dont voix oro-oesophagiennes et/ou trachéo-oesophagienne, avec ou sans prothèse phonatoire), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 11.6,
+      "ap": false,
+      "lib": "Rééducation des troubles de la communication et du langage écrit (dont dyslexie et dysorthographie) par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 11.7,
+      "ap": false,
+      "lib": "Rééducation des troubles de la cognition mathématique (dont dyscalculie, troubles du raisonnement), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 11.5,
+      "ap": false,
+      "lib": "Rééducation des troubles du graphisme et de l'écriture (dont dysgraphie), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 12.1,
+      "ap": false,
+      "lib": "Rééducation des retards de parole, des troubles de la communication et du langage",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 12.6,
+      "ap": false,
+      "lib": "oral, par séance - Pour un patient de 3 à 6 ans inclus",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 12.2,
+      "ap": false,
+      "lib": "Rééducation des troubles de la fluence (dont bégaiement et bredouillement), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 12,
+      "ap": false,
+      "lib": "Réadaptation à la communication dans les surdités acquises appareillées et/ou éducation à la pratique de la lecture labiale, par séance Pour les actes suivants, la séance doit avoir une durée minimale de 30 minutes, sauf mention particulièr",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 13.8,
+      "ap": false,
+      "lib": "Éducation ou rééducation de la communication et du langage dans les handicaps",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 14,
+      "ap": false,
+      "lib": "Rééducation des troubles de la communication et du langage oral dans le cadre des troubles du neurodéveloppement (dysphasie), par séance Pour les actes suivants, la séance doit avoir une durée de l'ordre de 45 minutes ne pouvant être inféri",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 15.7,
+      "ap": false,
+      "lib": "Rééducation et/ou maintien et/ou adaptation des fonctions de communication, du langage, des troubles cognitivo-linguistiques et des fonctions oro-myo-faciales chez les patients atteints de pathologies neurologiques, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 15.6,
+      "ap": false,
+      "lib": "Rééducation et/ou maintien et/ou adaptation des fonctions de communication, du langage, des troubles cognitivo-linguistiques et des fonctions oro-myo-faciales chez les patients atteints de pathologies neuro-dégénératives, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 15.4,
+      "ap": false,
+      "lib": "Démutisation, rééducation ou conservation de la communication, du langage et de la parole dans les surdités appareillées ou non, y compris en cas d'implantation cochléaire, par séance 3- Rééducation nécessitant des techniques de groupe La r",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des troubles de l’articulation, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation de la déglutition dysfonctionnelle, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "conformément à la procédure décrite pour le premier type de bilan. Rééducation vélo-tubo-tympanique, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des dysphagies, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des troubles de la voix d'origine organique ou fonctionnelle, et les dyskinésies laryngées par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des anomalies des fonctions oro-myo-faciales et de l'oralité, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Education et rééducation de la voix dans le cadre de pathologies tumorales (dont voix oro-oesophagiennes et/ou trachéo-oesophagienne, avec ou sans prothèse phonatoire), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des troubles de la communication et du langage écrit (dont dyslexie et dysorthographie) par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des troubles de la cognition mathématique (dont dyscalculie, troubles du raisonnement), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des troubles du graphisme et de l’écriture (dont dysgraphie), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des retards de parole, des troubles de la communication et du langage",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "oral, par séance - Pour un patient de 3 à 6 ans inclus",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des troubles de la fluence (dont bégaiement et bredouillement), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Réadaptation à la communication dans les surdités acquises appareillées et/ou éducation à la pratique de la lecture labiale, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Éducation ou rééducation de la communication et du langage dans les handicaps moteur, sensoriel et/ou les déficiences intellectuelles (inclus paralysie cérébrale, troubles du spectre de l'autisme et maladies génétiques), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation des troubles de la communication et du langage oral dans le cadre des troubles du neurodéveloppement (dysphasie), par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Rééducation et/ou maintien et/ou adaptation des fonctions de communication, du langage, des troubles cognitivo-linguistiques et des fonctions oro-myo-faciales chez les patients atteints de pathologies neurologiques, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "AMO",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "Démutisation, rééducation ou conservation de la communication, du langage et de la parole dans les surdités appareillées ou non, y compris en cas d'implantation cochléaire, par séance",
+      "sect": "CHAPITRE II – LARYNX / Article 2 - Rééducation des troubles de la voix, de la parole, de la communication et du langage"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 4,
+      "ap": false,
+      "lib": "Ponction de la plèvre (à but diagnostique ou thérapeutique)",
+      "sect": "CHAPITRE III - PLÈVRE - POUMONS / Article 3 - Actes de chirurgie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "clé Ponction de l'abdomen",
+      "sect": "CHAPITRE II - PAROI ABDOMINALE, GRANDE CAVITÉ PÉRITONÉALE / Article 3 - Actes de chirurgie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Tubage pour études biologiques des liquides gastriques et duodénaux",
+      "sect": "CHAPITRE III. - ESTOMAC ET INTESTIN / Article 3 - Actes de chirurgie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "clé Lavage d'estomac",
+      "sect": "CHAPITRE III. - ESTOMAC ET INTESTIN / Article 3 - Actes de chirurgie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 15,
+      "ap": false,
+      "lib": "Traitement d'une perforation d'ulcère gastro-duodénal par aspiration continue, suivie ou non d'intervention, par jour (maximum trois jours)",
+      "sect": "CHAPITRE III. - ESTOMAC ET INTESTIN / Article 3 - Actes de chirurgie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Aspiration continue et rééquilibration hydro-électrolytique concomitante pour occlusion intestinale suivie ou non d'intervention, par jour. Cet acte effectué au cours ou à la suite d'une intervention est couvert par la cotation globale de c",
+      "sect": "CHAPITRE III. - ESTOMAC ET INTESTIN / Article 3 - Actes de chirurgie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Prélèvement par ponction biopsique du foie ou de la rate pour examen",
+      "sect": "CHAPITRE IV - FOIE, VOIES BILIAIRES, PANCRÉAS / Article 3 - Actes de chirurgie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "Prélèvements gynécologiques à différents niveaux, quel qu'en soit le nombre",
+      "sect": "CHAPITRE I. - EN DEHORS DE LA GESTATION / Article 1 - Interventions par voie basse"
+    },
+    {
+      "lc": "SF",
+      "alt": "",
+      "coef": 22.4,
+      "ap": false,
+      "lib": "Ablation d'un dispositif intra-utérin par un matériel intra-utérin de préhension, par voie vaginale",
+      "sect": "CHAPITRE I. - EN DEHORS DE LA GESTATION / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "SP",
+      "alt": "",
+      "coef": 14,
+      "ap": false,
+      "lib": "natal précoce) - à domicile",
+      "sect": "CHAPITRE II - ACTES LIÉS À LA GESTATION ET À L'ACCOUCHEMENT / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "SP",
+      "alt": "",
+      "coef": 12,
+      "ap": false,
+      "lib": "natal précoce) - au cabinet Séance d’entretien post natal de la 10ème à la 14ème semaine après l’accouchement au domicile",
+      "sect": "CHAPITRE II - ACTES LIÉS À LA GESTATION ET À L'ACCOUCHEMENT / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "SP",
+      "alt": "",
+      "coef": 14,
+      "ap": false,
+      "lib": "natal précoce) - au domicile",
+      "sect": "CHAPITRE II - ACTES LIÉS À LA GESTATION ET À L'ACCOUCHEMENT / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "SP",
+      "alt": "",
+      "coef": 12,
+      "ap": false,
+      "lib": "natal précoce) - au cabinet Séance de suivi post natal du 8ème jour à 14ème semaine après l’accouchement",
+      "sect": "CHAPITRE II - ACTES LIÉS À LA GESTATION ET À L'ACCOUCHEMENT / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "SP",
+      "alt": "",
+      "coef": 9,
+      "ap": false,
+      "lib": "natal précoce) - par patiente ou couple",
+      "sect": "CHAPITRE II - ACTES LIÉS À LA GESTATION ET À L'ACCOUCHEMENT / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "SP",
+      "alt": "",
+      "coef": 7,
+      "ap": false,
+      "lib": "natal précoce) - par patiente ou par couple, dispensée simultanément à 2 ou 3 femmes ou couples",
+      "sect": "CHAPITRE II - ACTES LIÉS À LA GESTATION ET À L'ACCOUCHEMENT / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "SP",
+      "alt": "",
+      "coef": 6,
+      "ap": false,
+      "lib": "natal précoce) - par patiente ou par couple, dispensée simultanément à 4 ou 6 femmes ou couples",
+      "sect": "CHAPITRE II - ACTES LIÉS À LA GESTATION ET À L'ACCOUCHEMENT / Article 2 - Suivi gynécologique réalisé par la sage-femme"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 13.65,
+      "ap": false,
+      "lib": "Rééducation d'un pied (à l'exclusion de l'articulation tibio-tarsienne), en relation avec une AP intervention chirurgicale sur l'avant-pied, par séance d'une durée de 30 minutes",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 4,
+      "ap": false,
+      "lib": "clé AMP Rééducation des deux pieds (à l'exclusion des articulations tibio-tarsiennes), en relation avec 20,5 AP une intervention chirurgicale sur l'avant-pied, par séance d'une durée de 30 minutes 6 AMK",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 0.75,
+      "ap": false,
+      "lib": "AMK Pansement petit",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 1.25,
+      "ap": false,
+      "lib": "Pansement moyen ou pansements multiples sur un pied",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 2,
+      "ap": false,
+      "lib": "Pansement moyen ou pansements multiples sur deux pieds",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 1.5,
+      "ap": false,
+      "lib": "Pansement d'hygroma consécutif à l'intervention du médecin Traitement pédicural de cas pathologiques du domaine du pédicure (hygromas, onyxis, etc.) non justiciable d'un acte",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 2,
+      "ap": false,
+      "lib": "opératoire, suivant prescription médicale, pansement compris - pour la première séance",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 1.5,
+      "ap": false,
+      "lib": "opératoire, suivant prescription médicale, pansement compris - pour les suivantes",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 31.7,
+      "ap": false,
+      "lib": "Traitement pédicural par kératolytique d’une ou plusieurs verrues plantaires sur un ou deux pieds, facturable en 4 séances au maximum. Par séance, pansement compris Les séances ne sont pas facturables avec un POD ou un POT.",
+      "sect": "CHAPITRE II – PIED / Article 1 - Actes de pédicurie"
+    },
+    {
+      "lc": "POD",
+      "alt": "",
+      "coef": 0.67,
+      "ap": false,
+      "lib": "Séance de bilan de gradation du pied diabétique",
+      "sect": "CHAPITRE II – PIED / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "POD",
+      "alt": "POT",
+      "coef": 1,
+      "ap": false,
+      "lib": "Séance de soins de prévention du pied diabétique à risque de grade 2 ou de grade 3 chez le patient diabétique",
+      "sect": "CHAPITRE II – PIED / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "POD",
+      "alt": "",
+      "coef": 1.17,
+      "ap": false,
+      "lib": "Séance avec bilan et soins pour de prévention des lésions des pieds à risque de grade 2 ou de grade 3 chez le patient diabétique, d’une durée de l’ordre de 45 minutes ne pouvant être inférieure à 30 minutes",
+      "sect": "CHAPITRE II – PIED / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMP",
+      "alt": "",
+      "coef": 48,
+      "ap": false,
+      "lib": "Acte de prévention du syndrome main pied",
+      "sect": "CHAPITRE II – PIED / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Délivrance à domicile d'un certificat d'internement Psychothérapie de groupe (accord préalable obligatoire), la séance d'une durée moyenne de 3/4 d'heure",
+      "sect": "CHAPITRE II - ACTES DE THÉRAPEUTIQUE / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 3,
+      "ap": true,
+      "lib": "clé - moins de 4 ou 5 malades, par malade",
+      "sect": "CHAPITRE II - ACTES DE THÉRAPEUTIQUE / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 2,
+      "ap": true,
+      "lib": "clé - de 6 ou 8 malades, par malade",
+      "sect": "CHAPITRE II - ACTES DE THÉRAPEUTIQUE / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "K",
+      "alt": "",
+      "coef": 1.5,
+      "ap": true,
+      "lib": "clé - de 8 ou 9 malades, par malade",
+      "sect": "CHAPITRE II - ACTES DE THÉRAPEUTIQUE / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "rhumatologiques inflammatoires ou non pour un membre",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 8.5,
+      "ap": false,
+      "lib": "pour deux membres ou un membre et le tronc",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "rhumatologiques inflammatoires ou non pour tout le corps - l'essentiel des déformations constatées ; - le degré de liberté de ses articulations avec mesures ; - éventuellement, la dimension des segments des membres, etc. Il peut être appuyé",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Bilan musculaire (avec tests) des conséquences motrices des affections neurologiques pour un membre",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Bilan musculaire (avec tests) des conséquences motrices des affections neurologiques pour deux membres",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 20,
+      "ap": false,
+      "lib": "Bilan musculaire (avec tests) des conséquences motrices des affections neurologiques pour tout le corps",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Bilan de repérage de la fragilité de la personne âgée de 70 ans ou plus Ce bilan, conforme au programme ICOPE de l'Organisation mondiale de la santé, peut être réalisé à l'initiative du masseur-kinésithérapeute à l'occasion d'une prise en c",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 10.7,
+      "ap": false,
+      "lib": "Bilan-diagnostic kinésithérapique pour un nombre de séances compris entre 1 et 10, puis à la 30e séance, puis de nouveau toutes les 20 séances réalisées pour traitement de rééducation et de réadaptation fonctionnelle figurant au chapitre II",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 10.8,
+      "ap": false,
+      "lib": "Bilan-diagnostic kinésithérapique pour un nombre de séances compris entre 1 et 10, puis à la 60e séance, puis de nouveau toutes les 50 séances réalisées pour traitement de rééducation des conséquences des affections neurologiques et muscula",
+      "sect": "CHAPITRE I. - ACTES DE DIAGNOSTIC / Article 2 - Actes de prévention de pédicurie-podologie"
+    },
+    {
+      "lc": "APM",
+      "alt": "",
+      "coef": 8.11,
+      "ap": false,
+      "lib": "Rééducation après amputation d'un membre supérieur",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 1 - Rééducation des conséquences des affections orthopédiques e"
+    },
+    {
+      "lc": "APM",
+      "alt": "",
+      "coef": 8.1,
+      "ap": false,
+      "lib": "Rééducation après amputation d'un membre inférieur",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 1 - Rééducation des conséquences des affections orthopédiques e"
+    },
+    {
+      "lc": "APM",
+      "alt": "",
+      "coef": 9.8,
+      "ap": false,
+      "lib": "Rééducation après amputation d'au moins 2 membres .",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 1 - Rééducation des conséquences des affections orthopédiques e"
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 8.49,
+      "ap": false,
+      "lib": "Rééducation des maladies respiratoires avec désencombrement urgent (bronchiolite du nourrisson, poussée aiguë au cours d'une pathologie respiratoire chronique). Les séances peuvent être réalisées au rythme de deux par jour et la durée est a",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 5 - Rééducation des conséquences des affections respiratoires"
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 8.5,
+      "ap": false,
+      "lib": "Rééducation des maladies respiratoires, obstructives, restrictives ou mixtes (en dehors des situations d'urgence)",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 5 - Rééducation des conséquences des affections respiratoires"
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 8.51,
+      "ap": false,
+      "lib": "Rééducation respiratoire préopératoire ou post-opératoire",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 5 - Rééducation des conséquences des affections respiratoires"
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 10,
+      "ap": false,
+      "lib": "Prise en charge kinésithérapique respiratoire du patient atteint de mucoviscidose. - la kinésithérapie respiratoire de ventilation et de désencombrement, - la réadaptation à l’effort, - l’apprentissage de l’aérosolthérapie, des méthodes d’a",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 5 - Rééducation des conséquences des affections respiratoires"
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 28,
+      "ap": false,
+      "lib": "Réadaptation respiratoire kinésithérapique pour les patients atteints de handicap respiratoire chronique et prise en charge individuelle - kinésithérapie respiratoire ; - réentrainement à l’exercice sur machine ; - renforcement musculaire ;",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 5 - Rééducation des conséquences des affections respiratoires"
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 20,
+      "ap": false,
+      "lib": "Réadaptation respiratoire kinésithérapique pour les patients atteints de handicap respiratoire chronique en prise en charge de groupe de 2 à 4 personnes avec rééducation respiratoire en",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 5 - Rééducation des conséquences des affections respiratoires"
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 7.99,
+      "ap": false,
+      "lib": "Rééducation maxillo-faciale en dehors de la paralysie faciale",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 6 - Rééducation dans le cadre des pathologies maxillo-faciales "
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 8,
+      "ap": false,
+      "lib": "Rééducation vestibulaire et des troubles de l'équilibre",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 6 - Rééducation dans le cadre des pathologies maxillo-faciales "
+    },
+    {
+      "lc": "ARL",
+      "alt": "",
+      "coef": 8.01,
+      "ap": false,
+      "lib": "Rééducation des troubles de la déglutition isolés",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 6 - Rééducation dans le cadre des pathologies maxillo-faciales "
+    },
+    {
+      "lc": "SF",
+      "alt": "",
+      "coef": 7.5,
+      "ap": false,
+      "lib": "biofeedback",
+      "sect": "CHAPITRE II - TRAITEMENTS INDIVIDUELS DE RÉÉDUCATION ET DE RÉADAPTATION FONCTIONNELLES / Article 8 - Rééducation des conséquences des affections périnéosphincté"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 2.5,
+      "ap": false,
+      "lib": "Pour les actes du chapitre II, la kinébalnéothérapie donne lieu à supplément - en bassin (dimensions minimales : 2 m x 1,80 m x 0,60 m)",
+      "sect": "CHAPITRE IV – DIVERS / Article 2 - Traitements conduits en parallèle de plusieurs patients"
+    },
+    {
+      "lc": "AMK",
+      "alt": "",
+      "coef": 3.5,
+      "ap": false,
+      "lib": "Pour les actes du chapitre II, la kinébalnéothérapie donne lieu à supplément - en piscine (dimensions minimales : 2 m x 3 m x 1,10 m)",
+      "sect": "CHAPITRE IV – DIVERS / Article 2 - Traitements conduits en parallèle de plusieurs patients"
+    },
+    {
+      "lc": "SFI",
+      "alt": "",
+      "coef": 1.5,
+      "ap": false,
+      "lib": "Prélèvement par ponction veineuse directe",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 5,
+      "ap": false,
+      "lib": "dérogation à l’article 11B des Dispositions générales Saignée",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1,
+      "ap": false,
+      "lib": "Prélèvement aseptique cutané ou de sécrétions muqueuses, prélèvement de selles ou d'urine pour examens cytologiques, bactériologiques, mycologiques, virologiques ou parasitologiques",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 2,
+      "ap": false,
+      "lib": "dérogation à l’article 11B des Dispositions générales Injection intraveineuse directe isolée",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1.5,
+      "ap": false,
+      "lib": "Injection intraveineuse directe en série",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 2,
+      "ap": false,
+      "lib": "Injection intraveineuse directe chez un enfant de moins de cinq ans Injection intramusculaire 1 AMI ou AMX ou SFI",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 5,
+      "ap": false,
+      "lib": "Injection d'un sérum d'origine humaine ou animale selon la méthode de Besredka, y compris la surveillance Injection sous-cutanée 1 AMI ou AMX ou SFI Injection intradermique 1 AMI ou AMX ou SFI",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Injection d'un ou plusieurs allergènes, poursuivant un traitement d'hyposensibilisation spécifique, selon le protocole écrit, y compris la surveillance, la tenue du dossier de soins, la transmission des informations au médecin prescripteur",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 2.5,
+      "ap": false,
+      "lib": "dérogation à l’article 11B des Dispositions générales Injection d'un implant souscutané",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 2,
+      "ap": false,
+      "lib": "Injection en goutte à goutte par voie rectale Vaccination avec prescription médicale ou lorsque le vaccin ne nécessite pas de prescription 2,4 AMI ou",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 1er - Prélèvements et injections"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "maximum. Pansement de stomie",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "SFI",
+      "alt": "",
+      "coef": 2,
+      "ap": false,
+      "lib": "maximum.",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "Pansement de trachéotomie, y compris l'aspiration et l'éventuel changement de canule ou",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "SFI",
+      "alt": "",
+      "coef": 2.25,
+      "ap": false,
+      "lib": "maximum. sonde",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 2,
+      "ap": false,
+      "lib": "Ablation de fils ou d'agrafes, dix ou moins, y compris le pansement éventuel",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Ablation de fils ou d'agrafes, plus de dix, y compris le pansement éventuel",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "Pansement de plaies opératoires étendues ou multiples, après abdominoplastie ou chirurgie mammaire. Dans le cadre de la chirurgie mammaire et en cas de bilatéralité, deux actes peuvent être facturés, le deuxième à 50% de son coefficient en ",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "Pansement postopératoire d’exérèses multiples de varices et /ou de ligatures multiples de veines perforantes avec ou sans stripping. Quelle que soit la localisation des plaies (sur un même membre ou sur les 2 membres), deux",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "SFI",
+      "alt": "",
+      "coef": 2,
+      "ap": false,
+      "lib": "actes au plus peuvent être facturés. Autre pansement",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 2.02,
+      "ap": false,
+      "lib": "Pansement de plaie(s) non chirurgicale(s) (ulcère, escarre, plaie chronique ou aiguë non chirurgicale)",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 2.02,
+      "ap": false,
+      "lib": "Pansement de plaie(s) chirurgicale(s) simple(s)",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 2 - Pansements courants"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Indications médicales selon les recommandations HAS. Pose de sonde gastrique",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 4 - Pose de sonde et alimentation"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Alimentation entérale par gavage ou en déclive ou par nutri-pompe, y compris la surveillance, par séance",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 4 - Pose de sonde et alimentation"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Alimentation entérale par voie jéjunale avec sondage de la stomie, y compris le pansement et la surveillance, par séance",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 4 - Pose de sonde et alimentation"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1.5,
+      "ap": false,
+      "lib": "Indications médicales selon les recommandations HAS. Séance d'aérosol",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 5 - Soins portant sur l'appareil respiratoire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 2,
+      "ap": false,
+      "lib": "Indications médicales selon les recommandations HAS. Lavage d'un sinus",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 5 - Soins portant sur l'appareil respiratoire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1.25,
+      "ap": false,
+      "lib": "(Modifié par décision UNCAM du 29 septembre 2020) Injection vaginale",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1.5,
+      "ap": false,
+      "lib": "Soins gynécologiques au décours immédiat d'un traitement par curiethérapie",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Cathétérisme urétral chez la femme",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "(Modifié par décision UNCAM du 29 septembre 2020) Cathétérisme urétral chez l'homme",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Changement de sonde urinaire à demeure chez la femme",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Changement de sonde urinaire à demeure chez l'homme",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3.5,
+      "ap": false,
+      "lib": "Éducation à l'autosondage comprenant le sondage éventuel, avec un maximum de dix séances",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4.5,
+      "ap": false,
+      "lib": "Réadaptation de vessie neurologique comprenant le sondage éventuel Les deux cotations précédentes ne sont pas cumulables avec celles relatives au cathétérisme urétral ou au changement de sonde urinaire",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1.25,
+      "ap": false,
+      "lib": "Instillation et/ou lavage vésical (sonde en place)",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1,
+      "ap": false,
+      "lib": "Pose isolée d'un étui pénien, une fois par vingt-quatre heures",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 2,
+      "ap": false,
+      "lib": "(Modifié par décision UNCAM du 29 septembre 2020) Retrait de sonde urinaire",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 6 - Soins portant sur l'appareil génito-urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1.25,
+      "ap": false,
+      "lib": "Soins de bouche avec application de produits médicamenteux au décours immédiat d'une radiothérapie",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 7 - Soins portant sur l'appareil digestif"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "(Modifié par décision UNCAM du 29 septembre 2020) Lavement évacuateur ou médicamenteux",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 7 - Soins portant sur l'appareil digestif"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Extraction de fécalome ou extraction manuelle des selles",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 7 - Soins portant sur l'appareil digestif"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1.25,
+      "ap": false,
+      "lib": "(Modifié par décision UNCAM du 29 septembre 2020) Pulvérisation de produit(s) médicamenteux",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 8 - Test et soins portant sur l'enveloppe cutanée"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 0.5,
+      "ap": false,
+      "lib": "(Modifié par décision UNCAM du 29 septembre 2020) Réalisation de test tuberculinique",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 8 - Test et soins portant sur l'enveloppe cutanée"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1,
+      "ap": false,
+      "lib": "Lecture d'un timbre tuberculinique et transmission d'informations au médecin prescripteur",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 8 - Test et soins portant sur l'enveloppe cutanée"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 1.2,
+      "ap": false,
+      "lib": "Administration et surveillance de la prise médicamenteuse au domicile (1) des patients présentant des troubles neurologiques, psychiatriques, cognitifs, sensoriels ou moteurs rendant impossible l’auto-administration des traitements avec éta",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 10 - Surveillance et observation d'un patient à domicile"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 1.2,
+      "ap": true,
+      "lib": "Au-delà du premier mois, par passage",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 10 - Surveillance et observation d'un patient à domicile"
+    },
+    {
+      "lc": "SFI",
+      "alt": "",
+      "coef": 1,
+      "ap": false,
+      "lib": "Administration et surveillance d'une thérapeutique orale au domicile (1) des patients présentant des troubles psychiatriques avec établissement d'une fiche de surveillance, par passage.",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 10 - Surveillance et observation d'un patient à domicile"
+    },
+    {
+      "lc": "SFI",
+      "alt": "",
+      "coef": 1,
+      "ap": false,
+      "lib": "Au-delà du premier mois, par passage (1) Pour l'application des deux cotations ci-dessus, la notion de domicile n'inclut ni les établissements de santé mentionnés à l'article L 6111-1 du code de la santé publique, ni les établissements d'hé",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 10 - Surveillance et observation d'un patient à domicile"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 1,
+      "ap": false,
+      "lib": "Surveillance et observation d'un patient lors de la mise en œuvre d'un traitement ou lors de la modification de celui-ci, avec établissement d'une fiche de surveillance, avec un maximum de quinze passages.",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 10 - Surveillance et observation d'un patient à domicile"
+    },
+    {
+      "lc": "SFI",
+      "alt": "",
+      "coef": 1,
+      "ap": false,
+      "lib": "Surveillance et observation d'un patient lors de la mise en œuvre d'un traitement ou lors de la modification de celui-ci, avec établissement d'une fiche de surveillance, avec un maximum de quinze jours, par jour Accompagnement à domicile de",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 10 - Surveillance et observation d'un patient à domicile"
+    },
+    {
+      "lc": "DI",
+      "alt": "",
+      "coef": 2.5,
+      "ap": false,
+      "lib": "Pour un même patient - le bilan initial est coté",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 12 - Soins infirmiers à domicile pour un patient en situation de dépendance temporaire ou permanente"
+    },
+    {
+      "lc": "DI",
+      "alt": "",
+      "coef": 1.2,
+      "ap": false,
+      "lib": "Pour un même patient - les bilans de renouvellement réalisés à échéance des 12 mois sont cotés - les bilans intermédiaires éventuels (2 au maximum dans les 12 mois) en cas de situation clinique évolutive du patient impactant de façon substa",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 12 - Soins infirmiers à domicile pour un patient en situation de dépendance temporaire ou permanente"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 1.6,
+      "ap": false,
+      "lib": "Acte de surveillance à distance (télésoin avec vidéotransmission) d'un pansement",
+      "sect": "CHAPITRE I - SOINS DE PRATIQUE COURANTE / Article 14 – Actes de surveillance à distance"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 5,
+      "ap": true,
+      "lib": "Injection d'analgésique(s), à l'exclusion de la première par l'intermédiaire d'un cathéter intrathécal ou péridural",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 2 - Injections et prélèvements"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Injection intraveineuse par l'intermédiaire d'un site implanté, y compris l'héparinisation et le pansement",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 2 - Injections et prélèvements"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 3,
+      "ap": false,
+      "lib": "Injection intraveineuse par l'intermédiaire d'un cathéter central, y compris l'héparinisation et le pansement",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 2 - Injections et prélèvements"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 1,
+      "ap": false,
+      "lib": "Prélèvement sanguin sur cathéter veineux central extériorisé ou chambre implantable",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 2 - Injections et prélèvements"
+    },
+    {
+      "lc": "AMI",
+      "alt": "AMX",
+      "coef": 9,
+      "ap": false,
+      "lib": "Forfait pour séance de perfusion courte, d'une durée inférieure ou égale à une heure, sous surveillance continue ou SFI",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 3 - Perfusions"
+    },
+    {
+      "lc": "AMI",
+      "alt": "AMX",
+      "coef": 6,
+      "ap": false,
+      "lib": "Supplément forfaitaire pour surveillance continue d'une perfusion au-delà de la première heure, par heure (avec un maximum de cinq heures) ou SFI",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 3 - Perfusions"
+    },
+    {
+      "lc": "AMI",
+      "alt": "AMX",
+      "coef": 14,
+      "ap": false,
+      "lib": "Forfait pour séance de perfusion d'une durée supérieure à une heure, avec organisation d’une surveillance ou SFI",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 3 - Perfusions"
+    },
+    {
+      "lc": "AMI",
+      "alt": "AMX",
+      "coef": 5,
+      "ap": false,
+      "lib": "Forfait pour arrêt et retrait du dispositif d'une perfusion, y compris le pansement, la tenue du dossier de soins éventuellement la transmission d’informations nécessaires au médecin ou SFI prescripteur ; ce forfait ne se cumule pas avec un",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 3 - Perfusions"
+    },
+    {
+      "lc": "AMI",
+      "alt": "AMX",
+      "coef": 4,
+      "ap": false,
+      "lib": "Forfait pour l'organisation de la surveillance d'une perfusion, de la planification des soins, y compris la coordination avec les autres professionnels de santé, les prestataires et les services ou SFI sociaux, à l'exclusion du jour de la p",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 3 - Perfusions"
+    },
+    {
+      "lc": "AMI",
+      "alt": "AMX",
+      "coef": 4.1,
+      "ap": false,
+      "lib": "Changement de flacon(s) ou branchement en Y sur dispositif en place ou intervention pour débranchement ou déplacement du dispositif ou contrôle du débit, pour une perfusion sans ou SFI surveillance continue, en dehors de la séance de pose. ",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 3 - Perfusions"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 5,
+      "ap": false,
+      "lib": "Séance d'aérosols à visée prophylactique - Injection intramusculaire ou sous-cutanée 1,5 AMI ou AMX ou SFI",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 4 - Actes du traitement à domicile d'un patient immunodéprimé ou cancéreux"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 2.5,
+      "ap": false,
+      "lib": "Injections - Injection intraveineuse",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 4 - Actes du traitement à domicile d'un patient immunodéprimé ou cancéreux"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 7,
+      "ap": false,
+      "lib": "Injections - Injection intraveineuse d'un produit de chimiothérapie anticancéreuse",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 4 - Actes du traitement à domicile d'un patient immunodéprimé ou cancéreux"
+    },
+    {
+      "lc": "AMI",
+      "alt": "AMX",
+      "coef": 15,
+      "ap": false,
+      "lib": "Séance de perfusion intraveineuse d'antibiotiques, quelle que soit la voie d'abord, sous surveillance continue, ou SFI chez un patient atteint de mucoviscidose, la séance. Cette cotation est globale; elle inclut l'ensemble des gestes nécess",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 5 - Traitement à domicile d'un patient atteint de mucoviscidose par perfusions d'antibiotiques sous"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Séance hebdomadaire de surveillance clinique et de prévention, d'une durée d'une demi- heure, pour un patient insulino-traité de plus de 75 ans l'éducation du patient et/ou de son entourage ; la vérification de l'observance des traitements ",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 5 bis - Prise en charge à domicile d'un patient insulino-traité"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Irrigation colique dans les suites immédiates d'une stomie définitive, incluant le pansement et la surveillance de l'évacuation, avec un maximum de vingt séances, par séance",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 6 - Soins portant sur l'appareil digestif et urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Dialyse péritonéale, avec un maximum de quatre séances par jour, par séance",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 6 - Soins portant sur l'appareil digestif et urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Dialyse péritonéale par cycleur - branchement ou débranchement, par séance",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 6 - Soins portant sur l'appareil digestif et urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "SFI",
+      "coef": 4,
+      "ap": false,
+      "lib": "Dialyse péritonéale par cycleur - organisation de la surveillance, par période de douze heures",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 6 - Soins portant sur l'appareil digestif et urinaire"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 3.9,
+      "ap": false,
+      "lib": "Séance de surveillance clinique et d'accompagnement postopératoire à domicile pour les patients éligibles à la chirurgie ambulatoire ou à un parcours de soins de réhabiliation améliorée (RAAC)",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 7 - Soins postopératoires à domicile selon protocole"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 4.2,
+      "ap": false,
+      "lib": "Séance de surveillance et/ ou retrait de cathéter périnerveux pour analgésie postopératoire - la vérification de la compréhension et de l’observance du traitement antalgique ; - l’évaluation de la douleur au repos et à la mobilisation ; - l",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 7 - Soins postopératoires à domicile selon protocole"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 2,
+      "ap": false,
+      "lib": "La séance inclut Retrait de sonde urinaire",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 7 - Soins postopératoires à domicile selon protocole"
+    },
+    {
+      "lc": "AMI",
+      "alt": "",
+      "coef": 2.8,
+      "ap": false,
+      "lib": "Surveillance de drain de redon et/ ou retrait postopératoire de drain - Cotation dans la limite de deux séances à partir du retour à domicile. Les séances de surveillance postopératoire et de surveillance de cathéter périnerveux ne sont pas",
+      "sect": "CHAPITRE II - SOINS SPÉCIALISÉS / Article 7 - Soins postopératoires à domicile selon protocole"
+    },
+    {
+      "lc": "PAI",
+      "alt": "",
+      "coef": 7,
+      "ap": false,
+      "lib": "a) Forfait d'initiation du suivi Le premier contact avec le patient doit être réalisé en sa présence. Les autres contacts réalisés par l'IPA au cours de ce premier trimestre peuvent être réalisés à distance.",
+      "sect": "CHAPITRE I – SUIVI RÉGULIER PAR L’INFIRMIER EN PRATIQUE AVANCÉE / Article 1 : Consultation pour les patients nouvellement insulino-traités"
+    },
+    {
+      "lc": "PAI",
+      "alt": "",
+      "coef": 5,
+      "ap": false,
+      "lib": "Les demandes de téléexpertise sont comprises dans ces forfaits. b) Forfait de suivi Ce forfait est facturable deux fois par semestre, soit trois fois la première année en cas d’adressage par le médecin, puis quatre fois par an par l’IPA les",
+      "sect": "CHAPITRE I – SUIVI RÉGULIER PAR L’INFIRMIER EN PRATIQUE AVANCÉE / Article 1 : Consultation pour les patients nouvellement insulino-traités"
+    },
+    {
+      "lc": "PAI",
+      "alt": "",
+      "coef": 2.1,
+      "ap": false,
+      "lib": "c) Forfait de suivi rapproché semestre.",
+      "sect": "CHAPITRE I – SUIVI RÉGULIER PAR L’INFIRMIER EN PRATIQUE AVANCÉE / Article 1 : Consultation pour les patients nouvellement insulino-traités"
+    },
+    {
+      "lc": "PAI",
+      "alt": "",
+      "coef": 3,
+      "ap": false,
+      "lib": "la facturation de ces différents forfaits. a) Bilan ponctuel Ce bilan, réalisé obligatoirement en présence du patient, comprend une anamnèse, un examen clinique, la réalisation d'actes techniques le cas échéant, les mesures de prévention (s",
+      "sect": "CHAPITRE II – PRISE EN CHARGE PONCTUELLE PAR L’INFIRMIER EN PRATIQUE AVANCÉE / Article 1 : Consultation pour les patients nouvellement insulino-traités"
+    },
+    {
+      "lc": "PAI",
+      "alt": "",
+      "coef": 2.1,
+      "ap": false,
+      "lib": "la facturation de ces différents forfaits. b) Consultation IPA Dans le cadre d'une consultation, l'IPA peut réaliser un ou plusieurs actes techniques relevant du champ de compétences propre de l'IPA selon la réglementation en vigueur. Cette",
+      "sect": "CHAPITRE II – PRISE EN CHARGE PONCTUELLE PAR L’INFIRMIER EN PRATIQUE AVANCÉE / Article 1 : Consultation pour les patients nouvellement insulino-traités"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 15,
+      "ap": false,
+      "lib": "Examen radiologique du crâne, massif facial, sinus, une incidence",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 18,
+      "ap": false,
+      "lib": "Examen radiologique du crâne, massif facial, sinus, deux ou trois incidences",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 26,
+      "ap": false,
+      "lib": "Examen radiologique du crâne, massif facial, sinus, quatre incidences et plus",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 17,
+      "ap": false,
+      "lib": "Examen radiographique des os propres du nez, y compris la cloison, incluant l'ensemble des incidences nécessaires",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 19,
+      "ap": false,
+      "lib": "Examen radiographique des articulations temporomaxillaires",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 15,
+      "ap": false,
+      "lib": "Examen radiographique panoramique de la totalité du système maxillaire et du système dentaire (technique tomographique) intrabuccal, en dehors de sa réalisation pour prise en charge diagnostique et thérapeutique d’agénésies dentaires multip",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 15,
+      "ap": false,
+      "lib": "Examen radiographique du crâne: incidences de Schuller (les deux côtés), non cumulable avec la radiographie du crâne traitement commencé avant le seizième anniversaire ou pour chirurgie orthognatique.",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 15,
+      "ap": false,
+      "lib": "Téléradiographie du crâne à 4 mètres (diagnostic orthodontique), une incidence traitement commencé avant le seizième anniversaire ou pour chirurgie orthognatique.",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 20,
+      "ap": false,
+      "lib": "Téléradiographie du crâne à 4 mètres (diagnostic orthodontique), deux incidences et plus traitement commencé avant le seizième anniversaire ou pour chirurgie orthognatique.",
+      "sect": "CHAPITRE II - ACTES DE RADIODIAGNOSTIC PORTANT SUR LE SQUELETTE / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 15,
+      "ap": false,
+      "lib": "Examen radiologique pour calcul de l'âge osseux, quelles que soient les méthodes traitement commencé avant le seizième anniversaire",
+      "sect": "CHAPITRE IV - EXAMENS DIVERS (modifié par décision UNCAM du 20/03/12) / Article 3 – Tête"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 35,
+      "ap": false,
+      "lib": "Tomographie, premier plan en coupe",
+      "sect": "CHAPITRE V - EXAMENS UTILISANT DES APPAREILLAGES SPÉCIAUX / Article 1er - Radiographie en coupe"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 25,
+      "ap": false,
+      "lib": "Tomographie, plan(s) non parallèle(s) au premier plan de coupe, quel qu'en soit le nombre",
+      "sect": "CHAPITRE V - EXAMENS UTILISANT DES APPAREILLAGES SPÉCIAUX / Article 1er - Radiographie en coupe"
+    },
+    {
+      "lc": "Z",
+      "alt": "",
+      "coef": 15,
+      "ap": false,
+      "lib": "Tomographie(s) au cours d'un examen radiologique, quel que soit le nombre de séries et de plans",
+      "sect": "CHAPITRE V - EXAMENS UTILISANT DES APPAREILLAGES SPÉCIAUX / Article 1er - Radiographie en coupe"
+    }
+  ],
+  "lettres": [
+    {
+      "lc": "G",
+      "lib": "consultation au cabinet du médecin généraliste"
+    },
+    {
+      "lc": "VG",
+      "lib": "visite au domicile du patient du médecin généraliste"
+    },
+    {
+      "lc": "CP",
+      "lib": "consultation au cabinet ou visite au domicile du patient pour les psychiatres ou neurologues en secteur 2 non OPTAM avec dépassement"
+    },
+    {
+      "lc": "CEH",
+      "lib": "Consultation au cabinet ou visite au domicile des enfants de 0 à 2 ans pour le pédiatre exerçant en secteur à tarif opposable ou ayant adhéré à l'option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "CEK",
+      "lib": "Consultation au cabinet ou visite au domicile des enfants de 2 à 6 ans pour le pédiatre exerçant en secteur à tarif opposable ou ayant adhéré à l'option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "CEG",
+      "lib": "Consultation au cabinet ou visite au domicile des enfants de 6 ans pour le pédiatre et plus exerçant en secteur à tarif opposable ou ayant adhéré à l'option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "TCH",
+      "lib": "Téléconsultation des enfants de 0 à 2 ans pour le pédiatre exerçant en secteur à tarif opposable ou ayant adhéré à l'option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable TCK : Téléconsultation des enfants de 2 à 6 ans pour l"
+    },
+    {
+      "lc": "COD",
+      "lib": "Examens obligatoires de l’enfant de 0 à moins de 6 ans pour le médecin généraliste exerçant en secteur à tarif opposable ou ayant adhéré à l’option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "COB",
+      "lib": "Examens obligatoires de l’enfant de 6 ans et plus pour le médecin généraliste exerçant en secteur à tarif opposable ou ayant adhéré à l’option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "COH",
+      "lib": "Examens obligatoires de l’enfant de 0 à moins de 2 ans pour le pédiatre exerçant en secteur à tarif opposable ou ayant adhéré à l’option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "COK",
+      "lib": "Examens obligatoires de l’enfant de 2 à moins de 6 ans pour le pédiatre exerçant en secteur à tarif opposable ou ayant adhéré à l’option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "COG",
+      "lib": "Examens obligatoires de l’enfant de 6 ans et plus pour le pédiatre exerçant en secteur à tarif opposable ou ayant adhéré à l’option pratique tarifaire maîtrisée ou pour les médecins en secteur à honoraires différents en cas de respect du tarif opposable"
+    },
+    {
+      "lc": "COV",
+      "lib": "Examens obligatoires de l’enfant de 0 à moins de 6 ans pour le médecin généraliste en secteur 2 non OPTAM avec dépassements"
+    },
+    {
+      "lc": "COA",
+      "lib": "Examens obligatoires de l’enfant de 6 ans et plus pour le médecin généraliste en secteur 2 non OPTAM avec dépassements et Examens obligatoires de l’enfant de plus de 2 ans pour le pédiatre en secteur 2 non OPTAM avec dépassements"
+    },
+    {
+      "lc": "COJ",
+      "lib": "Examens obligatoires de l’enfant de 0 à moins de 2 ans pour le pédiatre en secteur 2 non OPTAM avec dépassements"
+    },
+    {
+      "lc": "CEP",
+      "lib": "Consultation de recours au pédiatre"
+    },
+    {
+      "lc": "GL1",
+      "lib": "Consultation de sortie d’hospitalisation"
+    },
+    {
+      "lc": "GL2",
+      "lib": "Consultation de déprescription de patients hyperpolymédiqués"
+    },
+    {
+      "lc": "GL3",
+      "lib": "Consultation d’orientation vers un parcours médico-social"
+    },
+    {
+      "lc": "C",
+      "lib": "Consultation au cabinet par le médecin généraliste, le médecin spécialiste (hors psychiatre et neurologue), le chirurgien- dentiste omnipraticien ou la sage-femme."
+    },
+    {
+      "lc": "EPG",
+      "lib": "Examen médical du futur co-parent réalisé au cabinet"
+    },
+    {
+      "lc": "CD",
+      "lib": "Consultation au cabinet par le chirurgien-dentiste omnipraticien"
+    },
+    {
+      "lc": "CS",
+      "lib": "Consultation au cabinet par le médecin spécialiste qualifié, le médecin spécialiste qualifié en médecine générale ou le chirurgien–dentiste spécialiste qualifié."
+    },
+    {
+      "lc": "CSD",
+      "lib": "Consultation au cabinet par le chirurgien-dentiste spécialiste qualifié"
+    },
+    {
+      "lc": "APC",
+      "lib": "Avis ponctuel de consultant pour une consultation au cabinet du médecin spécialiste"
+    },
+    {
+      "lc": "ACD",
+      "lib": "Avis ponctuel de consultant du chirurgien-dentiste spécialiste"
+    },
+    {
+      "lc": "APV",
+      "lib": "Avis ponctuel de consultant pour une visite au domicile du malade"
+    },
+    {
+      "lc": "APY",
+      "lib": "Avis ponctuel de consultant pour une consultation au cabinet d'un psychiatre, neuropsychiatre, d'un neurologue ou d’un gériatre"
+    },
+    {
+      "lc": "AVY",
+      "lib": "Avis ponctuel de consultant pour une visite au domicile du malade par un psychiatre, neuropsychiatre, d’un neurologue ou par un gériatre"
+    },
+    {
+      "lc": "STH",
+      "lib": "Forfait de surveillance thermale"
+    },
+    {
+      "lc": "THR",
+      "lib": "Forfait réduit de surveillance thermale"
+    },
+    {
+      "lc": "APU",
+      "lib": "Avis ponctuel de consultant pour une consultation d’un professeur des universités-praticien hospitalier"
+    },
+    {
+      "lc": "CCP",
+      "lib": "Consultation de contraception et de prévention"
+    },
+    {
+      "lc": "U03",
+      "lib": "Consultation correspondant au niveau CCMU 3 du médecin urgentiste"
+    },
+    {
+      "lc": "U45",
+      "lib": "Consultation correspondant au niveau CCMU 4 ou au niveau CCMU 5 du médecin urgentiste"
+    },
+    {
+      "lc": "COE",
+      "lib": "Consultation obligatoire de l’enfant"
+    },
+    {
+      "lc": "CsC",
+      "lib": "Consultation spécifique au cabinet par un médecin spécialiste en pathologie cardiovasculaire ou en cardiologie et médecine des affections vasculaires."
+    },
+    {
+      "lc": "SNP",
+      "lib": "Majoration pour soins non programmés"
+    },
+    {
+      "lc": "IMT",
+      "lib": "Consultation initiale d’inscription d’un médecin en tant que médecin traitant pour un patient relevant d’une ALD exonérante"
+    },
+    {
+      "lc": "CNPSY",
+      "lib": "Consultation au cabinet par le médecin neuropsychiatre qualifié, psychiatre qualifié ou neurologue qualifié."
+    },
+    {
+      "lc": "CDE",
+      "lib": "Consultation de dépistage du mélanome réalisée au cabinet par un médecin spécialiste en dermatologie."
+    },
+    {
+      "lc": "TCG",
+      "lib": "Consultation à distance réalisée entre un patient et un médecin généraliste ou une sage-femme dit « téléconsultant »"
+    },
+    {
+      "lc": "TC",
+      "lib": "Consultation à distance réalisée entre un patient et un médecin dit « téléconsultant »"
+    },
+    {
+      "lc": "TCS",
+      "lib": "Acte de téléconsultation du médecin spécialiste"
+    },
+    {
+      "lc": "MOP",
+      "lib": "Majoration personnes âgées du médecin non traitant"
+    },
+    {
+      "lc": "MCY",
+      "lib": "Consultation réalisée au cabinet par un psychiatre dans les deux jours ouvrables suivant la demande du médecin traitant ou du médecin régulateur du service d’accès aux soins (SAS)"
+    },
+    {
+      "lc": "TE2",
+      "lib": "Acte de téléexpertise d’un médecin ou d’une sage-femme sollicitée par un autre professionnel de santé"
+    },
+    {
+      "lc": "VSP",
+      "lib": "Visite Soins Palliatifs"
+    },
+    {
+      "lc": "RNO",
+      "lib": "Réalisation d’un bilan visuel à distance dans le cadre d’un protocole de délégation entre l’ophtalmologue et l’orthoptiste"
+    },
+    {
+      "lc": "V",
+      "lib": "Visite au domicile du malade par le médecin généraliste, le chirurgien-dentiste omnipraticien ou la sage-femme."
+    },
+    {
+      "lc": "VD",
+      "lib": "Visite au domicile du malade par le chirurgien-dentiste omnipraticien"
+    },
+    {
+      "lc": "VL",
+      "lib": "Visite très complexe réalisée au domicile du patient"
+    },
+    {
+      "lc": "VS",
+      "lib": "Visite au domicile du malade par le médecin spécialiste qualifié, le médecin spécialiste qualifié en médecine générale ou le chirurgien–dentiste spécialiste qualifié."
+    },
+    {
+      "lc": "VSD",
+      "lib": "Visite au domicile du malade par le chirurgien-dentiste spécialiste qualifié"
+    },
+    {
+      "lc": "CXD",
+      "lib": "Consultation bucco-dentaire complexe"
+    },
+    {
+      "lc": "VNPSY",
+      "lib": "Visite au domicile du malade par le médecin neuropsychiatre qualifié, psychiatre qualifié ou neurologue qualifié."
+    },
+    {
+      "lc": "K",
+      "lib": "Actes de chirurgie et de spécialité pratiqués par le médecin (selon les dispositions de l’article III-1 du Livre III de la décision UNCAM du 11/03/05)."
+    },
+    {
+      "lc": "KMB",
+      "lib": "Prélèvement par ponction veineuse directe réalisée par le médecin biologiste."
+    },
+    {
+      "lc": "Z",
+      "lib": "Actes utilisant les radiations ionisantes pratiqués par le médecin (selon les dispositions de l’article III-1 du Livre III de la décision UNCAM du 11/03/05) ou le chirurgien-dentiste."
+    },
+    {
+      "lc": "ORT",
+      "lib": "Traitements d'orthopédie dento-faciale pratiqués par le médecin."
+    },
+    {
+      "lc": "TO",
+      "lib": "Traitements d'orthopédie dento-faciale pratiqués par le chirurgien-dentiste."
+    },
+    {
+      "lc": "SP",
+      "lib": "séance de suivi ou d’entretien postnatal réalisé par la sage-femme."
+    },
+    {
+      "lc": "SF",
+      "lib": "Actes pratiqués par la sage-femme."
+    },
+    {
+      "lc": "SFI",
+      "lib": "Soins infirmiers pratiqués par la sage-femme."
+    },
+    {
+      "lc": "AMK",
+      "lib": "Actes divers pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "TMK",
+      "lib": "Acte de télésoin pratiqué par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "APM",
+      "lib": "Actes de rééducation des amputations pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "ARL",
+      "lib": "Actes de rééducation dans le cadre des affections respiratoires, maxillo-faciales et ORL pratiqués par le masseur- kinésithérapeute DRA –Actes de rééducation pour déviation du rachis pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "NMI",
+      "lib": "Actes de rééducation des affections neuromusculaires ou rhumatismales inflammatoires pratiqués par le masseur- kinésithérapeute PLL –Actes de soins palliatifs pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RAB",
+      "lib": "Actes de rééducation abdominale et périnéo-sphinctérienne pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RAM",
+      "lib": "Actes de rééducation du rachis non opéré pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RAO",
+      "lib": "Actes de rééducation du rachis opéré pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RAV",
+      "lib": "Actes de rééducation des affections vasculaires pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RIC",
+      "lib": "Actes de rééducation du membre inférieur opéré soumise à référentiel pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RIM",
+      "lib": "Actes de rééducation du membre inférieur non opéré soumise à référentiel pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RPB",
+      "lib": "Actes de rééducation des patients atteints de brûlures pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RPE",
+      "lib": "Actes de rééducation de la déambulation du sujet âgé pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RSC",
+      "lib": "Actes de rééducation du membre supérieur opéré soumise à référentiel pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "RSM",
+      "lib": "Actes de rééducation du membre supérieur non opéré soumise à référentiel pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "TER",
+      "lib": "Actes de rééducation des conséquences des affections orthopédiques et rhumatologiques sur au moins 2 territoires (membres, ou rachis et membres) pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "VIC",
+      "lib": "Actes de rééducation du membre inférieur opéré non soumis à référentiel pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "VIM",
+      "lib": "Actes de rééducation du membre inférieur non opéré non soumis à référentiel pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "VSC",
+      "lib": "Actes de rééducation du membre supérieur opéré non soumis à référentiel pratiqués par le masseur-kinésithérapeute"
+    },
+    {
+      "lc": "VSM",
+      "lib": "Actes de rééducation du membre supérieur non opéré non soumis à référentiel pratiqués par le masseur-kinésithérapeute AMI *– Actes pratiqués par l’infirmier ou l'infirmière, à l'exception des actes infirmiers de soins qui donnent lieu à application de la lettre clé AIS."
+    },
+    {
+      "lc": "DI",
+      "lib": "Bilan de soins infirmiers."
+    },
+    {
+      "lc": "AMP",
+      "lib": "Actes pratiqué par le pédicure-podologue"
+    },
+    {
+      "lc": "TMP",
+      "lib": "Acte de télésoin pour le pédicure-podologue"
+    },
+    {
+      "lc": "POD",
+      "lib": "Acte de prévention pratiqué par le pédicure-podologue"
+    },
+    {
+      "lc": "POT",
+      "lib": "Acte de prévention POD pratiqué par le pédicure-podologue en télésoin"
+    },
+    {
+      "lc": "AMO",
+      "lib": "Acte pratiqué par l'orthophoniste."
+    },
+    {
+      "lc": "TMO",
+      "lib": "Acte de télésoin pratiqué par l’orthophoniste"
+    },
+    {
+      "lc": "AMY",
+      "lib": "Acte pratiqué par l’orthoptiste."
+    },
+    {
+      "lc": "BSA",
+      "lib": "Forfait journalier de prise en charge par l’infirmier d’un patient dépendant ayant une charge en soins dite «légère»"
+    },
+    {
+      "lc": "BSB",
+      "lib": "Forfait journalier de prise en charge par l’infirmier d’un patient dépendant ayant une charge en soins dite «intermédiaire»"
+    },
+    {
+      "lc": "BSC",
+      "lib": "Forfait journalier de prise en charge par l’infirmier d’un patient dépendant ayant une charge en soins dite «lourde»"
+    },
+    {
+      "lc": "IFI",
+      "lib": "Indemnité forfaitaire infirmier applicable dans le cadre de la prise en charge d’un patient dépendant relevant du dispositif défini à l’article 23.3 des Dispositions générales de la NGAP ou de la prise en charge d’un patient par un infirmier de pratique avancée dont les interventions sont inscrites "
+    },
+    {
+      "lc": "PAI",
+      "lib": "Soins infirmiers en pratique avancée"
+    },
+    {
+      "lc": "AMX",
+      "lib": "acte pratiqué par l’infirmier ou l’infirmière, applicable aux soins réalisés à domicile pour les patients dépendants en sus des séances ou des forfaits"
+    },
+    {
+      "lc": "RQD",
+      "lib": "Acte de demande d’une télé-expertise *La lettre clé AIS est supprimée depuis la décision uncam du 2 juin 2026 (JO du 20/06/26)"
+    }
+  ]
+}

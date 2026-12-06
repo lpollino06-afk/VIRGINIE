@@ -1,0 +1,65 @@
+/**
+ * Colonnes de l'export → règles qui en ont besoin (ou qui perdent de leur précision sans elles).
+ * Sert à l'écran « Données importées » : « colonnes manquantes et contrôles concernés ».
+ *
+ * Établi depuis l'analyse du legacy (docs/ANALYSE-LEGACY.md §3). Indicatif en phase 2 :
+ * il sera recoupé en phase 3 avec la propriété `needs` de chaque règle portée.
+ */
+import type { FieldKey } from '@cfs/shared';
+
+export const FIELD_RULES: Partial<Record<FieldKey, readonly string[]>> = {
+  dateFact: ['F6', 'F7'],
+  heure: ['N9', 'MD4'],
+  spe: ['N2', 'N11', 'N15', 'PM1', 'PM12', 'MC1', 'MD11', 'MD16', 'MD18', 'MD22', 'MD23'],
+  ddn: [
+    'A3',
+    'A4',
+    'N5',
+    'N6',
+    'N7',
+    'N19',
+    'MD8',
+    'MD15',
+    'PM13',
+    'V1',
+    'DA6',
+    'O2',
+    'O11',
+    'O12',
+    'IC4',
+    'H10',
+  ],
+  nir: ['A2', 'A4', 'H10'],
+  nature: ['F1', 'F2', 'F3'],
+  numFact: ['F1', 'F2', 'F4', 'H9'],
+  modeFact: ['F5'],
+  amoFin: ['M1'],
+  amc: ['M2', 'M5', 'C1', 'C2', 'C3', 'C5', 'C6', 'C7', 'C8'],
+  amcNum: ['M5'],
+  amcFin: ['M3'],
+  tp: ['M2', 'M3', 'M5'],
+  coef: ['N1', 'N16', 'N17', 'O10', 'NT1', 'PM3', 'PM4'],
+  prixU: ['S11', 'MD14'],
+  dent: ['N3', 'N5', 'DA4', 'DA6', 'H1', 'H2', 'H3', 'H4', 'H5'],
+  modif: ['N4', 'N5', 'N6', 'N7', 'N8', 'N9', 'N10', 'N11', 'N13', 'N21'],
+  assoc: ['S2', 'S3', 'S4', 'DA7'],
+  montant: ['M4', 'C5', 'C6', 'C7', 'D9', 'NT2', 'N14'],
+  base: ['N14', 'N18', 'N19', 'NT1', 'DA1', 'DA2', 'DA3', 'CH1', 'IM6', 'IM7', 'IM8', 'IM9'],
+  depass: ['C2', 'C3', 'C4', 'D2', 'D7', 'D8', 'MD1', 'MD11'],
+  nr: ['N18', 'N20', 'D11'],
+  famille: ['C2', 'C3', 'C4'],
+  pAmo: ['M4'],
+  pAmc: ['M4'],
+  pPat: ['M4', 'C1'],
+  ap: ['O1', 'O3', 'O4', 'D5'],
+  debutOdf: ['O2', 'O3', 'O8', 'O9'],
+  semestre: ['O5', 'O6', 'O7', 'O8', 'O11'],
+  denture: ['O6'],
+  chir: ['O2', 'O8', 'O11', 'O12', 'IC4', 'C6'],
+  devis: ['D1', 'D2'],
+  consent: ['D4'],
+  cr: ['D3'],
+  regule: ['S8'],
+  handicap: ['S10'],
+  just: ['S4'],
+};

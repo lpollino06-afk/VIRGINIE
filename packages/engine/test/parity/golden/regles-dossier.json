@@ -1,0 +1,71 @@
+{
+  "scenario": {
+    "name": "regles-dossier",
+    "today": "fixtures/nouveau/regles/dossier.csv"
+  },
+  "issues": [
+    {
+      "id": "D1",
+      "line": 1,
+      "patient": "D1+",
+      "sev": "bloq",
+      "msg": "HBLD634 : devis non signé"
+    },
+    {
+      "id": "D2",
+      "line": 3,
+      "patient": "D2+",
+      "sev": "alerte",
+      "msg": "Dépassement de 10.00 €"
+    },
+    {
+      "id": "D8",
+      "line": 5,
+      "patient": "D8+",
+      "sev": "alerte",
+      "msg": "Dépassement de 80.00 € sur K : devis non signé"
+    },
+    {
+      "id": "D9",
+      "line": 7,
+      "patient": "D9+",
+      "sev": "bloq",
+      "msg": "HBLD634 facturé 600.00 € pour un plafond de 515.00 € (panier RAC 0, 2026)"
+    },
+    {
+      "id": "D3",
+      "line": 9,
+      "patient": "D3+",
+      "sev": "alerte",
+      "msg": "HBQK002"
+    },
+    {
+      "id": "D4",
+      "line": 11,
+      "patient": "D4+",
+      "sev": "alerte",
+      "msg": "HBGD036"
+    },
+    {
+      "id": "D5",
+      "line": 13,
+      "patient": "D5+",
+      "sev": "bloq",
+      "msg": "GAMA008 – Rhinoplastie primitive de la pointe"
+    },
+    {
+      "id": "D11",
+      "line": 15,
+      "patient": "D11+",
+      "sev": "info",
+      "msg": "BANP003 – Facturation : les actes à visée esthétique ne peuvent pas être facturés"
+    },
+    {
+      "id": "N20",
+      "line": 16,
+      "patient": "D11-",
+      "sev": "info",
+      "msg": "BANP003 : tarif CCAM 41.80 €, facturé en non remboursable (acte remboursable sous conditions : NR admis si les conditions ne sont pas remplies)"
+    }
+  ]
+}

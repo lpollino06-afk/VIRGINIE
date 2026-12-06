@@ -1,0 +1,57 @@
+{
+  "scenario": {
+    "name": "inc",
+    "today": "fixtures/inc.csv"
+  },
+  "issues": [
+    {
+      "id": "IC1",
+      "line": 1,
+      "patient": "R1",
+      "sev": "bloq",
+      "msg": "BHQP002 et BZQP003 le 04/12/2026 : ne peut pas être facturé avec l'acte Biomicroscopie de l'œil aux ultrasons (BZQP003)"
+    },
+    {
+      "id": "N13",
+      "line": 1,
+      "patient": "R1",
+      "sev": "bloq",
+      "msg": "Montant correspondant au modificateur N, non prévu pour BHQP002"
+    },
+    {
+      "id": "N19",
+      "line": 1,
+      "patient": "R1",
+      "sev": "alerte",
+      "msg": "Montant correspondant au modificateur N (+15,7 %) pour un patient de 56 ans, dent ?"
+    },
+    {
+      "id": "IC3",
+      "line": 3,
+      "patient": "R2",
+      "sev": "alerte",
+      "msg": "HBQK002 le jour de la pose d’implant LBLD015"
+    },
+    {
+      "id": "D11",
+      "line": 4,
+      "patient": "R2",
+      "sev": "info",
+      "msg": "LBLD015 – Facturation :  - prise en charge dans le cadre du traitement des agénésies dentaires multiples liées à une maladie rare - prise en charge dans le cadre du traitement implantoprothétique des séquelles d'une tumeur de la c"
+    },
+    {
+      "id": "IC4",
+      "line": 5,
+      "patient": "R3",
+      "sev": "alerte",
+      "msg": "LAQK001 chez un patient de 17 ans en orthodontie : vérifier le début du traitement avant 16 ans ou la chirurgie orthognathique"
+    },
+    {
+      "id": "IC2",
+      "line": 7,
+      "patient": "R4",
+      "sev": "alerte",
+      "msg": "DZQM006 et DEQP003 le 04/12/2026 : la réalisation de l'électrocardiographie sur au moins 12 dérivations (DEQP003) ne peut pas être facturée en sus de l'échographie du cœur et des vaisseaux intrathoraciques à l’excep"
+    }
+  ]
+}

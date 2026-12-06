@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "name": "tarifs-ngap",
+    "version": "2026-11-06",
+    "effectiveDate": null,
+    "source": "G, GS, VG, APC : convention médicale 2024 (22/12/2024) ; CNP, MCS : mémo ameli 01/01/2026 ; majorations, K, TO : annexe tarifaire médecins ; AMI/AMX : avenant 11 infirmiers (3,35 € au 06/11/2026) ; AMK : avenant 7 kinés ; AMO : avenant 20 orthophonistes. — extrait de legacy/controle-facturation.html (v1.6)"
+  },
+  "sources": [
+    "G, GS, VG, APC : convention médicale 2024 (22/12/2024)",
+    "CNP, MCS : mémo ameli 01/01/2026",
+    "majorations, K, TO : annexe tarifaire médecins",
+    "AMI/AMX : avenant 11 infirmiers (3,35 € au 06/11/2026)",
+    "AMK : avenant 7 kinés",
+    "AMO : avenant 20 orthophonistes"
+  ],
+  "tarifs": [
+    {
+      "code": "G",
+      "effectiveDate": "2023-12-01",
+      "value": 26.5
+    },
+    {
+      "code": "G",
+      "effectiveDate": "2024-12-22",
+      "value": 30
+    },
+    {
+      "code": "GS",
+      "effectiveDate": "2023-12-01",
+      "value": 26.5
+    },
+    {
+      "code": "GS",
+      "effectiveDate": "2024-12-22",
+      "value": 30
+    },
+    {
+      "code": "VG",
+      "effectiveDate": "2023-12-01",
+      "value": 26.5
+    },
+    {
+      "code": "VG",
+      "effectiveDate": "2024-12-22",
+      "value": 30
+    },
+    {
+      "code": "VGS",
+      "effectiveDate": "2023-12-01",
+      "value": 26.5
+    },
+    {
+      "code": "VGS",
+      "effectiveDate": "2024-12-22",
+      "value": 30
+    },
+    {
+      "code": "APC",
+      "effectiveDate": "2023-12-01",
+      "value": 55
+    },
+    {
+      "code": "APC",
+      "effectiveDate": "2024-12-22",
+      "value": 60
+    },
+    {
+      "code": "CNP",
+      "effectiveDate": "2026-01-01",
+      "value": 52
+    },
+    {
+      "code": "MCS",
+      "effectiveDate": "2017-01-01",
+      "value": 5
+    },
+    {
+      "code": "MCG",
+      "effectiveDate": "2017-01-01",
+      "value": 5
+    },
+    {
+      "code": "MEG",
+      "effectiveDate": "2017-01-01",
+      "value": 5
+    },
+    {
+      "code": "MUT",
+      "effectiveDate": "2017-01-01",
+      "value": 5
+    },
+    {
+      "code": "MU",
+      "effectiveDate": "2017-01-01",
+      "value": 22.6
+    },
+    {
+      "code": "F",
+      "effectiveDate": "2017-01-01",
+      "value": 19.06
+    },
+    {
+      "code": "MN",
+      "effectiveDate": "2017-01-01",
+      "value": 35
+    },
+    {
+      "code": "MM",
+      "effectiveDate": "2017-01-01",
+      "value": 40
+    },
+    {
+      "code": "MD",
+      "effectiveDate": "2017-01-01",
+      "value": 10
+    },
+    {
+      "code": "MDN",
+      "effectiveDate": "2017-01-01",
+      "value": 38.5
+    },
+    {
+      "code": "MDI",
+      "effectiveDate": "2017-01-01",
+      "value": 43.5
+    },
+    {
+      "code": "MDD",
+      "effectiveDate": "2017-01-01",
+      "value": 22.6
+    },
+    {
+      "code": "CRN",
+      "effectiveDate": "2017-01-01",
+      "value": 42.5
+    },
+    {
+      "code": "VRN",
+      "effectiveDate": "2017-01-01",
+      "value": 46
+    },
+    {
+      "code": "CRM",
+      "effectiveDate": "2017-01-01",
+      "value": 51.5
+    },
+    {
+      "code": "VRM",
+      "effectiveDate": "2017-01-01",
+      "value": 59.5
+    },
+    {
+      "code": "CRD",
+      "effectiveDate": "2017-01-01",
+      "value": 26.5
+    },
+    {
+      "code": "VRD",
+      "effectiveDate": "2017-01-01",
+      "value": 30
+    },
+    {
+      "code": "K",
+      "effectiveDate": "2017-01-01",
+      "value": 1.92
+    },
+    {
+      "code": "TO",
+      "effectiveDate": "2017-01-01",
+      "value": 2.15
+    },
+    {
+      "code": "ORT",
+      "effectiveDate": "2017-01-01",
+      "value": 2.15
+    },
+    {
+      "code": "AMI",
+      "effectiveDate": "2024-01-28",
+      "value": 3.15
+    },
+    {
+      "code": "AMI",
+      "effectiveDate": "2026-11-06",
+      "value": 3.35
+    },
+    {
+      "code": "AMX",
+      "effectiveDate": "2024-01-28",
+      "value": 3.15
+    },
+    {
+      "code": "AMX",
+      "effectiveDate": "2026-11-06",
+      "value": 3.35
+    },
+    {
+      "code": "DI",
+      "effectiveDate": "2020-01-01",
+      "value": 10
+    },
+    {
+      "code": "AMK",
+      "effectiveDate": "2024-07-01",
+      "value": 2.21
+    },
+    {
+      "code": "TMK",
+      "effectiveDate": "2024-07-01",
+      "value": 2.21
+    },
+    {
+      "code": "AMO",
+      "effectiveDate": "2023-12-01",
+      "value": 2.6
+    },
+    {
+      "code": "TMO",
+      "effectiveDate": "2023-12-01",
+      "value": 2.6
+    }
+  ]
+}

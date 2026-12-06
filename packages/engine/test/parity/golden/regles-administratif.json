@@ -1,0 +1,36 @@
+{
+  "scenario": {
+    "name": "regles-administratif",
+    "today": "fixtures/nouveau/regles/administratif.csv"
+  },
+  "issues": [
+    {
+      "id": "A1",
+      "line": 1,
+      "patient": "A1+",
+      "sev": "bloq",
+      "msg": "Manquant : code"
+    },
+    {
+      "id": "A2",
+      "line": 3,
+      "patient": "A2+",
+      "sev": "bloq",
+      "msg": "NIR 123 : format ou clé incorrects"
+    },
+    {
+      "id": "A3",
+      "line": 5,
+      "patient": "A3+",
+      "sev": "alerte",
+      "msg": "Date de naissance absente"
+    },
+    {
+      "id": "A4",
+      "line": 7,
+      "patient": "A4+",
+      "sev": "info",
+      "msg": "NIR 18003… / né(e) le 10/03/1990"
+    }
+  ]
+}

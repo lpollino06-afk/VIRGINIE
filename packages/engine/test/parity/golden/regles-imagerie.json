@@ -1,0 +1,176 @@
+{
+  "scenario": {
+    "name": "regles-imagerie",
+    "today": "fixtures/nouveau/regles/imagerie.csv"
+  },
+  "issues": [
+    {
+      "id": "S2",
+      "line": 1,
+      "patient": "IM1+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur ZCQM006, HLQM001"
+    },
+    {
+      "id": "IM1",
+      "line": 2,
+      "patient": "IM1+",
+      "sev": "alerte",
+      "msg": "2 échographies : ZCQM006, HLQM001"
+    },
+    {
+      "id": "IM2",
+      "line": 4,
+      "patient": "IM2+",
+      "sev": "bloq",
+      "msg": "YYYY028 avec aucun autre acte"
+    },
+    {
+      "id": "S2",
+      "line": 5,
+      "patient": "IM2-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur YYYY028, AJLJ001"
+    },
+    {
+      "id": "S2",
+      "line": 7,
+      "patient": "IM3+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur ACQK001, ACQH003"
+    },
+    {
+      "id": "IM3",
+      "line": 8,
+      "patient": "IM3+",
+      "sev": "bloq",
+      "msg": "ACQK001 (tête) + ACQH003 (tête)"
+    },
+    {
+      "id": "IM4",
+      "line": 10,
+      "patient": "IM4+",
+      "sev": "bloq",
+      "msg": "ACQN001 + ACQJ002"
+    },
+    {
+      "id": "S2",
+      "line": 10,
+      "patient": "IM4+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur ACQN001, ACQJ002"
+    },
+    {
+      "id": "S2",
+      "line": 13,
+      "patient": "IM5+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur GAQE001, GCQE001"
+    },
+    {
+      "id": "DA3",
+      "line": 14,
+      "patient": "IM5+",
+      "sev": "alerte",
+      "msg": "GAQE001 + GCQE001 tous deux à taux plein : le second se facture à 50 % (règle générale)"
+    },
+    {
+      "id": "IM5",
+      "line": 14,
+      "patient": "IM5+",
+      "sev": "alerte",
+      "msg": "GAQE001 + GCQE001"
+    },
+    {
+      "id": "S2",
+      "line": 16,
+      "patient": "IM6+",
+      "sev": "alerte",
+      "msg": "3 actes CCAM, code association manquant sur AEQH002, AEQH001, BBQH001"
+    },
+    {
+      "id": "IM6",
+      "line": 18,
+      "patient": "IM6+",
+      "sev": "alerte",
+      "msg": "3 radiographies tarifées : AEQH002, AEQH001, BBQH001"
+    },
+    {
+      "id": "S2",
+      "line": 19,
+      "patient": "IM6-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur AEQH002, AEQH001"
+    },
+    {
+      "id": "S2",
+      "line": 21,
+      "patient": "IM7+",
+      "sev": "alerte",
+      "msg": "3 actes CCAM, code association manquant sur ACQL007, ACQL005, ACQL008"
+    },
+    {
+      "id": "IM7",
+      "line": 23,
+      "patient": "IM7+",
+      "sev": "alerte",
+      "msg": "3 actes de médecine nucléaire : ACQL007, ACQL005, ACQL008"
+    },
+    {
+      "id": "S2",
+      "line": 24,
+      "patient": "IM7-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur ACQL007, ACQL005"
+    },
+    {
+      "id": "S2",
+      "line": 26,
+      "patient": "IM8+",
+      "sev": "alerte",
+      "msg": "3 actes CCAM, code association manquant sur YYYY105, YYYY110, YYYY120"
+    },
+    {
+      "id": "IM8",
+      "line": 28,
+      "patient": "IM8+",
+      "sev": "alerte",
+      "msg": "3 actes de radiologie vasculaire ou interventionnelle : YYYY105, YYYY110, YYYY120"
+    },
+    {
+      "id": "S2",
+      "line": 29,
+      "patient": "IM8-",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur YYYY105, YYYY110"
+    },
+    {
+      "id": "IM9",
+      "line": 31,
+      "patient": "IM9+",
+      "sev": "alerte",
+      "msg": "AHQB027 facturé à 50 % – Électromyographie de 1 ou 2 muscles striés au repos et à l'e"
+    },
+    {
+      "id": "AN1",
+      "line": 33,
+      "patient": "AN1+",
+      "sev": "bloq",
+      "msg": "ZZLP025 – Anesthésie générale ou locorégionale complémentaire niveau 1"
+    },
+    {
+      "id": "S2",
+      "line": 33,
+      "patient": "AN1+",
+      "sev": "alerte",
+      "msg": "2 actes CCAM, code association manquant sur ZZLP025, MZHH003"
+    },
+    {
+      "id": "DA5",
+      "line": 35,
+      "patient": "AN1-",
+      "sev": "bloq",
+      "msg": "ZZLP025 – Anesthésie générale ou locorégionale complémentaire niveau 1 : aucun acte principal de la séance ne l’autorise"
+    }
+  ]
+}

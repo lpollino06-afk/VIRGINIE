@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    // Les types Node ne servent qu'aux tests ; le code du moteur (src/) n'a pas le droit
+    // d'importer de module Node (règle ESLint « moteur pur »).
+    "types": ["node"]
+  },
+  "include": ["src", "test"]
+}

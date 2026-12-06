@@ -1,0 +1,2 @@
+Colonnes de l'export Veasy « Statistique activité – actes réalisés facturés » (en-tête seul, sans données patient) :
+N° dossier patient;N° Sécurité sociale;Date de naissance;Age;Date de facture;Nature;N° facture;Type de facture;Mode de facture;N° avoir;N° FSE;Honoraire facturé;Part Patient;Part RO;Part RC;Num praticien;Praticien;Centre;Date Acte;Dents;Libellé Acte;Code Acte;Prix unitaire;Lettre clé;Coefficient lettre clé;Tarif lettre clé;Dépassement;NR;BRSS facturé;Code comptable;Famille;Code regroupement;Nom AMC;N° Adhérent AMC;Motif de dépassement;PDS

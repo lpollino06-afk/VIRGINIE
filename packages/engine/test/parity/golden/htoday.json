@@ -1,0 +1,15 @@
+{
+  "scenario": {
+    "name": "htoday",
+    "today": "fixtures/htoday.csv"
+  },
+  "issues": [
+    {
+      "id": "N3",
+      "line": 3,
+      "patient": "P3",
+      "sev": "bloq",
+      "msg": "HBJD001 sans n° de dent ni localisation"
+    }
+  ]
+}
